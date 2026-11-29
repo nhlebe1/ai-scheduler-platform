@@ -1,3 +1,3 @@
-DR Congo government data show 12,021 confirmed Ebola cases and 5,904 deaths, Reuters and CBC News reported on 26 Nov. CDC's summary listed 11,680 and 5,715 as of 18 Nov. Sources and history: https://nhlebe1.github.io/ai-scheduler-platform/ebola/
+DR Congo government data show 12,254 confirmed Ebola cases and 6,025 deaths (to 27 Nov), Reuters and Xinhua reported on 29 Nov. Earlier data reported 26 Nov: 12,021 and 5,904. Sources and history: https://nhlebe1.github.io/ai-scheduler-platform/ebola/
 
-Sources: Reuters (https://www.tradingview.com/news/reuters.com,2026:newsml_S8N45H02T:0-congo-s-ebola-cases-surpass-12-000-government-data-shows/); AP (https://www.cbc.ca/news/health/ebola-tops-12000-cases-outbreak-9.7436970?cmp=rss); CDC (https://www.cdc.gov/ebola/situation-summary/index.html).
+Sources: Reuters (https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola/); Xinhua (https://english.news.cn/20261130/5b295c521de54d8b9228ab82bf860c61/c.html); Al Jazeera (https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak).
