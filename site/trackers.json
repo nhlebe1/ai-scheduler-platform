@@ -157,10 +157,10 @@
       "status": {
         "level": "slowing",
         "label": "Slowing · below 2025's pace",
-        "summary": "WHO counted 275,284 cholera and acute watery diarrhoea cases and 2,601 deaths in 28 countries from 1 January to 30 August, 43% fewer cases and 58% fewer deaths than a year earlier, and August's cases fell 25% from July. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 291,272 cases and 2,471 deaths by 27 October. In Zambia, the health minister told Parliament on 29 October that a new outbreak has reached 1,622 cases and 30 deaths since 28 July, in 20 districts across six provinces, according to local media."
+        "summary": "WHO counted 275,284 cholera and acute watery diarrhoea cases and 2,601 deaths in 28 countries from 1 January to 30 August, 43% fewer cases and 58% fewer deaths than a year earlier, and August's cases fell 25% from July. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 319,272 cases and 2,953 deaths by 24 November. In Zambia, the health minister told Parliament on 29 October that a new outbreak has reached 1,622 cases and 30 deaths since 28 July, in 20 districts across six provinces, according to local media."
       },
       "headline": "WHO counts 275,284 cases and 2,601 deaths in 28 countries by 30 August, 43% fewer cases than a year earlier. 2025 had the most deaths since 1999.",
-      "updated": "2026-11-12T06:50:00Z",
+      "updated": "2026-12-03T12:00:00Z",
       "checked": "2026-12-03T12:00:00Z",
       "figures": [
         {
@@ -184,14 +184,14 @@
       ],
       "latest": [
         {
+          "date": "2026-11-24",
+          "title": "ECDC: 319,272 cases worldwide this year",
+          "id": "2026-11-24-ecdc-319-272-cases-worldwide"
+        },
+        {
           "date": "2026-11-10",
           "title": "WHO: more than 3,000 cholera deaths in the first nine months of 2026",
           "id": "2026-11-10-who-more-than-3-000-cholera-deaths"
-        },
-        {
-          "date": "2026-11-05",
-          "title": "WHO's Tedros: more than 60,000 cases and 1,800 deaths in DR Congo this year",
-          "id": "2026-11-05-who-s-tedros-more-than-60-000"
         }
       ]
     },

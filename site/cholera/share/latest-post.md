@@ -1,3 +1,3 @@
-WHO: more than 3,000 people died of cholera worldwide in the first nine months of 2026, fewer than in the same period of 2025. Deaths from October to December are not yet counted. Tracker: https://nhlebe1.github.io/ai-scheduler-platform/cholera/
+ECDC's worldwide cholera overview counts 319,272 cases, including 2,953 deaths, from 1 Jan to 24 Nov 2026. It is a separate count from WHO's, which was 275,284 cases to 30 Aug. Tracker: https://nhlebe1.github.io/ai-scheduler-platform/cholera/
 
-Sources: WHO statement of 10 Nov via AFP (https://medicalxpress.com/news/2026-11-cholera-year.html), SCMP, UN News.
+Sources: ECDC (https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24), WHO Weekly Epidemiological Record.
