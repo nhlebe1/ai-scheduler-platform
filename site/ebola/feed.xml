@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-11-29T18:42:00Z</updated>
+  <updated>2026-12-03T12:00:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
+  <entry>
+    <title>CDC: 12,366 confirmed cases and 6,082 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-03-cdc-12-366-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-03-cdc-12-366-confirmed-cases</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>CDC's situation summary, with data as of 29 November, lists 12,366 confirmed cases and 6,082 confirmed deaths in DR Congo. DR Congo government data released on 28 November showed 12,254 cases and 6,025 deaths, Reuters and The Globe and Mail reported. CDC says case counts are expected to change as investigations continue.</summary>
+    <content type="html">&lt;p&gt;CDC's situation summary, with data as of 29 November, lists 12,366 confirmed cases and 6,082 confirmed deaths in DR Congo. DR Congo government data released on 28 November showed 12,254 cases and 6,025 deaths, Reuters and The Globe and Mail reported. CDC says case counts are expected to change as investigations continue.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/ebola/situation-summary/index.html"&gt;CDC: Ebola Outbreak: Current Situation&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>DR Congo data: 12,254 confirmed cases and 6,025 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-29-dr-congo-data-12-254-confirmed"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>CDC's situation summary lists 9,816 confirmed cases and 4,757 confirmed deaths in DR Congo as of 22 October, compared with 9,704 cases and 4,687 deaths as of 20 October in WHO's Disease Outbreak News. CDC says confirmed cases are in eight provinces and that case counts are expected to change as investigations continue.</summary>
     <content type="html">&lt;p&gt;CDC's situation summary lists 9,816 confirmed cases and 4,757 confirmed deaths in DR Congo as of 22 October, compared with 9,704 cases and 4,687 deaths as of 20 October in WHO's Disease Outbreak News. CDC says confirmed cases are in eight provinces and that case counts are expected to change as investigations continue.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/ebola/situation-summary/index.html"&gt;CDC: current situation&lt;/a&gt;, &lt;a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"&gt;WHO Disease Outbreak News (DON622)&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Nurse killed in attack on Ebola responders in Tshopo</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-24-nurse-killed-in-attack-on"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-24-nurse-killed-in-attack-on</id>
-    <updated>2026-10-24T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>A nurse was killed and another health worker seriously injured on 24 October in Bafwasende, Tshopo province, while responding to an Ebola alert, WHO Director-General Tedros Adhanom Ghebreyesus said, as reported by AP and Al Jazeera. WHO condemned the attack.</summary>
-    <content type="html">&lt;p&gt;A nurse was killed and another health worker seriously injured on 24 October in Bafwasende, Tshopo province, while responding to an Ebola alert, WHO Director-General Tedros Adhanom Ghebreyesus said, as reported by AP and Al Jazeera. WHO condemned the attack.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.usnews.com/news/health-news/articles/2026-10-25/attackers-kill-nurse-severely-injure-health-worker-responding-to-ebola-case-in-eastern-congo"&gt;AP via U.S. News&lt;/a&gt;, &lt;a href="https://www.aljazeera.com/news/2026/10/26/attackers-kill-nurse-injure-health-worker-responding-to-drc-ebola-case"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises ECDC, Italy's Istituto Superiore di Sanità (ISS), Santé publique France and named news reports. It is not medical or travel advice. If you develop a fever after mosquito bites or after travel, see a doctor and say where you have been."
   },
-  "updated": "2026-11-22T19:00:00Z",
-  "checked": "2026-12-02T18:41:00Z",
+  "updated": "2026-12-03T12:00:00Z",
+  "checked": "2026-12-03T12:00:00Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/dengue/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/dengue/",
   "social": {
@@ -25,14 +25,14 @@
   "status": {
     "level": "active",
     "label": "Active · local cases in Italy and France",
-    "summary": "Italy and France are the only EU/EEA countries with locally acquired dengue this year. Italy's national health institute (ISS) counted 76 local cases by 3 November, unchanged from 27 October (73 by 20 October). On 20 October they were linked to 5 outbreaks plus 2 cases not linked to the others, in places including the provinces of Livorno, Lecce and Milan and a cluster in Cartigliano (Vicenza) that had reached 8 cases by 2 October. Italy's National Blood Centre added Rome to its list of affected areas on 2 October. France counts 8 cases in 5 episodes (data to 16 November). The total is well below the 2024 record of 304. ECDC reports weekly until November."
+    "summary": "Italy and France are the only EU/EEA countries with locally acquired dengue this year. Italy's national health institute (ISS) counted 76 local cases by 24 November, unchanged from 3 November. On 20 October the cases were linked to 5 outbreaks plus 2 cases not linked to the others, in places including the provinces of Livorno, Lecce and Milan and a cluster in Cartigliano (Vicenza) that had reached 8 cases by 2 October. Italy's National Blood Centre added Rome to its list of affected areas on 2 October. France counts 8 cases in 5 episodes (data to 16 November). The total is well below the 2024 record of 304. ECDC reports weekly until November."
   },
   "figures": [
     {
       "id": "cases",
       "label": "Locally acquired cases",
       "value": 84,
-      "note": "Italy 76 (ISS, 3 Nov) + France 8 (Santé publique France, 16 Nov). ECDC's latest EU/EEA total: 42 on 16 Sep, when no other country had local cases.",
+      "note": "Italy 76 (ISS, 24 Nov) + France 8 (Santé publique France, 16 Nov). ECDC's latest EU/EEA total: 42 on 16 Sep, when no other country had local cases.",
       "tone": "watch",
       "upIsBad": true
     },
@@ -40,15 +40,15 @@
       "id": "countries",
       "label": "Countries with local cases",
       "value": 2,
-      "note": "Italy and France (ECDC, 16 Sep; national data to 16 Nov for France, 3 Nov for Italy)",
+      "note": "Italy and France (ECDC, 16 Sep; national data to 16 Nov for France, 24 Nov for Italy)",
       "tone": "watch",
       "upIsBad": true
     },
     {
       "id": "chik",
       "label": "Local chikungunya cases (context)",
-      "value": 217,
-      "note": "France 216 in 31 episodes (Santé publique France, 16 Nov); Italy 1 (ISS, 3 Nov). Earlier: France 208 (2 Nov). A different virus spread by the same mosquito",
+      "value": 219,
+      "note": "France 218 in 31 episodes (Santé publique France, 30 Nov); Italy 1 (ISS, 24 Nov). Earlier: France 216 (16 Nov). A different virus spread by the same mosquito",
       "tone": "watch",
       "upIsBad": true
     },
@@ -139,12 +139,20 @@
         "countries": 2,
         "chik": 217
       }
+    },
+    {
+      "date": "2026-12-03",
+      "values": {
+        "cases": 84,
+        "countries": 2,
+        "chik": 219
+      }
     }
   ],
   "trend": {
     "title": "Locally acquired dengue cases per year, mainland EU/EEA",
     "unit": "Cases (ECDC)",
-    "note": "2026 is year to date from national reports (Italy 3 Nov, France 16 Nov). Excludes Madeira (Portugal), which had an outbreak in 2012 and 2 cases in 2025. Years with no ECDC entry had no reported local cases. Tap or hover a bar for its value.",
+    "note": "2026 is year to date from national reports (Italy 24 Nov, France 16 Nov). Excludes Madeira (Portugal), which had an outbreak in 2012 and 2 cases in 2025. Years with no ECDC entry had no reported local cases. Tap or hover a bar for its value.",
     "labelHeader": "Year",
     "valueHeader": "Local cases",
     "highlight": "2026",
@@ -229,7 +237,7 @@
       {
         "label": "2026",
         "value": 84,
-        "note": "year to date: Italy 76 (3 Nov), France 8 (16 Nov)"
+        "note": "year to date: Italy 76 (24 Nov), France 8 (16 Nov)"
       }
     ],
     "sources": [
@@ -905,6 +913,36 @@
           "url": "https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-30"
         }
       ]
+    },
+    {
+      "id": "2026-12-02-italy-local-dengue-stays-at-76-to-24-nov",
+      "date": "2026-12-02",
+      "kind": "official",
+      "title": "Italy: local dengue cases stay at 76 to 24 November",
+      "body": "Italian press reports on the ISS arbovirus surveillance update say 388 dengue cases were confirmed from 1 January to 24 November, of which 76 were locally acquired. No deaths are reported. One of 31 chikungunya cases was locally acquired.",
+      "sources": [
+        {
+          "name": "Quotidiano Sanità (ISS update, data to 24 Nov)",
+          "url": "https://www.quotidianosanita.it/?p=155532"
+        },
+        {
+          "name": "La Notizia Giornale (ISS update)",
+          "url": "https://www.lanotiziagiornale.it/?p=434338"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-france-chikungunya-at-218",
+      "date": "2026-12-02",
+      "kind": "official",
+      "title": "France: local chikungunya at 218 cases",
+      "body": "Santé publique France's bulletin of 2 December, with data to 30 November, counts 31 local chikungunya episodes with 218 cases, with no new outbreak since the previous week. It lists 36 local episodes in total.",
+      "sources": [
+        {
+          "name": "Santé publique France, bulletin of 2 December",
+          "url": "https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-8"
+        }
+      ]
     }
   ],
   "context": {
@@ -1078,7 +1116,7 @@
       "record": "2024 record"
     },
     "sources": "ISS, Santé publique France, ECDC",
-    "foot": "National data as of 16 Nov (France), 3 Nov (Italy) · updated weekly"
+    "foot": "National data as of 16 Nov (France dengue), 24 Nov (Italy) · updated weekly"
   },
   "postExtra": "Only Italy and France have reported local cases so far."
 }

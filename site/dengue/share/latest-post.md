@@ -1,3 +1,3 @@
-Dengue in Europe: France's 18 Nov bulletin keeps local dengue at 8 cases (data to 16 Nov); with Italy's 76 (ISS, to 3 Nov), 84 in all, against a record 304 in 2024. France's local chikungunya count is 216. https://nhlebe1.github.io/ai-scheduler-platform/dengue/
+Local dengue in Europe, 2026: Italy 76 (ISS, to 24 Nov) and France 8 (Santé publique France, to 16 Nov). Local chikungunya: France 218 (to 30 Nov), Italy 1. Sources and history: https://nhlebe1.github.io/ai-scheduler-platform/dengue/
 
-Sources: Santé publique France bulletin of 18 Nov (https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-30); ISS update via Quotidiano Sanità (https://www.quotidianosanita.it/cronache/arbovirosi-in-italia-790-casi-di-west-nile-e-61-decessi-dengue-376-contagi-e-76-autoctoni-il-nuovo-bollettino-iss/).
+Sources: Quotidiano Sanità (https://www.quotidianosanita.it/?p=155532); Santé publique France (https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-8).

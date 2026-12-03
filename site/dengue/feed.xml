@@ -5,8 +5,26 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/dengue/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/dengue/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/dengue/</id>
-  <updated>2026-11-22T19:00:00Z</updated>
+  <updated>2026-12-03T12:00:00Z</updated>
   <author><name>Dengue Tracker: Europe</name></author>
+  <entry>
+    <title>Italy: local dengue cases stay at 76 to 24 November</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/dengue/#2026-12-02-italy-local-dengue-stays-at-76-to-24-nov"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/dengue/#2026-12-02-italy-local-dengue-stays-at-76-to-24-nov</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>Italian press reports on the ISS arbovirus surveillance update say 388 dengue cases were confirmed from 1 January to 24 November, of which 76 were locally acquired. No deaths are reported. One of 31 chikungunya cases was locally acquired.</summary>
+    <content type="html">&lt;p&gt;Italian press reports on the ISS arbovirus surveillance update say 388 dengue cases were confirmed from 1 January to 24 November, of which 76 were locally acquired. No deaths are reported. One of 31 chikungunya cases was locally acquired.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.quotidianosanita.it/?p=155532"&gt;Quotidiano Sanità (ISS update, data to 24 Nov)&lt;/a&gt;, &lt;a href="https://www.lanotiziagiornale.it/?p=434338"&gt;La Notizia Giornale (ISS update)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>France: local chikungunya at 218 cases</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/dengue/#2026-12-02-france-chikungunya-at-218"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/dengue/#2026-12-02-france-chikungunya-at-218</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>Santé publique France's bulletin of 2 December, with data to 30 November, counts 31 local chikungunya episodes with 218 cases, with no new outbreak since the previous week. It lists 36 local episodes in total.</summary>
+    <content type="html">&lt;p&gt;Santé publique France's bulletin of 2 December, with data to 30 November, counts 31 local chikungunya episodes with 218 cases, with no new outbreak since the previous week. It lists 36 local episodes in total.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-8"&gt;Santé publique France, bulletin of 2 December&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>France: dengue unchanged at 8 cases, chikungunya at 216</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/dengue/#2026-11-18-france-dengue-unchanged-at-8"/>
