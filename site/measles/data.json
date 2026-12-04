@@ -1588,15 +1588,15 @@
       "date": "2026-12-01",
       "kind": "official",
       "title": "CDC lists 12 measles-related deaths",
-      "body": "CDC's website listed 12 measles-related deaths in the US in 2026, Reuters reported on 1 December, alongside 6,039 confirmed cases as of 24 November and 671 hospitalisations. CDC says its death count is subject to change as it reviews additional information, and that it now uses National Center for Health Statistics mortality data.",
+      "body": "CDC's website listed 12 measles-related deaths in the US in 2026, Reuters reported on 1 December, alongside 6,039 confirmed cases as of 24 November and 671 hospitalisations. Reuters reported that CDC now uses National Center for Health Statistics mortality data to track measles deaths.",
       "sources": [
         {
           "name": "Reuters via GV Wire",
           "url": "https://gvwire.com/2026/12/01/us-cdc-reports-12-measles-related-deaths-in-2026/"
         },
         {
-          "name": "Fox News",
-          "url": "https://www.foxnews.com/health/us-measles-surge-tops-6000-cases-12-deaths-cracks-immunity-fuel-outbreaks"
+          "name": "Medical Daily",
+          "url": "https://www.medicaldaily.com/cdc-measles-deaths-2026-state-tallies-holiday-travel-482000"
         }
       ]
     }
