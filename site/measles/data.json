@@ -25,7 +25,7 @@
   "status": {
     "level": "growing",
     "label": "Growing · elimination status lost",
-    "summary": "CDC counted 6,039 confirmed cases as of 24 November (CDC; its page was updated on 25 November for the federal holiday, with data updates to resume on 4 December). CDC data showed 671 hospitalisations, and CDC's website listed 12 measles-related deaths on 1 December (Reuters, Fox News), up from nine on 25 November. Pennsylvania's outbreak, centred on Lancaster County, has reached 1,707 cases in 46 counties, 349 hospitalisations and nine measles-associated deaths by the state's count (30 November). On 2 November New York State health officials announced a measles-associated death in northern New York, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000."
+    "summary": "CDC counted 6,039 confirmed cases as of 24 November (CDC; its page was updated on 25 November for the federal holiday, with data updates to resume on 4 December). CDC data showed 671 hospitalisations, and CDC's website listed 12 measles-related deaths on 1 December (Reuters, Medical Daily), up from nine on 25 November. Pennsylvania's outbreak, centred on Lancaster County, has reached 1,707 cases in 46 counties, 349 hospitalisations and nine measles-associated deaths by the state's count (30 November). On 2 November New York State health officials announced a measles-associated death in northern New York, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000."
   },
   "stage": {
     "title": "US elimination status",
@@ -90,7 +90,7 @@
       "id": "deaths",
       "label": "Deaths (CDC count)",
       "value": 12,
-      "note": "CDC website, 1 Dec update, cases as of 24 Nov (Reuters; Fox News). Earlier: CDC counted 9 as of 24 Nov (Reuters; LiveNOW), 6 as of 12 Nov and 4 as of 5 Nov. Pennsylvania's health department reports 9 under its own count (30 Nov)",
+      "note": "CDC website, 1 Dec update, cases as of 24 Nov (Reuters; Medical Daily). Earlier: CDC counted 9 as of 24 Nov (Reuters; LiveNOW), 6 as of 12 Nov and 4 as of 5 Nov. Pennsylvania's health department reports 9 under its own count (30 Nov)",
       "tone": "critical",
       "upIsBad": true
     }
