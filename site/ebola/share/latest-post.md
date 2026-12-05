@@ -1,3 +1,3 @@
-Ebola in DR Congo: CDC lists 12,366 confirmed cases and 6,082 deaths as of 29 Nov. ECDC lists 12,484 and 6,162 with data to 1 Dec, matching figures announced by DR Congo's government. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
+Ebola in DR Congo: WHO counts 12,550 confirmed cases and 6,209 deaths as of 2 Dec. CDC's summary listed 12,366 and 6,082 as of 29 Nov. Sources and history: https://nhlebe1.github.io/ai-scheduler-platform/ebola/
 
-Sources: CDC (https://www.cdc.gov/ebola/situation-summary/index.html); ECDC (https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026); WAM (https://www.wam.ae/en/article/c3kdsi3-ebola-death-toll-reaches-6162-congo-cases-exceed).
+Sources: WHO Disease Outbreak News (https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632); CDC (https://www.cdc.gov/ebola/situation-summary/index.html).

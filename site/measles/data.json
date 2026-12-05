@@ -386,7 +386,7 @@
       "North Dakota": 38
     },
     "notes": {
-      "Pennsylvania": "State health dept, 2 Dec (FOX 29; Northeast Times). 46 counties, 9 measles-associated deaths. 349 hospitalisations on 30 Nov.",
+      "Pennsylvania": "State health dept, 2 Dec (NBC10 Philadelphia; Northeast Times). 46 counties, 9 measles-associated deaths. 349 hospitalisations on 30 Nov.",
       "South Carolina": "2026 cases, 6 Oct. Outbreak declared over in April.",
       "Utah": "CDC map, 1 Oct.",
       "Wisconsin": "State health dept, 29 Sep. Outbreak in Lafayette, Iowa and Grant counties.",
@@ -403,12 +403,12 @@
     "note": "Latest sourced count for each state; dates vary (see each state). 45 states have reported cases this year; states not listed aren't tracked here yet.",
     "sources": [
       {
-        "name": "FOX 29 (2 Dec)",
-        "url": "https://fox29.com/news/pennsylvania-measles-outbreak-reaches-1771-cases-across-46-counties-64-new-infections"
+        "name": "NBC10 Philadelphia",
+        "url": "https://www.nbcphiladelphia.com/news/local/measles-cases-continue-to-climb-across-pennsylvania-here-are-the-latest-numbers/4506250/"
       },
       {
         "name": "Northeast Times (2 Dec)",
-        "url": "https://northeasttimes.com/?p=166963"
+        "url": "https://northeasttimes.com/2026/12/03/pennsylvania-measles-cases-1771-december-2026/"
       },
       {
         "name": "River Reporter (6 Nov)",
@@ -693,7 +693,7 @@
       "who": "Pennsylvania Department of Health",
       "kind": "official",
       "date": "2026-12-02",
-      "text": "1,771 cases in 46 counties and 9 measles-associated deaths (FOX 29; Northeast Times)."
+      "text": "1,771 cases in 46 counties and 9 measles-associated deaths (NBC10 Philadelphia; Northeast Times)."
     },
     {
       "who": "Pennsylvania Department of Health",
@@ -1634,15 +1634,15 @@
       "date": "2026-12-02",
       "kind": "official",
       "title": "Pennsylvania: 1,771 cases in 46 counties",
-      "body": "The state health department's update of 2 December counts 1,771 confirmed measles cases in 46 counties, 64 more than on 30 November, FOX 29 reported. Northeast Times reported nine measles-associated deaths.",
+      "body": "The state health department's update of 2 December counts 1,771 confirmed measles cases in 46 counties, 64 more than on 30 November, NBC10 Philadelphia reported. Northeast Times reported nine measles-associated deaths.",
       "sources": [
         {
-          "name": "FOX 29",
-          "url": "https://fox29.com/news/pennsylvania-measles-outbreak-reaches-1771-cases-across-46-counties-64-new-infections"
+          "name": "NBC10 Philadelphia",
+          "url": "https://www.nbcphiladelphia.com/news/local/measles-cases-continue-to-climb-across-pennsylvania-here-are-the-latest-numbers/4506250/"
         },
         {
           "name": "Northeast Times",
-          "url": "https://northeasttimes.com/?p=166963"
+          "url": "https://northeasttimes.com/2026/12/03/pennsylvania-measles-cases-1771-december-2026/"
         }
       ]
     },
@@ -1810,7 +1810,7 @@
       "outbreaks": "New outbreaks",
       "deaths": "Deaths (CDC)"
     },
-    "sources": "CDC, Contagion Live, The Washington Post, FOX 29, PAHO",
+    "sources": "CDC, Contagion Live, The Washington Post, NBC10 Philadelphia, PAHO",
     "foot": "CDC data as of 3 Dec · updated weekly"
   },
   "postExtra": "CDC counts 6,943 US cases (3 Dec) and 12 measles-related deaths; Pennsylvania's health department reports 1,771 cases and nine deaths (2 Dec)."

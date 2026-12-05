@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-05T19:30:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
+  <entry>
+    <title>WHO: 12,550 confirmed cases and 6,209 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.</summary>
+    <content type="html">&lt;p&gt;WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"&gt;WHO Disease Outbreak News (DON632)&lt;/a&gt;, &lt;a href="https://world-today-journal.com/dr-congo-ebola-outbreak-tops-12550-cases-6209-deaths-as-vaccine-trials-test-bundibugyo-candidate/"&gt;World Today Journal&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>CDC: 12,366 confirmed cases and 6,082 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-03-cdc-12-366-confirmed-cases"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>ECDC's update of 27 October counts 10,141 confirmed cases and 4,928 deaths in DR Congo, from data up to 26 October, up from the 10,060 cases and 4,887 deaths DR Congo's public health institute reported as of 25 October. UN News, citing the Congolese health ministry, also reported 10,141 cases as of 26 October.</summary>
     <content type="html">&lt;p&gt;ECDC's update of 27 October counts 10,141 confirmed cases and 4,928 deaths in DR Congo, from data up to 26 October, up from the 10,060 cases and 4,887 deaths DR Congo's public health institute reported as of 25 October. UN News, citing the Congolese health ministry, also reported 10,141 cases as of 26 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;, &lt;a href="https://news.un.org/en/story/2026/10/1168689"&gt;UN News (28 Oct)&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>DR Congo passes 10,000 confirmed Ebola cases</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-25-dr-congo-passes-10-000-confirmed"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-25-dr-congo-passes-10-000-confirmed</id>
-    <updated>2026-10-25T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>DR Congo's public health institute (INSP) reports 10,060 confirmed cases and 4,887 deaths as of 25 October, in 66 health zones across eight provinces, Reuters and Al Jazeera reported on 27 October. ECDC's update of 25 October, covering data to 24 October, counted 9,964 cases and 4,851 deaths.</summary>
-    <content type="html">&lt;p&gt;DR Congo's public health institute (INSP) reports 10,060 confirmed cases and 4,887 deaths as of 25 October, in 66 health zones across eight provinces, Reuters and Al Jazeera reported on 27 October. ECDC's update of 25 October, covering data to 24 October, counted 9,964 cases and 4,851 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.usnews.com/news/world/articles/2026-10-27/congos-ebola-infections-surpass-10-000-government-says"&gt;Reuters via U.S. News (27 Oct)&lt;/a&gt;, &lt;a href="https://www.aljazeera.com/news/2026/10/27/ebola-cases-in-dr-congo-surpass-10000-in-fastest-growing-outbreak"&gt;Al Jazeera (27 Oct)&lt;/a&gt;, &lt;a href="https://watchers.news/2026/10/27/bundibugyo-ebola-outbreak-passes-10-000-confirmed-cases-in-drc/"&gt;The Watchers (27 Oct)&lt;/a&gt;, &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

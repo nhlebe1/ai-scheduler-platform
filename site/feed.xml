@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-05T19:30:00Z</updated>
   <author><name>Outbreak Ledger</name></author>
+  <entry>
+    <title>Ebola · DR Congo: WHO: 12,550 confirmed cases and 6,209 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.</summary>
+    <content type="html">&lt;p&gt;WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"&gt;WHO Disease Outbreak News (DON632)&lt;/a&gt;, &lt;a href="https://world-today-journal.com/dr-congo-ebola-outbreak-tops-12550-cases-6209-deaths-as-vaccine-trials-test-bundibugyo-candidate/"&gt;World Today Journal&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Measles · US: CDC: 6,943 cases as of 3 December</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-cdc-6-943-cases-as-of"/>
@@ -40,8 +49,8 @@
     <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-02-pennsylvania-1-771-cases-in</id>
     <updated>2026-12-02T12:00:00Z</updated>
     <category term="official"/>
-    <summary>The state health department's update of 2 December counts 1,771 confirmed measles cases in 46 counties, 64 more than on 30 November, FOX 29 reported. Northeast Times reported nine measles-associated deaths.</summary>
-    <content type="html">&lt;p&gt;The state health department's update of 2 December counts 1,771 confirmed measles cases in 46 counties, 64 more than on 30 November, FOX 29 reported. Northeast Times reported nine measles-associated deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://fox29.com/news/pennsylvania-measles-outbreak-reaches-1771-cases-across-46-counties-64-new-infections"&gt;FOX 29&lt;/a&gt;, &lt;a href="https://northeasttimes.com/?p=166963"&gt;Northeast Times&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>The state health department's update of 2 December counts 1,771 confirmed measles cases in 46 counties, 64 more than on 30 November, NBC10 Philadelphia reported. Northeast Times reported nine measles-associated deaths.</summary>
+    <content type="html">&lt;p&gt;The state health department's update of 2 December counts 1,771 confirmed measles cases in 46 counties, 64 more than on 30 November, NBC10 Philadelphia reported. Northeast Times reported nine measles-associated deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.nbcphiladelphia.com/news/local/measles-cases-continue-to-climb-across-pennsylvania-here-are-the-latest-numbers/4506250/"&gt;NBC10 Philadelphia&lt;/a&gt;, &lt;a href="https://northeasttimes.com/2026/12/03/pennsylvania-measles-cases-1771-december-2026/"&gt;Northeast Times&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Dengue · Europe: Italy: local dengue cases stay at 76 to 24 November</title>
@@ -330,15 +339,6 @@
     <category term="official"/>
     <summary>The ISS arbovirus surveillance update with data to 3 November counts 376 confirmed dengue cases from 1 January; 76 were locally acquired, linked to 5 outbreaks plus 2 cases not linked to the others. No deaths are reported. One of 30 chikungunya cases was locally acquired.</summary>
     <content type="html">&lt;p&gt;The ISS arbovirus surveillance update with data to 3 November counts 376 confirmed dengue cases from 1 January; 76 were locally acquired, linked to 5 outbreaks plus 2 cases not linked to the others. No deaths are reported. One of 30 chikungunya cases was locally acquired.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.quotidianosanita.it/cronache/arbovirosi-in-italia-790-casi-di-west-nile-e-61-decessi-dengue-376-contagi-e-76-autoctoni-il-nuovo-bollettino-iss/"&gt;Quotidiano Sanità (ISS update, data to 3 Nov)&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: CDC situation summary lists 10,668 confirmed cases in DR Congo</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-05-cdc-situation-summary-lists-10668-confirmed"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-05-cdc-situation-summary-lists-10668-confirmed</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>CDC's situation summary, updated on 5 November, lists 10,668 confirmed cases and 5,198 confirmed deaths in DR Congo as of 3 November. It also lists Kenya's nine cases and two deaths and Nigeria's one case, and says the overall risk to the American public remains low.</summary>
-    <content type="html">&lt;p&gt;CDC's situation summary, updated on 5 November, lists 10,668 confirmed cases and 5,198 confirmed deaths in DR Congo as of 3 November. It also lists Kenya's nine cases and two deaths and Nigeria's one case, and says the overall risk to the American public remains low.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/ebola/situation-summary/index.html"&gt;CDC: current situation&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Cholera · Global: WHO's Tedros: more than 60,000 cases and 1,800 deaths in DR Congo this year</title>
