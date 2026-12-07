@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, Africa CDC, ECDC, CDC and national health ministry reports and named news outlets. It is not medical or travel advice. If you have a new rash or sores, or think you were exposed to mpox, contact a doctor or sexual health clinic about testing and vaccination."
   },
-  "updated": "2026-11-17T12:00:00Z",
-  "checked": "2026-12-07T06:41:32Z",
+  "updated": "2026-12-07T18:41:44Z",
+  "checked": "2026-12-07T18:41:44Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "social": {
@@ -852,6 +852,19 @@
         {
           "name": "ECDC: mpox periodic monitoring, 13 Nov",
           "url": "https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-ecdc-five-clade-ia-cases",
+      "date": "2026-12-01",
+      "kind": "international",
+      "title": "ECDC: five clade Ia cases reported in Germany",
+      "body": "ECDC's event page of 1 December reports that Germany notified five mpox cases caused by clade Ia between 28 October and 5 November. Sequencing showed the viruses were very closely related. Three cases needed hospital care and, as of 27 November, three had recovered.",
+      "sources": [
+        {
+          "name": "ECDC: mpox clade Ia, Germany, 1 Dec",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01"
         }
       ]
     }

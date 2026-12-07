@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-05T19:30:00Z</updated>
+  <updated>2026-12-07T18:41:44Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Ebola · DR Congo: WHO: 12,550 confirmed cases and 6,209 deaths</title>
@@ -78,6 +78,15 @@
     <category term="official"/>
     <summary>CDC's website listed 12 measles-related deaths in the US in 2026, Reuters reported on 1 December, alongside 6,039 confirmed cases as of 24 November and 671 hospitalisations. Reuters reported that CDC now uses National Center for Health Statistics mortality data to track measles deaths.</summary>
     <content type="html">&lt;p&gt;CDC's website listed 12 measles-related deaths in the US in 2026, Reuters reported on 1 December, alongside 6,039 confirmed cases as of 24 November and 671 hospitalisations. Reuters reported that CDC now uses National Center for Health Statistics mortality data to track measles deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://gvwire.com/2026/12/01/us-cdc-reports-12-measles-related-deaths-in-2026/"&gt;Reuters via GV Wire&lt;/a&gt;, &lt;a href="https://www.medicaldaily.com/cdc-measles-deaths-2026-state-tallies-holiday-travel-482000"&gt;Medical Daily&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Mpox · Africa &amp; world: ECDC: five clade Ia cases reported in Germany</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-01-ecdc-five-clade-ia-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-01-ecdc-five-clade-ia-cases</id>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>ECDC's event page of 1 December reports that Germany notified five mpox cases caused by clade Ia between 28 October and 5 November. Sequencing showed the viruses were very closely related. Three cases needed hospital care and, as of 27 November, three had recovered.</summary>
+    <content type="html">&lt;p&gt;ECDC's event page of 1 December reports that Germany notified five mpox cases caused by clade Ia between 28 October and 5 November. Sequencing showed the viruses were very closely related. Three cases needed hospital care and, as of 27 November, three had recovered.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-sti-00021/2026-12-01"&gt;ECDC: mpox clade Ia, Germany, 1 Dec&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: Pennsylvania: 1,707 cases in 46 counties</title>
@@ -357,14 +366,5 @@
     <category term="official"/>
     <summary>Santé publique France's bulletin of 4 November, with data to 2 November, counts 5 local dengue episodes with 8 cases, with no new dengue episode since the previous week. Separately (chikungunya, a different virus): 30 local episodes with 208 cases, one more episode than the week before. Enhanced surveillance runs until 30 November.</summary>
     <content type="html">&lt;p&gt;Santé publique France's bulletin of 4 November, with data to 2 November, counts 5 local dengue episodes with 8 cases, with no new dengue episode since the previous week. Separately (chikungunya, a different virus): 30 local episodes with 208 cases, one more episode than the week before. Enhanced surveillance runs until 30 November.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.santepubliquefrance.fr/index.php/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-6"&gt;Santé publique France bulletin, 4 Nov&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Mpox · Africa &amp; world: Stanislaus County, California, reports four mpox cases, two clade I</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-10-29-stanislaus-county-reports-four"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-10-29-stanislaus-county-reports-four</id>
-    <updated>2026-10-29T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Stanislaus County's health agency announced four mpox cases on 29 October. The state health department confirmed two as clade I; results for the other two were pending. The county's public health officer said the risk to the general public remains low.</summary>
-    <content type="html">&lt;p&gt;Stanislaus County's health agency announced four mpox cases on 29 October. The state health department confirmed two as clade I; results for the other two were pending. The county's public health officer said the risk to the general public remains low.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/us/articles/stanislaus-county-reports-four-confirmed-220624371.html"&gt;Yahoo News&lt;/a&gt;, &lt;a href="https://www.medicaldaily.com/stanislaus-county-four-mpox-cases-two-clade-i-480635"&gt;Medical Daily&lt;/a&gt;, &lt;a href="https://outbreaknewstoday.substack.com/p/california-clade-1-mpox-cases-reported"&gt;Outbreak News Today&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
