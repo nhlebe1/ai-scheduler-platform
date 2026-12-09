@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/measles/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-09T08:00:00Z</updated>
   <author><name>US Measles Tracker</name></author>
+  <entry>
+    <title>Pennsylvania: 1,820 cases in 46 counties</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-07-pennsylvania-1-820-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-07-pennsylvania-1-820-cases-in</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The state health department's update of 7 December counts 1,820 confirmed measles cases in 46 counties and nine measles-associated deaths this year, Reuters and WTAJ reported.</summary>
+    <content type="html">&lt;p&gt;The state health department's update of 7 December counts 1,820 confirmed measles cases in 46 counties and nine measles-associated deaths this year, Reuters and WTAJ reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/us/articles/pennsylvania-reports-1-820-measles-193416098.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.2822news.com/news/confirmed-pa-measles-cases-increase-in-latest-doh-update/"&gt;WTAJ&lt;/a&gt;, &lt;a href="https://butlerradio.com/measles-cases-continue-to-spread-across-pa/"&gt;ButlerRadio.com&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>CDC: 6,943 cases as of 3 December</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-cdc-6-943-cases-as-of"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>CDC added a third measles death to its national count, up from two. Reuters and Al Jazeera report that CDC confirmed it after the National Center for Health Statistics verified that measles was listed as the underlying cause of death on a death certificate. CDC has not said where the death occurred and says its count could change as reviews continue. Pennsylvania's own count is five.</summary>
     <content type="html">&lt;p&gt;CDC added a third measles death to its national count, up from two. Reuters and Al Jazeera report that CDC confirmed it after the National Center for Health Statistics verified that measles was listed as the underlying cause of death on a death certificate. CDC has not said where the death occurred and says its count could change as reviews continue. Pennsylvania's own count is five.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/us/articles/us-cdc-confirms-third-measles-125553347.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.aljazeera.com/news/2026/10/20/cdc-reports-third-measles-death-in-the-united-states-this-year"&gt;Al Jazeera&lt;/a&gt;, &lt;a href="https://thehill.com/policy/healthcare/6160524-cdc-confirms-third-measles-death/amp/"&gt;The Hill&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Pennsylvania: 1,286 cases in 42 counties</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-10-19-pennsylvania-1-286-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-10-19-pennsylvania-1-286-cases-in</id>
-    <updated>2026-10-19T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update counts 1,286 confirmed cases, 247 hospitalisations and 5 confirmed measles-associated deaths, 26 more cases than its previous update on 16 October. The department said it is investigating a further reported death in Franklin County.</summary>
-    <content type="html">&lt;p&gt;The state health department's update counts 1,286 confirmed cases, 247 hospitalisations and 5 confirmed measles-associated deaths, 26 more cases than its previous update on 16 October. The department said it is investigating a further reported death in Franklin County.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out11"&gt;Pennsylvania Dept. of Health&lt;/a&gt;, &lt;a href="https://1027wbow.com/2026/10/19/pennsylvania-measles-cases-rise-to-1286-state-health-department-says/"&gt;Reuters via WBOW&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

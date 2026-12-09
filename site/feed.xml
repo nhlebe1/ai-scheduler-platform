@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-07T18:41:44Z</updated>
+  <updated>2026-12-09T08:00:00Z</updated>
   <author><name>Outbreak Ledger</name></author>
+  <entry>
+    <title>Measles · US: Pennsylvania: 1,820 cases in 46 counties</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-07-pennsylvania-1-820-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-07-pennsylvania-1-820-cases-in</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The state health department's update of 7 December counts 1,820 confirmed measles cases in 46 counties and nine measles-associated deaths this year, Reuters and WTAJ reported.</summary>
+    <content type="html">&lt;p&gt;The state health department's update of 7 December counts 1,820 confirmed measles cases in 46 counties and nine measles-associated deaths this year, Reuters and WTAJ reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/us/articles/pennsylvania-reports-1-820-measles-193416098.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.2822news.com/news/confirmed-pa-measles-cases-increase-in-latest-doh-update/"&gt;WTAJ&lt;/a&gt;, &lt;a href="https://butlerradio.com/measles-cases-continue-to-spread-across-pa/"&gt;ButlerRadio.com&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Ebola · DR Congo: WHO: 12,550 confirmed cases and 6,209 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases"/>
@@ -249,15 +258,6 @@
     <category term="media"/>
     <summary>The Wall Street Journal reported on 13 November that the US has lost the measles elimination status it has held since 2000, after a PAHO commission reviewed the country from 10 to 13 November, Reuters reported. PAHO has not yet published its findings.</summary>
     <content type="html">&lt;p&gt;The Wall Street Journal reported on 13 November that the US has lost the measles elimination status it has held since 2000, after a PAHO commission reviewed the country from 10 to 13 November, Reuters reported. PAHO has not yet published its findings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.usnews.com/news/top-news/articles/2026-11-13/us-loses-measles-free-status-after-continued-spread-of-the-disease-wsj-reports"&gt;Reuters via U.S. News (citing the Wall Street Journal)&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/reports-say-us-loses-measles-elimination-status-after-26-years"&gt;Contagion Live&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Measles · US: Pennsylvania: 1,542 cases in 46 counties, seven deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-13-pennsylvania-1-542-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-13-pennsylvania-1-542-cases-in</id>
-    <updated>2026-11-13T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update of 13 November counts 1,542 confirmed cases in 46 counties, 37 more than on 9 November, with 305 hospitalisations. The department confirmed a seventh measles-associated death this year. Five cases were in vaccinated people. CDC's count of six deaths was as of 12 November.</summary>
-    <content type="html">&lt;p&gt;The state health department's update of 13 November counts 1,542 confirmed cases in 46 counties, 37 more than on 9 November, with 305 hospitalisations. The department confirmed a seventh measles-associated death this year. Five cases were in vaccinated people. CDC's count of six deaths was as of 12 November.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-confirms-seventh-measles-associated-deat"&gt;Pennsylvania Department of Health (13 Nov)&lt;/a&gt;, &lt;a href="https://www.wpxi.com/news/local/7th-pennsylvania-resident-dies-measles-state-health-officials-say/UEALOBYJZJG6LODNZYTGTKNMCQ/"&gt;WPXI&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Mpox · Africa &amp; world: ECDC: 219 clade I cases from 15 EU/EEA countries in October</title>
