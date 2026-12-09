@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-05T19:30:00Z</updated>
+  <updated>2026-12-09T19:00:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
   <entry>
     <title>WHO: 12,550 confirmed cases and 6,209 deaths</title>
@@ -51,6 +51,15 @@
     <category term="media"/>
     <summary>Government data show 12,021 confirmed Ebola cases, including 5,904 deaths, in DR Congo, Reuters and CBC News reported on 26 November. CDC's situation summary had listed 11,680 cases and 5,715 deaths as of 18 November.</summary>
     <content type="html">&lt;p&gt;Government data show 12,021 confirmed Ebola cases, including 5,904 deaths, in DR Congo, Reuters and CBC News reported on 26 November. CDC's situation summary had listed 11,680 cases and 5,715 deaths as of 18 November.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.tradingview.com/news/reuters.com,2026:newsml_S8N45H02T:0-congo-s-ebola-cases-surpass-12-000-government-data-shows/"&gt;Reuters: Congo's Ebola cases surpass 12,000, government data shows&lt;/a&gt;, &lt;a href="https://www.cbc.ca/news/health/ebola-tops-12000-cases-outbreak-9.7436970?cmp=rss"&gt;CBC News&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>CDC extends rule covering green card holders</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-25-cdc-extends-rule-covering-green"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-25-cdc-extends-rule-covering-green</id>
+    <updated>2026-11-25T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>A Federal Register notice published on 25 November extends, for up to six months, the CDC rule that lets its Ebola entry suspensions apply to lawful permanent residents; US citizens and nationals remain exempt. The separate entry suspension order runs through 10 December.</summary>
+    <content type="html">&lt;p&gt;A Federal Register notice published on 25 November extends, for up to six months, the CDC rule that lets its Ebola entry suspensions apply to lawful permanent residents; US citizens and nationals remain exempt. The separate entry suspension order runs through 10 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.envoyglobal.com/news-alert/cdc-extends-rule-subjecting-green-card-holders-to-ebola-entry-bans/"&gt;Envoy Global&lt;/a&gt;, &lt;a href="https://www.techtimes.com/articles/331548/20261125/cdc-extends-ebola-entry-ban-authority-over-green-card-holders-six-months-skips-public-comment.htm"&gt;TechTimes&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>CDC: 11,680 confirmed cases and 5,715 deaths</title>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>Nigeria's health minister approved the evacuation of the patient confirmed on 20 October, who was moved to Switzerland on 26 October. Nigeria's centre for disease control (NCDC) said it was following 54 primary contacts, monitored for 21 days from their last possible exposure.</summary>
     <content type="html">&lt;p&gt;Nigeria's health minister approved the evacuation of the patient confirmed on 20 October, who was moved to Switzerland on 26 October. Nigeria's centre for disease control (NCDC) said it was following 54 primary contacts, monitored for 21 days from their last possible exposure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.wsls.com/health/2026/10/26/nigeria-evacuates-ebola-patient-to-switzerland-as-authorities-monitor-52-contacts/"&gt;AP via WSLS&lt;/a&gt;, &lt;a href="https://www.channelstv.com/2026/10/26/ebola-nigeria-has-54-primary-contacts-now-many-are-in-quarantine-says-ncdc/"&gt;Channels TV (26 Oct)&lt;/a&gt;, &lt;a href="https://tribuneonlineng.com/ebola-ncdc-records-one-new-suspected-case-tracks-54-contacts/"&gt;Tribune Online&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ECDC: 10,141 confirmed cases and 4,928 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-26-ecdc-10-141-confirmed-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-26-ecdc-10-141-confirmed-cases</id>
-    <updated>2026-10-26T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>ECDC's update of 27 October counts 10,141 confirmed cases and 4,928 deaths in DR Congo, from data up to 26 October, up from the 10,060 cases and 4,887 deaths DR Congo's public health institute reported as of 25 October. UN News, citing the Congolese health ministry, also reported 10,141 cases as of 26 October.</summary>
-    <content type="html">&lt;p&gt;ECDC's update of 27 October counts 10,141 confirmed cases and 4,928 deaths in DR Congo, from data up to 26 October, up from the 10,060 cases and 4,887 deaths DR Congo's public health institute reported as of 25 October. UN News, citing the Congolese health ministry, also reported 10,141 cases as of 26 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;, &lt;a href="https://news.un.org/en/story/2026/10/1168689"&gt;UN News (28 Oct)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

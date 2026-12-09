@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, CDC, ECDC, Africa CDC and national health ministry reports and named news outlets. It is not medical or travel advice. If you develop fever within 21 days of being in an affected area, call a doctor before going to a clinic."
   },
-  "updated": "2026-12-05T19:30:00Z",
-  "checked": "2026-12-09T18:41:24Z",
+  "updated": "2026-12-09T19:00:00Z",
+  "checked": "2026-12-09T19:00:00Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/ebola/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/ebola/",
   "social": {
@@ -2301,6 +2301,23 @@
         {
           "name": "World Today Journal",
           "url": "https://world-today-journal.com/dr-congo-ebola-outbreak-tops-12550-cases-6209-deaths-as-vaccine-trials-test-bundibugyo-candidate/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-cdc-extends-rule-covering-green",
+      "date": "2026-11-25",
+      "kind": "official",
+      "title": "CDC extends rule covering green card holders",
+      "body": "A Federal Register notice published on 25 November extends, for up to six months, the CDC rule that lets its Ebola entry suspensions apply to lawful permanent residents; US citizens and nationals remain exempt. The separate entry suspension order runs through 10 December.",
+      "sources": [
+        {
+          "name": "Envoy Global",
+          "url": "https://www.envoyglobal.com/news-alert/cdc-extends-rule-subjecting-green-card-holders-to-ebola-entry-bans/"
+        },
+        {
+          "name": "TechTimes",
+          "url": "https://www.techtimes.com/articles/331548/20261125/cdc-extends-ebola-entry-ban-authority-over-green-card-holders-six-months-skips-public-comment.htm"
         }
       ]
     }
