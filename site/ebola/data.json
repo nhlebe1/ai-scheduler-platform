@@ -63,7 +63,7 @@
       "id": "countries",
       "label": "Other countries with cases",
       "value": 4,
-      "note": "Uganda (ended 27 Aug), France (1, recovered), Kenya (9 cases, 2 died; Kenya MoH, 23 Oct; last patient discharged 11 Nov, Africanews, ABC News), Nigeria (1 imported case; WHO Africa, 20 Oct; declared Ebola-free 7 Dec, Al Jazeera, Nairametrics)",
+      "note": "Uganda (ended 27 Aug), France (1, recovered), Kenya (9 cases, 2 died; Kenya MoH, 23 Oct; last patient discharged 11 Nov, Africanews, ABC News), Nigeria (1 imported case; WHO Africa, 20 Oct; declared Ebola-free 7 Dec, Reuters, allAfrica)",
       "tone": "watch",
       "upIsBad": true
     },
@@ -843,7 +843,7 @@
     {
       "label": "Nigeria contact follow-up",
       "status": "done",
-      "note": "54 primary contacts being followed (NCDC, 26 Oct); the patient was evacuated to Switzerland on 26 Oct; Nigeria's government declared the country Ebola-free on 7 Dec after 42 days without a new confirmed case (Al Jazeera, Nairametrics)",
+      "note": "54 primary contacts being followed (NCDC, 26 Oct); the patient was evacuated to Switzerland on 26 Oct; Nigeria's government declared the country Ebola-free on 7 Dec after 42 days without a new confirmed case (Reuters, allAfrica)",
       "date": "2026-12-07"
     },
     {
@@ -2330,12 +2330,12 @@
       "body": "Nigeria's government declared the country Ebola-free on 7 December, after 42 days without a new confirmed case. The country had one imported case, confirmed on 20 October.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"
+          "name": "Reuters via U.S. News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-07/nigeria-declared-ebola-free-after-no-new-cases-found"
         },
         {
-          "name": "Nairametrics",
-          "url": "https://nairametrics.com/2026/12/07/fg-declares-nigeria-ebola-free-after-42-days-without-new-case/"
+          "name": "allAfrica",
+          "url": "https://allafrica.com/stories/202612070242.html"
         }
       ]
     }
