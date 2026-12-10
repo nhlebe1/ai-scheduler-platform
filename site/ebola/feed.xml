@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-10T12:00:00Z</updated>
+  <updated>2026-12-10T19:30:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
+  <entry>
+    <title>CDC: 12,888 confirmed cases and 6,416 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-cdc-12-888-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-cdc-12-888-confirmed-cases</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>CDC's situation summary lists 12,888 confirmed Ebola cases and 6,416 confirmed deaths in DR Congo as of 7 December. Xinhua reported the same totals on 10 December. WHO's Disease Outbreak News had counted 12,550 cases and 6,209 deaths as of 2 December.</summary>
+    <content type="html">&lt;p&gt;CDC's situation summary lists 12,888 confirmed Ebola cases and 6,416 confirmed deaths in DR Congo as of 7 December. Xinhua reported the same totals on 10 December. WHO's Disease Outbreak News had counted 12,550 cases and 6,209 deaths as of 2 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/ebola/situation-summary/index.html"&gt;CDC situation summary&lt;/a&gt;, &lt;a href="https://english.news.cn/africa/20261210/7cf514c35e5a4a57bcff7ea8c9edc02a/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Nigeria declared Ebola-free</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-07-nigeria-declared-ebola-free"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>ECDC's update of 28 October counts 10,193 confirmed cases and 4,960 deaths in DR Congo, from data up to 27 October, up from the 10,141 cases and 4,928 deaths in its update of 27 October, from data up to 26 October.</summary>
     <content type="html">&lt;p&gt;ECDC's update of 28 October counts 10,193 confirmed cases and 4,960 deaths in DR Congo, from data up to 27 October, up from the 10,141 cases and 4,928 deaths in its update of 27 October, from data up to 26 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Kenya releases the first 20 Ebola contacts from quarantine</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-26-kenya-releases-first-20-ebola"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-26-kenya-releases-first-20-ebola</id>
-    <updated>2026-10-26T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Kenya's health ministry released the first 20 contacts after 21 days of monitoring without symptoms. Health Director-General Patrick Amoth said the outbreak is not over; the remaining 98 contacts are expected to leave quarantine in four waves from 3 November, based on individual health assessments, Reuters reported.</summary>
-    <content type="html">&lt;p&gt;Kenya's health ministry released the first 20 contacts after 21 days of monitoring without symptoms. Health Director-General Patrick Amoth said the outbreak is not over; the remaining 98 contacts are expected to leave quarantine in four waves from 3 November, based on individual health assessments, Reuters reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ksl.com/article/51641130/kenya-releases-first-ebola-contacts-from-quarantine-milestone-in-containment-efforts"&gt;Reuters via KSL&lt;/a&gt;, &lt;a href="https://capitalfm.africa/kenya-releases-first-20-ebola-contacts-after-21-day-monitoring-period/"&gt;Capital FM&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
