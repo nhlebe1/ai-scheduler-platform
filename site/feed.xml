@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-09T19:00:00Z</updated>
+  <updated>2026-12-10T12:00:00Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Measles · US: Pennsylvania: 1,820 cases in 46 counties</title>
@@ -15,6 +15,15 @@
     <category term="official"/>
     <summary>The state health department's update of 7 December counts 1,820 confirmed measles cases in 46 counties and nine measles-associated deaths this year, Reuters and WTAJ reported.</summary>
     <content type="html">&lt;p&gt;The state health department's update of 7 December counts 1,820 confirmed measles cases in 46 counties and nine measles-associated deaths this year, Reuters and WTAJ reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/us/articles/pennsylvania-reports-1-820-measles-193416098.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.2822news.com/news/confirmed-pa-measles-cases-increase-in-latest-doh-update/"&gt;WTAJ&lt;/a&gt;, &lt;a href="https://butlerradio.com/measles-cases-continue-to-spread-across-pa/"&gt;ButlerRadio.com&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Ebola · DR Congo: Nigeria declared Ebola-free</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-07-nigeria-declared-ebola-free"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-07-nigeria-declared-ebola-free</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="media"/>
+    <summary>Nigeria's government declared the country Ebola-free on 7 December, after 42 days without a new confirmed case. The country had one imported case, confirmed on 20 October.</summary>
+    <content type="html">&lt;p&gt;Nigeria's government declared the country Ebola-free on 7 December, after 42 days without a new confirmed case. The country had one imported case, confirmed on 20 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"&gt;Al Jazeera&lt;/a&gt;, &lt;a href="https://nairametrics.com/2026/12/07/fg-declares-nigeria-ebola-free-after-42-days-without-new-case/"&gt;Nairametrics&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ebola · DR Congo: WHO: 12,550 confirmed cases and 6,209 deaths</title>
@@ -321,15 +330,6 @@
     <category term="international"/>
     <summary>ECDC's update of 10 November, with data up to 8 November, counts 10,990 confirmed cases and 5,354 deaths in DR Congo. ECDC notes that the data DR Congo reports are under continuous review and harmonisation.</summary>
     <content type="html">&lt;p&gt;ECDC's update of 10 November, with data up to 8 November, counts 10,990 confirmed cases and 5,354 deaths in DR Congo. ECDC notes that the data DR Congo reports are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-10"&gt;ECDC: Ebola disease outbreak caused by Bundibugyo virus, 10 Nov&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: CDC extends the US entry suspension to 10 December</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-10-cdc-extends-the-entry-suspension"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-10-cdc-extends-the-entry-suspension</id>
-    <updated>2026-11-10T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>A CDC order issued on 10 November keeps in place the suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days. It remains in effect through 10 December unless amended or rescinded earlier.</summary>
-    <content type="html">&lt;p&gt;A CDC order issued on 10 November keeps in place the suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days. It remains in effect through 10 December unless amended or rescinded earlier.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.visaverge.com/legal/cdc-keeps-entry-suspension-for-covered-aliens-over-bundibugyo-virus-risk/"&gt;VisaVerge&lt;/a&gt;, &lt;a href="https://eiglaw.com/cdc-extends-ebola-related-travel-restrictions-through-december-10-2026/"&gt;EIG&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Cholera · Global: WHO: more than 3,000 cholera deaths in the first nine months of 2026</title>
