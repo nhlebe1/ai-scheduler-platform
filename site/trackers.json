@@ -16,11 +16,11 @@
       "status": {
         "level": "growing",
         "label": "Growing · elimination status lost",
-        "summary": "CDC counted 6,943 confirmed cases as of 3 December in its 4 December update, up from 6,039 as of 24 November (CDC; Contagion Live; The Washington Post). CDC counts 12 measles-related deaths in 2026 (CDC; Contagion Live; The Washington Post). Pennsylvania's outbreak, centred on Lancaster County, has reached 1,820 cases in 46 counties and nine measles-associated deaths by the state's count (7 December; Reuters via Yahoo News, WTAJ); the state counted 349 hospitalisations on 30 November. On 2 November New York State health officials announced a measles-associated death in northern New York, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000."
+        "summary": "CDC counted 6,943 confirmed cases as of 3 December in its 4 December update, up from 6,039 as of 24 November (CDC; Contagion Live; The Washington Post). CDC counts 12 measles-related deaths in 2026 (CDC; Contagion Live; The Washington Post). Pennsylvania's outbreak, centred on Lancaster County, has reached 1,864 cases in 46 counties and nine measles-associated deaths by the state's count (9 December; Pennsylvania Department of Health; WBNG); the state counted 349 hospitalisations on 30 November. On 2 November New York State health officials announced a measles-associated death in northern New York, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000."
       },
-      "headline": "PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status. CDC counts 6,943 US cases in 2026 (as of 3 December), up from 6,039 as of 24 November, and lists 12 measles-related deaths. Pennsylvania reports 1,820 cases in 46 counties and nine measles-associated deaths (7 December).",
-      "updated": "2026-12-09T08:00:00Z",
-      "checked": "2026-12-10T18:41:00Z",
+      "headline": "PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status. CDC counts 6,943 US cases in 2026 (as of 3 December), up from 6,039 as of 24 November, and lists 12 measles-related deaths. Pennsylvania reports 1,864 cases in 46 counties and nine measles-associated deaths (9 December).",
+      "updated": "2026-12-11T06:45:00Z",
+      "checked": "2026-12-11T06:45:00Z",
       "figures": [
         {
           "label": "Confirmed cases",
@@ -43,14 +43,14 @@
       ],
       "latest": [
         {
+          "date": "2026-12-09",
+          "title": "Pennsylvania: 1,864 cases in 46 counties",
+          "id": "2026-12-09-pennsylvania-1-864-cases-in"
+        },
+        {
           "date": "2026-12-07",
           "title": "Pennsylvania: 1,820 cases in 46 counties",
           "id": "2026-12-07-pennsylvania-1-820-cases-in"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "CDC: 6,943 cases as of 3 December",
-          "id": "2026-12-04-cdc-6-943-cases-as-of"
         }
       ]
     },
@@ -67,7 +67,7 @@
       },
       "headline": "CDC's situation summary lists 12,888 confirmed Ebola cases and 6,416 deaths in DR Congo as of 7 December. WHO counted 12,550 cases and 6,209 deaths as of 2 December. CDC's situation summary listed 12,366 cases and 6,082 deaths as of 29 November. DR Congo government data released 28 November showed 12,254 cases and 6,025 deaths (Reuters, The Globe and Mail, 29 November), up from 12,021 and 5,904 reported on 26 November. CDC's situation summary listed 11,680 cases and 5,715 deaths as of 18 November, and ECDC's 16 November update counted 11,376 and 5,568 (data to 14 November). The outbreak is in eight provinces. Kenya, with nine cases and two deaths, discharged its last patient on 11 November and began a 42-day countdown; Nigeria, which had one imported case, was declared Ebola-free on 7 December (Reuters; allAfrica). ECDC lists 12,484 confirmed cases and 6,162 deaths in DR Congo from data to 1 December, matching figures DR Congo's communication ministry announced on 3 December (ECDC; WAM).",
       "updated": "2026-12-10T19:30:00Z",
-      "checked": "2026-12-10T19:30:00Z",
+      "checked": "2026-12-11T06:45:00Z",
       "figures": [
         {
           "label": "Confirmed cases",
@@ -114,7 +114,7 @@
       },
       "headline": "WHO counted 1,153 confirmed mpox cases in 11 African countries in the six weeks to 16 August, most in Madagascar. CDC says sustained clade Ib spread in the US is likely.",
       "updated": "2026-12-07T18:41:44Z",
-      "checked": "2026-12-10T18:41:00Z",
+      "checked": "2026-12-11T06:45:00Z",
       "figures": [
         {
           "label": "Cases in Africa, last six weeks",
@@ -161,7 +161,7 @@
       },
       "headline": "WHO counts 275,284 cases and 2,601 deaths in 28 countries by 30 August, 43% fewer cases than a year earlier. 2025 had the most deaths since 1999.",
       "updated": "2026-12-03T12:00:00Z",
-      "checked": "2026-12-10T18:41:00Z",
+      "checked": "2026-12-11T06:45:00Z",
       "figures": [
         {
           "label": "Cases in 2026 so far",
@@ -208,7 +208,7 @@
       },
       "headline": "Italy has 76 locally acquired dengue cases this year and France 8, well below the 2024 record of 304.",
       "updated": "2026-12-03T12:00:00Z",
-      "checked": "2026-12-10T18:41:00Z",
+      "checked": "2026-12-11T06:45:00Z",
       "figures": [
         {
           "label": "Locally acquired cases",
@@ -302,7 +302,7 @@
       },
       "headline": "No further Marburg cases have been reported since Uganda's isolated case in late June. Ethiopia's first outbreak ended on 26 January with 14 confirmed cases and 9 deaths.",
       "updated": "2026-10-07T01:32:00Z",
-      "checked": "2026-12-10T18:41:00Z",
+      "checked": "2026-12-11T06:45:00Z",
       "figures": [
         {
           "label": "Confirmed cases",
