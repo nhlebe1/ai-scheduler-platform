@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, CDC, ECDC, Africa CDC and national health ministry reports and named news outlets. It is not medical or travel advice. If you develop fever within 21 days of being in an affected area, call a doctor before going to a clinic."
   },
-  "updated": "2026-12-10T19:30:00Z",
-  "checked": "2026-12-11T06:45:00Z",
+  "updated": "2026-12-11T08:00:00Z",
+  "checked": "2026-12-11T08:00:00Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/ebola/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/ebola/",
   "social": {
@@ -925,10 +925,15 @@
       "note": "Media reports say the countdown, which started with the last patient's discharge, runs to 23 Dec if no new case appears (Africanews, ABC News, NBC News)"
     },
     {
+      "label": "US entry restrictions extended a third time",
+      "status": "done",
+      "date": "2026-12-10",
+      "note": "CDC extended the entry suspension for travellers recently in DR Congo, Uganda or South Sudan for another 30 days from 10 Dec (Fragomen; VisasUpdate)"
+    },
+    {
       "label": "US entry restrictions expire unless extended again",
       "status": "pending",
-      "date": "2026-12-10",
-      "note": "The 10 Nov order runs through 10 Dec (Erickson Immigration Group; VisaVerge)"
+      "note": "The December extension runs for 30 days unless CDC amends it earlier (Fragomen; VisasUpdate)"
     }
   ],
   "positions": [
@@ -2364,6 +2369,23 @@
         {
           "name": "Xinhua",
           "url": "https://english.news.cn/africa/20261210/7cf514c35e5a4a57bcff7ea8c9edc02a/c.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-cdc-extends-the-entry-suspension",
+      "date": "2026-12-10",
+      "kind": "official",
+      "title": "CDC extends the entry suspension again",
+      "body": "CDC extended its suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 10 December, Fragomen and VisasUpdate reported. US citizens and nationals are exempt from the order.",
+      "sources": [
+        {
+          "name": "Fragomen",
+          "url": "https://www.fragomen.com/insights/united-states-cdc-extends-entry-ban-for-foreign-nationals-recently-in-dr-congo-uganda-or-south-sudan-for-additional-30-days-us-citizen-travel-restrictions-remain.html"
+        },
+        {
+          "name": "VisasUpdate",
+          "url": "https://www.visasupdate.com/post/cdc-extends-ebola-entry-ban-drc-uganda-south-sudan-december-2026"
         }
       ]
     }
