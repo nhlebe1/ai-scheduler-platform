@@ -1,3 +1,3 @@
-Ebola in DR Congo: CDC's situation summary lists 12,888 confirmed cases and 6,416 deaths as of 7 Dec, up from WHO's 12,550 and 6,209 as of 2 Dec. Nigeria was declared Ebola-free on 7 Dec. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
+Ebola in DR Congo: the health ministry counts 13,037 confirmed cases and 6,495 deaths, Euronews and Xinhua reported on 11 Dec. CDC's summary listed 12,888 and 6,416 as of 7 Dec. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
 
-Sources: CDC (https://www.cdc.gov/ebola/situation-summary/index.html); Xinhua (https://english.news.cn/africa/20261210/7cf514c35e5a4a57bcff7ea8c9edc02a/c.html); WHO DON632 (https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632); Reuters via U.S. News (https://www.usnews.com/news/world/articles/2026-12-07/nigeria-declared-ebola-free-after-no-new-cases-found).
+Sources: Euronews (https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000); Xinhua (https://english.news.cn/africa/20261211/a0862466d952425dbe8e41afbd2caab4/c.html); UN News (https://news.un.org/en/story/2026/12/1168991); CDC (https://www.cdc.gov/ebola/situation-summary/index.html).
