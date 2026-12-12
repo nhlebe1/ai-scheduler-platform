@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/measles/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/</id>
-  <updated>2026-12-11T06:45:00Z</updated>
+  <updated>2026-12-12T08:00:00Z</updated>
   <author><name>US Measles Tracker</name></author>
+  <entry>
+    <title>CDC: 7,828 cases and 17 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-11-cdc-7-828-cases-17"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-11-cdc-7-828-cases-17</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>CDC's update of 11 December counts 7,828 confirmed US measles cases in 2026 as of 10 December, up from 6,943 as of 3 December. CDC raised its 2026 death count to 17 after applying the standard case definition of the Council of State and Territorial Epidemiologists, Contagion Live and Medical Daily reported.</summary>
+    <content type="html">&lt;p&gt;CDC's update of 11 December counts 7,828 confirmed US measles cases in 2026 as of 10 December, up from 6,943 as of 3 December. CDC raised its 2026 death count to 17 after applying the standard case definition of the Council of State and Territorial Epidemiologists, Contagion Live and Medical Daily reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC measles cases and outbreaks&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/measles-update-december-11-2026"&gt;Contagion Live&lt;/a&gt;, &lt;a href="https://medicaldaily.com/cdc-measles-deaths-17-us-cases-7828-482347"&gt;Medical Daily&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Pennsylvania: 1,864 cases in 46 counties</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-09-pennsylvania-1-864-cases-in"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>The state health department's update counts 1,338 confirmed cases in 44 counties, 255 hospitalisations and 5 confirmed measles-associated deaths.</summary>
     <content type="html">&lt;p&gt;The state health department's update counts 1,338 confirmed cases in 44 counties, 255 hospitalisations and 5 confirmed measles-associated deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out12"&gt;Pennsylvania Dept. of Health&lt;/a&gt;, &lt;a href="https://www.aha.org/news/headline/2026-10-23-pennsylvania-measles-outbreak-climbs-above-1300-cases"&gt;AHA News&lt;/a&gt;, &lt;a href="https://local21news.com/news/local/pa-measles-cases-climb-to-1338-with-cases-spreading-to-2-additional-counties-data-pennsylvania-measles-vaccine-mmr-josh-shapiro-robert-f-kennedy-jr-cdc-department-of-health"&gt;Local 21 News&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Pennsylvania: 1,317 cases in 43 counties</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-10-21-pennsylvania-1-317-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-10-21-pennsylvania-1-317-cases-in</id>
-    <updated>2026-10-21T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update counts 1,317 confirmed cases in 43 counties, 251 hospitalisations and 5 confirmed measles-associated deaths, 31 more cases than its previous update on 19 October. The department says its nurses have given more than 10,000 MMR vaccine doses to residents across the state in 2026.</summary>
-    <content type="html">&lt;p&gt;The state health department's update counts 1,317 confirmed cases in 43 counties, 251 hospitalisations and 5 confirmed measles-associated deaths, 31 more cases than its previous update on 19 October. The department says its nurses have given more than 10,000 MMR vaccine doses to residents across the state in 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-nurses-surpass-10-000-mmr-vaccines-admin"&gt;Pennsylvania Dept. of Health&lt;/a&gt;, &lt;a href="https://www.usnews.com/news/us/articles/2026-10-21/pennsylvania-measles-cases-rise-to-1-317-state-health-department-says"&gt;Reuters via U.S. News&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
