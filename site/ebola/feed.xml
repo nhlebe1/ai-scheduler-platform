@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-12T19:30:00Z</updated>
+  <updated>2026-12-13T12:00:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
   <entry>
     <title>DR Congo: 13,037 confirmed cases and 6,495 deaths</title>
@@ -33,6 +33,15 @@
     <category term="official"/>
     <summary>CDC extended its suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 10 December, Fragomen and VisasUpdate reported. US citizens and nationals are exempt from the order.</summary>
     <content type="html">&lt;p&gt;CDC extended its suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 10 December, Fragomen and VisasUpdate reported. US citizens and nationals are exempt from the order.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fragomen.com/insights/united-states-cdc-extends-entry-ban-for-foreign-nationals-recently-in-dr-congo-uganda-or-south-sudan-for-additional-30-days-us-citizen-travel-restrictions-remain.html"&gt;Fragomen&lt;/a&gt;, &lt;a href="https://www.visasupdate.com/post/cdc-extends-ebola-entry-ban-drc-uganda-south-sudan-december-2026"&gt;VisasUpdate&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ECDC: 12,956 confirmed cases and 6,445 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-ecdc-12-956-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-ecdc-12-956-confirmed-cases</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December. ECDC notes that DR Congo's figures are under continuous review and harmonisation.</summary>
+    <content type="html">&lt;p&gt;ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December. ECDC notes that DR Congo's figures are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"&gt;ECDC&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Nigeria declared Ebola-free</title>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>DR Congo government data show the Ebola death toll has passed 5,000, with more than 10,000 people infected since the outbreak was declared in May, Reuters reported on 30 October. Al Jazeera carried the same milestone on 31 October. ECDC's latest count, from data up to 28 October, is 10,274 confirmed cases and 4,992 deaths.</summary>
     <content type="html">&lt;p&gt;DR Congo government data show the Ebola death toll has passed 5,000, with more than 10,000 people infected since the outbreak was declared in May, Reuters reported on 30 October. Al Jazeera carried the same milestone on 31 October. ECDC's latest count, from data up to 28 October, is 10,274 confirmed cases and 4,992 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/world/articles/ebola-deaths-congo-exceed-5-201746500.html"&gt;Reuters via Yahoo News (30 Oct)&lt;/a&gt;, &lt;a href="https://www.aljazeera.com/news/2026/10/31/ebola-death-toll-in-dr-congo-passes-5000"&gt;Al Jazeera (31 Oct)&lt;/a&gt;, &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>African health ministers agree to keep borders open</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-28-african-health-ministers-agree-to"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-28-african-health-ministers-agree-to</id>
-    <updated>2026-10-28T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>After an extraordinary virtual meeting of African health ministers on 28 October, Africa CDC's director general Jean Kaseya said the ministers agreed to prepare every country, coordinate across borders and keep borders open while watching them closely. He told the meeting the continent is not winning so far, per Anadolu, TRT Afrika and Premium Times.</summary>
-    <content type="html">&lt;p&gt;After an extraordinary virtual meeting of African health ministers on 28 October, Africa CDC's director general Jean Kaseya said the ministers agreed to prepare every country, coordinate across borders and keep borders open while watching them closely. He told the meeting the continent is not winning so far, per Anadolu, TRT Afrika and Premium Times.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.aa.com.tr/en/africa/african-officials-agree-to-keep-borders-open-despite-ebola-outbreak/4105239"&gt;Anadolu Agency (28 Oct)&lt;/a&gt;, &lt;a href="https://www.trtafrika.com/article/a1fb3ab7eddf"&gt;TRT Afrika&lt;/a&gt;, &lt;a href="https://www.premiumtimesng.com/health/health-news/921422-ebola-africa-cdc-warns-continent-not-winning-as-cases-surpass-10000.html"&gt;Premium Times&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

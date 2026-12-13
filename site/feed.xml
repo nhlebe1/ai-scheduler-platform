@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-12T19:30:00Z</updated>
+  <updated>2026-12-13T12:00:00Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Measles · US: CDC: 7,828 cases and 17 deaths</title>
@@ -42,6 +42,15 @@
     <category term="official"/>
     <summary>CDC extended its suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 10 December, Fragomen and VisasUpdate reported. US citizens and nationals are exempt from the order.</summary>
     <content type="html">&lt;p&gt;CDC extended its suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 10 December, Fragomen and VisasUpdate reported. US citizens and nationals are exempt from the order.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fragomen.com/insights/united-states-cdc-extends-entry-ban-for-foreign-nationals-recently-in-dr-congo-uganda-or-south-sudan-for-additional-30-days-us-citizen-travel-restrictions-remain.html"&gt;Fragomen&lt;/a&gt;, &lt;a href="https://www.visasupdate.com/post/cdc-extends-ebola-entry-ban-drc-uganda-south-sudan-december-2026"&gt;VisasUpdate&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Ebola · DR Congo: ECDC: 12,956 confirmed cases and 6,445 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-ecdc-12-956-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-ecdc-12-956-confirmed-cases</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December. ECDC notes that DR Congo's figures are under continuous review and harmonisation.</summary>
+    <content type="html">&lt;p&gt;ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December. ECDC notes that DR Congo's figures are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"&gt;ECDC&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: Pennsylvania: 1,864 cases in 46 counties</title>
@@ -321,15 +330,6 @@
     <category term="international"/>
     <summary>ECDC's update of 12 November, with data up to 11 November, counts 11,197 confirmed cases and 5,471 deaths in DR Congo. Its update of 11 November, with data up to 10 November, counted 11,114 cases and 5,433 deaths. ECDC notes that the data DR Congo reports are under continuous review and harmonisation.</summary>
     <content type="html">&lt;p&gt;ECDC's update of 12 November, with data up to 11 November, counts 11,197 confirmed cases and 5,471 deaths in DR Congo. Its update of 11 November, with data up to 10 November, counted 11,114 cases and 5,433 deaths. ECDC notes that the data DR Congo reports are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-12"&gt;ECDC: Ebola disease outbreak caused by Bundibugyo virus, 12 Nov&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: DR Congo data show 11,042 confirmed cases and 5,387 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-11-dr-congo-health-ministry-data-show"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-11-dr-congo-health-ministry-data-show</id>
-    <updated>2026-11-11T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>DR Congo health ministry data released on 10 November show 11,042 confirmed cases and 5,387 deaths, Al Jazeera and AP reported. Eight of the country's 26 provinces are affected. Agencies use different reporting dates and methods, so CDC, ECDC and WHO counts differ.</summary>
-    <content type="html">&lt;p&gt;DR Congo health ministry data released on 10 November show 11,042 confirmed cases and 5,387 deaths, Al Jazeera and AP reported. Eight of the country's 26 provinces are affected. Agencies use different reporting dates and methods, so CDC, ECDC and WHO counts differ.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aljazeera.com/news/2026/11/11/ebola-cases-in-dr-congo-pass-11000-with-5387-deaths"&gt;Al Jazeera&lt;/a&gt;, &lt;a href="https://www.news4jax.com/news/world/2026/11/11/congos-ebola-outbreak-tops-11000-cases-as-disease-keeps-spreading/"&gt;AP via News4Jax&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Cholera · Global: WHO: more than 3,000 cholera deaths in the first nine months of 2026</title>

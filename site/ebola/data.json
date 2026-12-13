@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, CDC, ECDC, Africa CDC and national health ministry reports and named news outlets. It is not medical or travel advice. If you develop fever within 21 days of being in an affected area, call a doctor before going to a clinic."
   },
-  "updated": "2026-12-12T19:30:00Z",
-  "checked": "2026-12-12T19:30:00Z",
+  "updated": "2026-12-13T12:00:00Z",
+  "checked": "2026-12-13T12:00:00Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/ebola/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/ebola/",
   "social": {
@@ -39,7 +39,7 @@
       "id": "cases",
       "label": "Confirmed cases",
       "value": 13037,
-      "note": "DR Congo health ministry, reported 11 Dec (Euronews; Xinhua; UN News). CDC earlier: 12,888 as of 7 Dec. WHO earlier: 12,550 as of 2 Dec. CDC earlier: 12,366 as of 29 Nov. ECDC, data to 1 Dec: 12,484 (ECDC; WAM, 3 Dec). DR Congo government data, released 28 Nov: 12,254 (Reuters; The Globe and Mail, 29 Nov). Earlier government data: 12,021 reported 26 Nov (Reuters; CBC News). CDC earlier: 11,680 as of 18 Nov. ECDC earlier: 11,376 to 14 Nov (16 Nov update). ECDC earlier: 11,197 to 11 Nov (12 Nov update). ECDC earlier: 11,114 to 10 Nov (11 Nov update). DR Congo health ministry data, released 10 Nov: 11,042 (Al Jazeera, AP, 11 Nov). Earlier: national health institute 10,414 as of 30 Oct, via Africanews and Bloomberg. ECDC: 10,990 to 8 Nov (ECDC, 10 Nov). ECDC earlier: 10,741 to 4 Nov (10,532 to 1 Nov). CDC: 10,990 as of 8 Nov (CDC situation summary, 10 Nov). CDC earlier: 10,668 as of 3 Nov. ECDC earlier: 10,274 to 28 Oct. ECDC earlier: 10,193 to 27 Oct. INSP: 10,060 as of 25 Oct, via Reuters and Al Jazeera. CDC: 9,816 as of 22 Oct. WHO DON622: 9,704 as of 20 Oct",
+      "note": "DR Congo health ministry, reported 11 Dec (Euronews; Xinhua; UN News). ECDC, data to 8 Dec: 12,956 (ECDC, 10 Dec update). CDC earlier: 12,888 as of 7 Dec. WHO earlier: 12,550 as of 2 Dec. CDC earlier: 12,366 as of 29 Nov. ECDC, data to 1 Dec: 12,484 (ECDC; WAM, 3 Dec). DR Congo government data, released 28 Nov: 12,254 (Reuters; The Globe and Mail, 29 Nov). Earlier government data: 12,021 reported 26 Nov (Reuters; CBC News). CDC earlier: 11,680 as of 18 Nov. ECDC earlier: 11,376 to 14 Nov (16 Nov update). ECDC earlier: 11,197 to 11 Nov (12 Nov update). ECDC earlier: 11,114 to 10 Nov (11 Nov update). DR Congo health ministry data, released 10 Nov: 11,042 (Al Jazeera, AP, 11 Nov). Earlier: national health institute 10,414 as of 30 Oct, via Africanews and Bloomberg. ECDC: 10,990 to 8 Nov (ECDC, 10 Nov). ECDC earlier: 10,741 to 4 Nov (10,532 to 1 Nov). CDC: 10,990 as of 8 Nov (CDC situation summary, 10 Nov). CDC earlier: 10,668 as of 3 Nov. ECDC earlier: 10,274 to 28 Oct. ECDC earlier: 10,193 to 27 Oct. INSP: 10,060 as of 25 Oct, via Reuters and Al Jazeera. CDC: 9,816 as of 22 Oct. WHO DON622: 9,704 as of 20 Oct",
       "tone": "critical",
       "upIsBad": true
     },
@@ -47,7 +47,7 @@
       "id": "deaths",
       "label": "Confirmed deaths",
       "value": 6495,
-      "note": "DR Congo health ministry, reported 11 Dec (Euronews; Xinhua; UN News). CDC earlier: 6,416 as of 7 Dec. WHO earlier: 6,209 as of 2 Dec. CDC earlier: 6,082 as of 29 Nov. ECDC, data to 1 Dec: 6,162 (ECDC; WAM, 3 Dec). DR Congo government data, released 28 Nov: 6,025 (Reuters; The Globe and Mail, 29 Nov). Earlier government data: 5,904 reported 26 Nov (Reuters; CBC News). CDC earlier: 5,715 as of 18 Nov. ECDC earlier: 5,568 to 14 Nov (16 Nov update). ECDC earlier: 5,471 to 11 Nov (12 Nov update). ECDC earlier: 5,433 to 10 Nov (11 Nov update). DR Congo health ministry data, released 10 Nov: 5,387 (Al Jazeera, AP, 11 Nov). Earlier: national health institute 5,372 as of 30 Oct, via Africanews and Bloomberg; that count included previously unallocated deaths added in a data review. ECDC: 5,354 to 8 Nov (ECDC, 10 Nov). ECDC earlier: 5,230 to 4 Nov (5,126 to 1 Nov). CDC: 5,354 as of 8 Nov (CDC situation summary, 10 Nov). CDC earlier: 5,198 as of 3 Nov. ECDC earlier: 4,992 to 28 Oct. Reuters and Al Jazeera report DR Congo government data now show deaths above 5,000 (30–31 Oct). ECDC earlier: 4,960 to 27 Oct. INSP: 4,887 as of 25 Oct, via Reuters and Al Jazeera. CDC: 4,757 as of 22 Oct. WHO DON622: 4,687 as of 20 Oct",
+      "note": "DR Congo health ministry, reported 11 Dec (Euronews; Xinhua; UN News). ECDC, data to 8 Dec: 6,445 (ECDC, 10 Dec update). CDC earlier: 6,416 as of 7 Dec. WHO earlier: 6,209 as of 2 Dec. CDC earlier: 6,082 as of 29 Nov. ECDC, data to 1 Dec: 6,162 (ECDC; WAM, 3 Dec). DR Congo government data, released 28 Nov: 6,025 (Reuters; The Globe and Mail, 29 Nov). Earlier government data: 5,904 reported 26 Nov (Reuters; CBC News). CDC earlier: 5,715 as of 18 Nov. ECDC earlier: 5,568 to 14 Nov (16 Nov update). ECDC earlier: 5,471 to 11 Nov (12 Nov update). ECDC earlier: 5,433 to 10 Nov (11 Nov update). DR Congo health ministry data, released 10 Nov: 5,387 (Al Jazeera, AP, 11 Nov). Earlier: national health institute 5,372 as of 30 Oct, via Africanews and Bloomberg; that count included previously unallocated deaths added in a data review. ECDC: 5,354 to 8 Nov (ECDC, 10 Nov). ECDC earlier: 5,230 to 4 Nov (5,126 to 1 Nov). CDC: 5,354 as of 8 Nov (CDC situation summary, 10 Nov). CDC earlier: 5,198 as of 3 Nov. ECDC earlier: 4,992 to 28 Oct. Reuters and Al Jazeera report DR Congo government data now show deaths above 5,000 (30–31 Oct). ECDC earlier: 4,960 to 27 Oct. INSP: 4,887 as of 25 Oct, via Reuters and Al Jazeera. CDC: 4,757 as of 22 Oct. WHO DON622: 4,687 as of 20 Oct",
       "tone": "critical",
       "upIsBad": true
     },
@@ -2397,6 +2397,19 @@
         {
           "name": "VisasUpdate",
           "url": "https://www.visasupdate.com/post/cdc-extends-ebola-entry-ban-drc-uganda-south-sudan-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-ecdc-12-956-confirmed-cases",
+      "date": "2026-12-10",
+      "kind": "international",
+      "title": "ECDC: 12,956 confirmed cases and 6,445 deaths",
+      "body": "ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December. ECDC notes that DR Congo's figures are under continuous review and harmonisation.",
+      "sources": [
+        {
+          "name": "ECDC",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"
         }
       ]
     },
