@@ -102,6 +102,53 @@
       ]
     },
     {
+      "slug": "mpox",
+      "url": "mpox/",
+      "title": "Mpox Tracker: Africa & World",
+      "short": "Mpox · Africa & world",
+      "description": "Independent, sourced mpox tracker: WHO case counts for Africa, countries with active transmission, clade Ib spread in Europe and the US, vaccines, emergency status and a dated timeline.",
+      "status": {
+        "level": "active",
+        "label": "Active · no global emergency",
+        "summary": "WHO ended its global mpox emergency in September 2025, and Africa CDC lifted its continental emergency on 22 January 2026, but cases continue. WHO counted 1,153 confirmed cases and 7 deaths in 11 African countries in the six weeks to 16 August, 785 of them in Madagascar, where a clade Ib outbreak that began in December 2025 has passed 3,000 confirmed cases. Outside Africa, clade Ib is spreading locally in Europe, mostly among men who have sex with men, and in the US CDC reports more than 250 clade I cases in at least 31 states plus Puerto Rico, saying most new cases have no international travel reported, indicating sustained clade Ib transmission."
+      },
+      "headline": "WHO counted 1,153 confirmed mpox cases in 11 African countries in the six weeks to 16 August, most in Madagascar. In the US, CDC reports more than 250 clade I cases in at least 31 states plus Puerto Rico and says most new cases have no international travel reported.",
+      "updated": "2026-12-13T19:30:00Z",
+      "checked": "2026-12-13T19:30:00Z",
+      "figures": [
+        {
+          "label": "Cases in Africa, last six weeks",
+          "value": 1153,
+          "unit": "",
+          "tone": "watch"
+        },
+        {
+          "label": "African countries with active transmission",
+          "value": 11,
+          "unit": "",
+          "tone": "watch"
+        },
+        {
+          "label": "Clade I cases in the EU/EEA, past 12 months",
+          "value": 1939,
+          "unit": "",
+          "tone": "watch"
+        }
+      ],
+      "latest": [
+        {
+          "date": "2026-12-13",
+          "title": "CDC: more than 250 clade I cases in at least 31 states",
+          "id": "2026-12-13-cdc-more-than-250-clade"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "ECDC: five clade Ia cases reported in Germany",
+          "id": "2026-12-01-ecdc-five-clade-ia-cases"
+        }
+      ]
+    },
+    {
       "slug": "cholera",
       "url": "cholera/",
       "title": "Cholera Tracker: Global",
