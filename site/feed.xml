@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-13T19:30:00Z</updated>
+  <updated>2026-12-16T09:00:00Z</updated>
   <author><name>Outbreak Ledger</name></author>
+  <entry>
+    <title>Measles · US: Pennsylvania: 1,930 cases in 46 counties</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-14-pennsylvania-1-930-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-14-pennsylvania-1-930-cases-in</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The state health department's statewide update counts 1,930 confirmed measles cases in 46 counties and nine measles-associated deaths this year, with 66 newly confirmed cases since 9 December.</summary>
+    <content type="html">&lt;p&gt;The state health department's statewide update counts 1,930 confirmed measles cases in 46 counties and nine measles-associated deaths this year, with 66 newly confirmed cases since 9 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out24"&gt;Pennsylvania Department of Health&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Mpox · Africa &amp; world: CDC: more than 250 clade I cases in at least 31 states</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-13-cdc-more-than-250-clade"/>
@@ -294,15 +303,6 @@
     <category term="official"/>
     <summary>The Pan American Health Organization announced on 17 November that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three countries have lost their measles elimination status. PAHO said the same measles virus lineage circulated uninterrupted for 12 months or more. The US had held elimination status since 2000. PAHO's director said the three countries are expected to submit plans in the coming weeks to stop transmission for at least a year and regain the status, ABC News reported.</summary>
     <content type="html">&lt;p&gt;The Pan American Health Organization announced on 17 November that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three countries have lost their measles elimination status. PAHO said the same measles virus lineage circulated uninterrupted for 12 months or more. The US had held elimination status since 2000. PAHO's director said the three countries are expected to submit plans in the coming weeks to stop transmission for at least a year and regain the status, ABC News reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards"&gt;PAHO (17 Nov)&lt;/a&gt;, &lt;a href="https://abcnews.com/Health/us-officially-loses-measles-elimination-status-paho/story?id=138203543"&gt;ABC News&lt;/a&gt;, &lt;a href="https://nbcnews.com/health/health-news/measles-no-longer-eliminated-us-rcna607920"&gt;NBC News&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Measles · US: Pennsylvania: 1,561 cases in 46 counties, seven deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-16-pennsylvania-1-561-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-16-pennsylvania-1-561-cases-in</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update of 16 November counts 1,561 confirmed cases in 46 counties, 19 more than on 13 November, with 310 hospitalisations and seven confirmed measles-associated deaths. Five cases were in vaccinated people.</summary>
-    <content type="html">&lt;p&gt;The state health department's update of 16 November counts 1,561 confirmed cases in 46 counties, 19 more than on 13 November, with 310 hospitalisations and seven confirmed measles-associated deaths. Five cases were in vaccinated people.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out18"&gt;Pennsylvania Department of Health (16 Nov)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ebola · DR Congo: ECDC: 11,376 confirmed cases and 5,568 deaths</title>

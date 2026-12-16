@@ -14,18 +14,18 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-12T08:00:00Z",
-  "checked": "2026-12-16T06:41:00Z",
+  "updated": "2026-12-16T09:00:00Z",
+  "checked": "2026-12-16T09:05:00Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
     "x": "OutbreakLedger"
   },
-  "headline": "PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status. CDC counts 7,828 US cases in 2026 (as of 10 December), up from 6,943 as of 3 December, and 17 measles-associated deaths. Pennsylvania reports 1,864 cases in 46 counties and nine measles-associated deaths (9 December).",
+  "headline": "PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status. CDC counts 7,828 US cases in 2026 (as of 10 December), up from 6,943 as of 3 December, and 17 measles-associated deaths. Pennsylvania's health department reports 1,930 cases in 46 counties and nine measles-associated deaths, with 66 newly confirmed since 9 December.",
   "status": {
     "level": "growing",
     "label": "Growing · elimination status lost",
-    "summary": "CDC counted 7,828 confirmed cases as of 10 December in its 11 December update, up from 6,943 as of 3 December (CDC; Contagion Live; Medical Daily). CDC raised its 2026 death count to 17 on 11 December after applying the national standard case definition (Contagion Live; Medical Daily). Pennsylvania's outbreak, centred on Lancaster County, has reached 1,864 cases in 46 counties and nine measles-associated deaths by the state's count (9 December; Pennsylvania Department of Health; WBNG); the state counted 349 hospitalisations on 30 November. On 2 November New York State health officials announced a measles-associated death in northern New York, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000."
+    "summary": "CDC counted 7,828 confirmed cases as of 10 December in its 11 December update, up from 6,943 as of 3 December (CDC; Contagion Live; Medical Daily). CDC raised its 2026 death count to 17 on 11 December after applying the national standard case definition (Contagion Live; Medical Daily). Pennsylvania's outbreak, centred on Lancaster County, has reached 1,930 cases in 46 counties and nine measles-associated deaths by the state's count, with 66 newly confirmed since 9 December (Pennsylvania Department of Health); the state counted 349 hospitalisations on 30 November. On 2 November New York State health officials announced a measles-associated death in northern New York, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000."
   },
   "stage": {
     "title": "US elimination status",
@@ -378,7 +378,7 @@
     ],
     "noneLabel": "Not tracked here",
     "values": {
-      "Pennsylvania": 1864,
+      "Pennsylvania": 1930,
       "South Carolina": 670,
       "Utah": 535,
       "Wisconsin": 214,
@@ -393,7 +393,7 @@
       "North Dakota": 38
     },
     "notes": {
-      "Pennsylvania": "State health dept, 9 Dec (Pennsylvania Department of Health; WBNG). 46 counties, 9 measles-associated deaths. 349 hospitalisations on 30 Nov.",
+      "Pennsylvania": "State health dept update with 66 newly confirmed since 9 Dec (Pennsylvania Department of Health). 46 counties, 9 measles-associated deaths. 349 hospitalisations on 30 Nov.",
       "South Carolina": "2026 cases, 6 Oct. Outbreak declared over in April.",
       "Utah": "CDC map, 1 Oct.",
       "Wisconsin": "State health dept, 29 Sep. Outbreak in Lafayette, Iowa and Grant counties.",
@@ -1738,6 +1738,19 @@
           "url": "https://medicaldaily.com/cdc-measles-deaths-17-us-cases-7828-482347"
         }
       ]
+    },
+    {
+      "id": "2026-12-14-pennsylvania-1-930-cases-in",
+      "date": "2026-12-14",
+      "kind": "official",
+      "title": "Pennsylvania: 1,930 cases in 46 counties",
+      "body": "The state health department's statewide update counts 1,930 confirmed measles cases in 46 counties and nine measles-associated deaths this year, with 66 newly confirmed cases since 9 December.",
+      "sources": [
+        {
+          "name": "Pennsylvania Department of Health",
+          "url": "https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out24"
+        }
+      ]
     }
   ],
   "context": {
@@ -1869,7 +1882,7 @@
   ],
   "card": {
     "title": "US measles: 7,828 cases, highest in 35 years",
-    "sub": "PAHO, 17 Nov: US, Mexico and Bolivia lose measles elimination status. CDC: 7,828 cases (10 Dec), 17 deaths. Pennsylvania: 1,864 cases (9 Dec).",
+    "sub": "PAHO, 17 Nov: US, Mexico, Bolivia lose elimination status. CDC: 7,828 cases (10 Dec), 17 deaths. Pennsylvania: 1,930 cases.",
     "stats": [
       "cases",
       "jurisdictions",
@@ -1885,5 +1898,5 @@
     "sources": "CDC, Contagion Live, The Washington Post, NBC10 Philadelphia, PAHO",
     "foot": "CDC data as of 3 Dec · updated weekly"
   },
-  "postExtra": "CDC counts 7,828 US cases (10 Dec) and 17 measles-associated deaths; Pennsylvania's health department reports 1,864 cases and nine deaths (9 Dec)."
+  "postExtra": "CDC counts 7,828 US cases (10 Dec) and 17 measles-associated deaths; Pennsylvania's health department reports 1,930 cases and nine deaths."
 }

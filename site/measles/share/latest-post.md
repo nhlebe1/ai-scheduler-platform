@@ -1,3 +1,3 @@
-US measles: CDC counts 7,828 confirmed cases in 2026 as of 10 Dec, up from 6,943 a week earlier, and 17 measles-associated deaths after adopting the national case definition. Pennsylvania reports 1,864 cases (9 Dec). https://nhlebe1.github.io/ai-scheduler-platform/measles/
+US measles: CDC counts 7,828 confirmed cases in 2026 as of 10 Dec and 17 measles-associated deaths. Pennsylvania's health department reports 1,930 cases in 46 counties, 66 newly confirmed since 9 Dec. https://nhlebe1.github.io/ai-scheduler-platform/measles/
 
-Sources: CDC (https://www.cdc.gov/measles/data-research/index.html); Contagion Live (https://www.contagionlive.com/view/measles-update-december-11-2026); Medical Daily (https://medicaldaily.com/cdc-measles-deaths-17-us-cases-7828-482347); Pennsylvania Department of Health (https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out23).
+Sources: CDC (https://www.cdc.gov/measles/data-research/index.html); Pennsylvania Department of Health (https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out24).
