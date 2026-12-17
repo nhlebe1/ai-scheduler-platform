@@ -81,8 +81,8 @@
     {
       "id": "outbreaks",
       "label": "New outbreaks in 2026",
-      "value": 43,
-      "note": "43 new outbreaks in 2026 (CDC, as of 24 Nov)",
+      "value": 44,
+      "note": "44 new outbreaks in 2026 (CDC, as of 10 Dec). Earlier: 43 (CDC, as of 24 Nov)",
       "tone": "watch",
       "upIsBad": true
     },
@@ -209,6 +209,7 @@
       "date": "2026-12-10",
       "values": {
         "cases": 7828,
+        "outbreaks": 44,
         "deaths": 17
       }
     }
