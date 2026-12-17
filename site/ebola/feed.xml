@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-13T12:00:00Z</updated>
+  <updated>2026-12-17T07:10:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
+  <entry>
+    <title>DR Congo: 13,278 confirmed cases and 6,635 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-13-dr-congo-13-278-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-13-dr-congo-13-278-confirmed-cases</id>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>DR Congo's health ministry counts 13,278 confirmed Ebola cases and 6,635 deaths as of 13 December, Reuters and Sunday World reported. The ministry's count reported on 11 December was 13,037 cases and 6,495 deaths.</summary>
+    <content type="html">&lt;p&gt;DR Congo's health ministry counts 13,278 confirmed Ebola cases and 6,635 deaths as of 13 December, Reuters and Sunday World reported. The ministry's count reported on 11 December was 13,037 cases and 6,495 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.arabnews.pk/world/fatality-rate-in-congos-ebola-outbreak-reaches-50-percent-3010207"&gt;Reuters via Arab News&lt;/a&gt;, &lt;a href="https://sundayworld.co.za/africa/case-fatality-rate-reaches-50-in-drcs-ebola-outbreak/"&gt;Sunday World&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>DR Congo: 13,037 confirmed cases and 6,495 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-11-dr-congo-13-037-confirmed-cases"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>Nigeria's centre for disease control (NCDC) said the two suspected Ebola cases it identified in Adamawa State, in the north-east, tested negative after two rounds of laboratory tests. The agency's director general, Jide Idris, said there is no laboratory-confirmed case in Adamawa and that the imported case confirmed in the Federal Capital Territory on 20 October remains Nigeria's only confirmed case.</summary>
     <content type="html">&lt;p&gt;Nigeria's centre for disease control (NCDC) said the two suspected Ebola cases it identified in Adamawa State, in the north-east, tested negative after two rounds of laboratory tests. The agency's director general, Jide Idris, said there is no laboratory-confirmed case in Adamawa and that the imported case confirmed in the Federal Capital Territory on 20 October remains Nigeria's only confirmed case.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.premiumtimesng.com/health/health-news/921844-ebola-no-new-cases-in-nigeria-as-two-suspected-cases-in-north-east-test-negative.html"&gt;Premium Times&lt;/a&gt;, &lt;a href="https://www.thisdaylive.com/2026/11/01/two-new-suspected-ebola-cases-in-north-east-test-negative-says-ncdc/"&gt;ThisDay (1 Nov)&lt;/a&gt;, &lt;a href="https://gazettengr.com/two-suspected-ebola-cases-in-adamawa-test-negative-says-ncdc/"&gt;Peoples Gazette&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>DR Congo deaths pass 5,000, government data show</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-30-dr-congo-deaths-pass-5-000"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-30-dr-congo-deaths-pass-5-000</id>
-    <updated>2026-10-30T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>DR Congo government data show the Ebola death toll has passed 5,000, with more than 10,000 people infected since the outbreak was declared in May, Reuters reported on 30 October. Al Jazeera carried the same milestone on 31 October. ECDC's latest count, from data up to 28 October, is 10,274 confirmed cases and 4,992 deaths.</summary>
-    <content type="html">&lt;p&gt;DR Congo government data show the Ebola death toll has passed 5,000, with more than 10,000 people infected since the outbreak was declared in May, Reuters reported on 30 October. Al Jazeera carried the same milestone on 31 October. ECDC's latest count, from data up to 28 October, is 10,274 confirmed cases and 4,992 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/world/articles/ebola-deaths-congo-exceed-5-201746500.html"&gt;Reuters via Yahoo News (30 Oct)&lt;/a&gt;, &lt;a href="https://www.aljazeera.com/news/2026/10/31/ebola-death-toll-in-dr-congo-passes-5000"&gt;Al Jazeera (31 Oct)&lt;/a&gt;, &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
