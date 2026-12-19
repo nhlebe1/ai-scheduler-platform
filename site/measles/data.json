@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-19T12:00:00Z",
-  "checked": "2026-12-19T12:00:00Z",
+  "updated": "2026-12-19T06:42:00Z",
+  "checked": "2026-12-19T06:42:00Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -1816,8 +1816,8 @@
           "url": "https://www.medicaldaily.com/us-measles-cases-rise-adults-holiday-gatherings-482577"
         },
         {
-          "name": "Reuters via Yahoo News",
-          "url": "https://www.yahoo.com/news/us/articles/us-cdc-reports-22-measles-151729105.html"
+          "name": "Reuters via WHTC",
+          "url": "https://whtc.com/2026/12/18/us-cdc-reports-22-measles-deaths-in-2026/"
         }
       ]
     }
