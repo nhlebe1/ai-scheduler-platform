@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-17T07:10:00Z</updated>
+  <updated>2026-12-19T18:42:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
+  <entry>
+    <title>ECDC: 13,392 confirmed cases and 6,710 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-17-ecdc-13-392-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-17-ecdc-13-392-confirmed-cases</id>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>ECDC's update of 17 December counts 13,392 confirmed Ebola cases, including 6,710 related deaths, in DR Congo as of 16 December, from data up to 15 December. The health ministry's count reported on 13 December was 13,278 cases and 6,635 deaths. ECDC notes that DR Congo's figures are under continuous review and harmonisation.</summary>
+    <content type="html">&lt;p&gt;ECDC's update of 17 December counts 13,392 confirmed Ebola cases, including 6,710 related deaths, in DR Congo as of 16 December, from data up to 15 December. The health ministry's count reported on 13 December was 13,278 cases and 6,635 deaths. ECDC notes that DR Congo's figures are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"&gt;ECDC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>DR Congo: 13,278 confirmed cases and 6,635 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-13-dr-congo-13-278-confirmed-cases"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>Nigeria's centre for disease control (NCDC) said on 31 October that it has identified two suspected Ebola cases in the north-east of the country. The two people are in isolation while laboratory tests and contact tracing begin. NCDC said that being classed as suspected does not mean a case is confirmed, and that confirmation depends on laboratory results. Nigeria's one confirmed case remains the imported case reported on 20 October.</summary>
     <content type="html">&lt;p&gt;Nigeria's centre for disease control (NCDC) said on 31 October that it has identified two suspected Ebola cases in the north-east of the country. The two people are in isolation while laboratory tests and contact tracing begin. NCDC said that being classed as suspected does not mean a case is confirmed, and that confirmation depends on laboratory results. Nigeria's one confirmed case remains the imported case reported on 20 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.channelstv.com/2026/10/31/breaking-ncdc-identifies-two-suspected-cases-of-ebola-identified-in-north-east/"&gt;Channels Television (31 Oct)&lt;/a&gt;, &lt;a href="https://gazettengr.com/just-in-nigeria-records-two-suspected-ebola-cases-in-north-east/"&gt;Gazette NG&lt;/a&gt;, &lt;a href="https://tbsnews.net/world/nigeria-reports-two-suspected-ebola-cases-northeast-region-1588976"&gt;TBS News&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Nigeria: two suspected cases test negative</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-31-nigeria-two-suspected-cases-test"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-31-nigeria-two-suspected-cases-test</id>
-    <updated>2026-10-31T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Nigeria's centre for disease control (NCDC) said the two suspected Ebola cases it identified in Adamawa State, in the north-east, tested negative after two rounds of laboratory tests. The agency's director general, Jide Idris, said there is no laboratory-confirmed case in Adamawa and that the imported case confirmed in the Federal Capital Territory on 20 October remains Nigeria's only confirmed case.</summary>
-    <content type="html">&lt;p&gt;Nigeria's centre for disease control (NCDC) said the two suspected Ebola cases it identified in Adamawa State, in the north-east, tested negative after two rounds of laboratory tests. The agency's director general, Jide Idris, said there is no laboratory-confirmed case in Adamawa and that the imported case confirmed in the Federal Capital Territory on 20 October remains Nigeria's only confirmed case.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.premiumtimesng.com/health/health-news/921844-ebola-no-new-cases-in-nigeria-as-two-suspected-cases-in-north-east-test-negative.html"&gt;Premium Times&lt;/a&gt;, &lt;a href="https://www.thisdaylive.com/2026/11/01/two-new-suspected-ebola-cases-in-north-east-test-negative-says-ncdc/"&gt;ThisDay (1 Nov)&lt;/a&gt;, &lt;a href="https://gazettengr.com/two-suspected-ebola-cases-in-adamawa-test-negative-says-ncdc/"&gt;Peoples Gazette&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

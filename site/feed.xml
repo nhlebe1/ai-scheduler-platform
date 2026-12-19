@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-19T06:42:00Z</updated>
+  <updated>2026-12-19T18:42:00Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Measles · US: CDC: 9,210 cases and 22 deaths</title>
@@ -15,6 +15,15 @@
     <category term="official"/>
     <summary>CDC's update of 18 December counts 9,210 confirmed US measles cases in 2026 as of 17 December, up from 7,828 as of 10 December, Contagion Live and Medical Daily reported. CDC's 2026 death count is 22, up from 17 a week earlier, according to Reuters and Contagion Live.</summary>
     <content type="html">&lt;p&gt;CDC's update of 18 December counts 9,210 confirmed US measles cases in 2026 as of 17 December, up from 7,828 as of 10 December, Contagion Live and Medical Daily reported. CDC's 2026 death count is 22, up from 17 a week earlier, according to Reuters and Contagion Live.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC measles cases and outbreaks&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/measles-update-december-18-2026"&gt;Contagion Live&lt;/a&gt;, &lt;a href="https://www.medicaldaily.com/us-measles-cases-rise-adults-holiday-gatherings-482577"&gt;Medical Daily&lt;/a&gt;, &lt;a href="https://whtc.com/2026/12/18/us-cdc-reports-22-measles-deaths-in-2026/"&gt;Reuters via WHTC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Ebola · DR Congo: ECDC: 13,392 confirmed cases and 6,710 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-17-ecdc-13-392-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-17-ecdc-13-392-confirmed-cases</id>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>ECDC's update of 17 December counts 13,392 confirmed Ebola cases, including 6,710 related deaths, in DR Congo as of 16 December, from data up to 15 December. The health ministry's count reported on 13 December was 13,278 cases and 6,635 deaths. ECDC notes that DR Congo's figures are under continuous review and harmonisation.</summary>
+    <content type="html">&lt;p&gt;ECDC's update of 17 December counts 13,392 confirmed Ebola cases, including 6,710 related deaths, in DR Congo as of 16 December, from data up to 15 December. The health ministry's count reported on 13 December was 13,278 cases and 6,635 deaths. ECDC notes that DR Congo's figures are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"&gt;ECDC&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: Pennsylvania: 1,961 cases in 46 counties</title>
@@ -321,15 +330,6 @@
     <category term="international"/>
     <summary>ECDC's update of 16 November, with data up to 14 November, counts 11,376 confirmed cases and 5,568 deaths in DR Congo. Its update of 12 November, with data up to 11 November, counted 11,197 cases and 5,471 deaths.</summary>
     <content type="html">&lt;p&gt;ECDC's update of 16 November, with data up to 14 November, counts 11,376 confirmed cases and 5,568 deaths in DR Congo. Its update of 12 November, with data up to 11 November, counted 11,197 cases and 5,471 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-16"&gt;ECDC: Ebola disease outbreak caused by Bundibugyo virus, 16 Nov&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: Africa CDC says the outbreak is still not under control</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-15-africa-cdc-says-the-outbreak"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-15-africa-cdc-says-the-outbreak</id>
-    <updated>2026-11-15T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>Africa CDC said on 15 November that the Ebola outbreak in DR Congo is still not under control, six months after it was declared on 15 May, Al Jazeera reported.</summary>
-    <content type="html">&lt;p&gt;Africa CDC said on 15 November that the Ebola outbreak in DR Congo is still not under control, six months after it was declared on 15 May, Al Jazeera reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Mpox · Africa &amp; world: ECDC: 219 clade I cases from 15 EU/EEA countries in October</title>
