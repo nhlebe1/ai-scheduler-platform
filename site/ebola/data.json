@@ -494,6 +494,10 @@
       {
         "label": "13 Dec (MoH)",
         "value": 13278
+      },
+      {
+        "label": "16 Dec (ECDC)",
+        "value": 13392
       }
     ],
     "sources": [
@@ -2427,7 +2431,7 @@
       "date": "2026-12-10",
       "kind": "international",
       "title": "ECDC: 12,956 confirmed cases and 6,445 deaths",
-      "body": "ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December. ECDC notes that DR Congo's figures are under continuous review and harmonisation.",
+      "body": "ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December.",
       "sources": [
         {
           "name": "ECDC",
@@ -2482,7 +2486,7 @@
       "date": "2026-12-17",
       "kind": "international",
       "title": "ECDC: 13,392 confirmed cases and 6,710 deaths",
-      "body": "ECDC's update of 17 December counts 13,392 confirmed Ebola cases, including 6,710 related deaths, in DR Congo as of 16 December, from data up to 15 December. The health ministry's count reported on 13 December was 13,278 cases and 6,635 deaths. ECDC notes that DR Congo's figures are under continuous review and harmonisation.",
+      "body": "ECDC's update of 17 December counts 13,392 confirmed Ebola cases, including 6,710 related deaths, in DR Congo as of 16 December, from data up to 15 December. The health ministry's count reported on 13 December was 13,278 cases and 6,635 deaths.",
       "sources": [
         {
           "name": "ECDC",
