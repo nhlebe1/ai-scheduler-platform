@@ -14,33 +14,33 @@
     ],
     "disclaimer": "This tracker summarises WHO, ECDC, UNICEF and national health authority reports and named news outlets. Reported figures include suspected cases and understate the true burden. It is not medical or travel advice. If someone has sudden, severe watery diarrhoea, seek medical care straight away."
   },
-  "updated": "2026-12-03T12:00:00Z",
-  "checked": "2026-12-22T06:42:00Z",
+  "updated": "2026-12-22T18:44:41Z",
+  "checked": "2026-12-22T18:44:41Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/cholera/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/cholera/",
   "social": {
     "x": "OutbreakLedger"
   },
-  "headline": "WHO counts 275,284 cases and 2,601 deaths in 28 countries by 30 August, 43% fewer cases than a year earlier. 2025 had the most deaths since 1999.",
+  "headline": "WHO counts 308,956 cases and 3,018 deaths in 28 countries from 1 January to 27 September, 42% fewer cases than a year earlier. 2025 had the most deaths since 1999.",
   "status": {
     "level": "slowing",
     "label": "Slowing · below 2025's pace",
-    "summary": "WHO counted 275,284 cholera and acute watery diarrhoea cases and 2,601 deaths in 28 countries from 1 January to 30 August, 43% fewer cases and 58% fewer deaths than a year earlier, and August's cases fell 25% from July. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 319,272 cases and 2,953 deaths by 24 November. In Zambia, the health minister told Parliament on 29 October that a new outbreak has reached 1,622 cases and 30 deaths since 28 July, in 20 districts across six provinces, according to local media."
+    "summary": "WHO counted 308,956 cholera and acute watery diarrhoea cases and 3,018 deaths in 28 countries from 1 January to 27 September, 42% fewer cases and 56% fewer deaths than in the same period of 2025, and September's new cases were 24% fewer than August's. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 319,272 cases and 2,953 deaths by 24 November. In Zambia, 4,913 cases and 111 deaths had been recorded as of 16 December, according to a UN statement reported by Xinhua; Zambia Monitor and Diggers reported the same totals."
   },
   "figures": [
     {
       "id": "cases",
       "label": "Cases in 2026 so far",
-      "value": 275284,
-      "note": "Cholera and acute watery diarrhoea, 1 Jan–30 Aug (WHO, 2 Oct). 43% fewer than a year earlier.",
+      "value": 308956,
+      "note": "Cholera and acute watery diarrhoea, 1 Jan–27 Sep (WHO, 6 Nov). 42% fewer than a year earlier. Earlier: 275,284 to 30 Aug.",
       "tone": "watch",
       "upIsBad": true
     },
     {
       "id": "deaths",
       "label": "Deaths in 2026 so far",
-      "value": 2601,
-      "note": "1 Jan–30 Aug (WHO, 2 Oct). 58% fewer than a year earlier.",
+      "value": 3018,
+      "note": "1 Jan–27 Sep (WHO, 6 Nov). 56% fewer than a year earlier. Earlier: 2,601 to 30 Aug.",
       "tone": "critical",
       "upIsBad": true
     },
@@ -48,7 +48,7 @@
       "id": "countries",
       "label": "Countries with cases in 2026",
       "value": 28,
-      "note": "In four WHO regions, 1 Jan–30 Aug (WHO, 2 Oct)",
+      "note": "In four WHO regions, 1 Jan–27 Sep (WHO, 6 Nov)",
       "tone": "watch",
       "upIsBad": true
     },
@@ -101,6 +101,14 @@
         "deaths": 2601,
         "countries": 28
       }
+    },
+    {
+      "date": "2026-09-27",
+      "values": {
+        "cases": 308956,
+        "deaths": 3018,
+        "countries": 28
+      }
     }
   ],
   "trend": {
@@ -109,7 +117,7 @@
     "note": "Each bar is the running total in a WHO monthly update; July's isn't shown. Includes acute watery diarrhoea. Tap or hover a bar for its value.",
     "labelHeader": "Data to",
     "valueHeader": "Cases since 1 Jan",
-    "highlight": "30 Aug",
+    "highlight": "27 Sep",
     "series": [
       {
         "label": "26 Apr",
@@ -125,7 +133,11 @@
       },
       {
         "label": "30 Aug",
-        "value": 275284,
+        "value": 275284
+      },
+      {
+        "label": "27 Sep",
+        "value": 308956,
         "note": "latest WHO update"
       }
     ],
@@ -145,6 +157,10 @@
       {
         "name": "WHO Weekly Epidemiological Record (2 Oct)",
         "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39"
+      },
+      {
+        "name": "WHO Weekly Epidemiological Record (6 Nov)",
+        "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
       }
     ]
   },
@@ -194,9 +210,9 @@
     "noneLabel": "No 2026 figure tracked here",
     "reportedLabel": "Cases reported in 2026, total not tracked here",
     "values": {
-      "Afghanistan": 102469,
-      "Nigeria": 69263,
-      "DR Congo": 51412,
+      "Afghanistan": 118654,
+      "Nigeria": 72374,
+      "DR Congo": 54009,
       "Mozambique": 7698,
       "Angola": 5903,
       "Yemen": 8034,
@@ -216,9 +232,9 @@
       "Zambia"
     ],
     "notes": {
-      "Afghanistan": "WHO Afghanistan, January–August (Pajhwok, 27 Sep): acute watery diarrhoea with dehydration, which WHO counts with cholera. 18,329 cases and 4 deaths in August. ECDC: 45 deaths by 20 Jul.",
-      "Nigeria": "WHO, 1 Jan–30 Aug. ECDC counted 50,290 cases and 338 deaths by 9 Aug. NCDC reports more than 65,000 suspected cases in 35 states, most in Borno.",
-      "DR Congo": "Suspected cases, 1 Jan to 28 Sep, 21 provinces, 1,487 deaths (WHO, via UN News, 14 Oct). Weekly cases and deaths rose in the week of 21 to 28 Sep. WHO's August update counted 44,773 to 30 Aug.",
+      "Afghanistan": "WHO, 1 Jan–27 Sep. 55 deaths. These are acute watery diarrhoea cases, which WHO counts with cholera.",
+      "Nigeria": "WHO, 1 Jan–27 Sep. 467 deaths.",
+      "DR Congo": "WHO, 1 Jan–27 Sep. 1,564 deaths.",
       "Mozambique": "ECDC, 1 Jan–9 Aug. 65 deaths.",
       "Angola": "ECDC, 1 Jan–9 Aug. 120 deaths.",
       "Yemen": "Suspected cases so far this year, 27 deaths (WHO, via Al Jazeera, 13 Oct). ECDC counted 5,443 to 29 Jun.",
@@ -233,10 +249,18 @@
       "Central African Republic": "ECDC reports new cholera deaths between 27 Jul and 26 Aug. Children under 10 account for 44% of reported cases (UNICEF, August).",
       "Haiti": "ECDC reports new cholera deaths between 27 Jul and 26 Aug.",
       "Republic of the Congo": "UNICEF lists it among six countries in West and Central Africa where outbreaks were accelerating in August.",
-      "Zambia": "Government declared a new outbreak after 304 cases and 11 deaths (Diggers, Zambia Monitor, 1 Oct). Health minister to Parliament on 29 Oct, data to 28 Oct: 1,622 cases (228 laboratory-confirmed) and 30 deaths since 28 July, in 20 districts across six provinces (Diggers, Mwebantu). Earlier, health ministry on 17 Oct: 966 cases and 25 deaths; oral vaccination campaign launched in Lusaka and Chibombo (Xinhua, Lusaka Times)."
+      "Zambia": "4,913 cases and 111 deaths as of 16 Dec, according to a UN statement (Xinhua); also Zambia Monitor and Diggers. Earlier: 1,622 cases and 30 deaths to 28 Oct (health minister, via Diggers and Mwebantu)."
     },
-    "note": "Latest sourced 2026 total for each country; dates vary. Nigeria is from WHO's August update (to 30 Aug), DR Congo from WHO via UN News (to 28 Sep) and Afghanistan from WHO's country office (to end of August); the rest are from ECDC's monthly overview (date in each note). Figures include suspected cases and acute watery diarrhoea. WHO counts 28 countries with cases this year: pale shading marks countries with cases but no total tracked here, and other countries aren't tracked here.",
+    "note": "Latest sourced 2026 total for each country; dates vary. Afghanistan, Nigeria and DR Congo are from WHO's September update (to 27 Sep); the other totals are from ECDC's monthly overview (date in each note), except Yemen (see note). Figures include suspected cases and acute watery diarrhoea. WHO counts 28 countries with cases this year: pale shading marks countries with cases but no total tracked here, and other countries aren't tracked here.",
     "sources": [
+      {
+        "name": "WHO Weekly Epidemiological Record (6 Nov)",
+        "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
+      },
+      {
+        "name": "WHO Weekly Epidemiological Record No. 44 (full issue)",
+        "url": "https://iris.who.int/server/api/core/bitstreams/ec4ca811-3029-4308-9502-bcd3e79b6724/content"
+      },
       {
         "name": "WHO Weekly Epidemiological Record (2 Oct)",
         "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39"
@@ -260,6 +284,18 @@
       {
         "name": "UN News (WHO data on DR Congo)",
         "url": "https://news.un.org/en/story/2026/10/1168595"
+      },
+      {
+        "name": "Xinhua",
+        "url": "https://english.news.cn/africa/20261217/0b72a89857ee4213b66a3c389f27a111/c.html"
+      },
+      {
+        "name": "Zambia Monitor",
+        "url": "https://www.zambiamonitor.com/un-rallies-support-for-zambias-cholera-challenge-allocates-2-million-as-death-toll-reaches-111/"
+      },
+      {
+        "name": "Diggers",
+        "url": "https://diggers.news/local/2026/12/18/cholera-claims-111-lives-from-4913-cases/"
       }
     ]
   },
@@ -267,7 +303,7 @@
     {
       "claim": "Cholera is a disease of the past",
       "status": "false",
-      "detail": "47 countries reported 451,499 cases and 7,870 deaths to WHO in 2025, the most deaths since 1999. 28 countries reported cases in the first eight months of 2026.",
+      "detail": "47 countries reported 451,499 cases and 7,870 deaths to WHO in 2025, the most deaths since 1999. 28 countries reported cases in the first nine months of 2026.",
       "sources": [
         {
           "name": "WHO",
@@ -278,19 +314,23 @@
           "url": "https://guardian.ng/features/health/global-cholera-deaths-hit-26-year-high"
         },
         {
-          "name": "WHO Weekly Epidemiological Record (2 Oct)",
-          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39"
+          "name": "WHO Weekly Epidemiological Record (6 Nov)",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
         }
       ]
     },
     {
       "claim": "Reported cholera cases are higher in 2026 than in 2025",
       "status": "false",
-      "detail": "WHO counts 43% fewer cases and 58% fewer deaths from 1 January to 30 August 2026 than in the same months of 2025. Large outbreaks continue in Afghanistan, Nigeria and DR Congo.",
+      "detail": "WHO counts 42% fewer cases and 56% fewer deaths from 1 January to 27 September 2026 than in the same period of 2025. Afghanistan, Nigeria and DR Congo report the most cases.",
       "sources": [
         {
-          "name": "WHO Weekly Epidemiological Record (2 Oct)",
-          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39"
+          "name": "WHO Weekly Epidemiological Record (6 Nov)",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
+        },
+        {
+          "name": "WHO Weekly Epidemiological Record No. 44 (full issue)",
+          "url": "https://iris.who.int/server/api/core/bitstreams/ec4ca811-3029-4308-9502-bcd3e79b6724/content"
         }
       ]
     },
@@ -338,24 +378,32 @@
   ],
   "watchlist": [
     {
-      "label": "Next WHO monthly update (September data)",
+      "label": "Next WHO monthly update (October data)",
       "status": "pending",
-      "note": "Now published in WHO's Weekly Epidemiological Record; the August update came out on 2 Oct. Date not announced."
+      "note": "Published in WHO's Weekly Epidemiological Record; date not announced"
+    },
+    {
+      "label": "WHO update with September data",
+      "status": "done",
+      "note": "308,956 cases and 3,018 deaths to 27 Sep (WHO)",
+      "date": "2026-11-06"
     },
     {
       "label": "2026 passes 300,000 reported cases",
-      "status": "pending",
-      "note": "275,284 by 30 Aug (WHO)"
+      "status": "done",
+      "note": "308,956 by 27 Sep (WHO)",
+      "date": "2026-09-27"
     },
     {
       "label": "Nigeria passes 70,000 cases",
-      "status": "pending",
-      "note": "69,263 by 30 Aug (WHO). NCDC reports more than 65,000 suspected cases in 35 states, most in Borno."
+      "status": "done",
+      "note": "72,374 by 27 Sep (WHO)",
+      "date": "2026-09-27"
     },
     {
       "label": "Afghanistan's decline continues",
       "status": "pending",
-      "note": "August cases fell 23.6% from July (WHO)"
+      "note": "14,816 acute watery diarrhoea cases in September (WHO)"
     },
     {
       "label": "WHO's annual report on 2025",
@@ -372,8 +420,8 @@
     {
       "who": "World Health Organization",
       "kind": "international",
-      "date": "2026-10-02",
-      "text": "275,284 cholera and acute watery diarrhoea cases and 2,601 deaths in 28 countries from 1 January to 30 August, 43% fewer cases and 58% fewer deaths than a year earlier. In June it rated the global risk very high."
+      "date": "2026-11-06",
+      "text": "308,956 cholera and acute watery diarrhoea cases and 3,018 deaths in 28 countries from 1 January to 27 September, 42% fewer cases and 56% fewer deaths than a year earlier. In June it rated the global risk very high."
     },
     {
       "who": "WHO Afghanistan",
@@ -395,6 +443,44 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-12-16-zambia-4-913-cholera-cases",
+      "date": "2026-12-16",
+      "kind": "international",
+      "title": "Zambia: 4,913 cholera cases and 111 deaths",
+      "body": "Zambia had recorded 4,913 cholera cases and 111 deaths as of 16 December, according to a UN statement, Xinhua reported; Zambia Monitor and Diggers reported the same totals. The UN's Central Emergency Response Fund allocated US$2 million to the response.",
+      "sources": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/africa/20261217/0b72a89857ee4213b66a3c389f27a111/c.html"
+        },
+        {
+          "name": "Zambia Monitor",
+          "url": "https://www.zambiamonitor.com/un-rallies-support-for-zambias-cholera-challenge-allocates-2-million-as-death-toll-reaches-111/"
+        },
+        {
+          "name": "Diggers",
+          "url": "https://diggers.news/local/2026/12/18/cholera-claims-111-lives-from-4913-cases/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-06-who-308-956-cases-and",
+      "date": "2026-11-06",
+      "kind": "international",
+      "title": "WHO: 308,956 cases and 3,018 deaths in 28 countries",
+      "body": "WHO's monthly update in its Weekly Epidemiological Record counts 308,956 cholera and acute watery diarrhoea cases and 3,018 deaths in 28 countries from 1 January to 27 September, a 42% drop in cases and a 56% drop in deaths from the same period in 2025. September's 32,582 new cases were a 24% drop from the previous month.",
+      "sources": [
+        {
+          "name": "WHO Weekly Epidemiological Record (6 Nov)",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
+        },
+        {
+          "name": "WHO Weekly Epidemiological Record No. 44 (full issue)",
+          "url": "https://iris.who.int/server/api/core/bitstreams/ec4ca811-3029-4308-9502-bcd3e79b6724/content"
+        }
+      ]
+    },
     {
       "id": "2026-01-27-who-s-global-cholera-reports",
       "date": "2026-01-27",
@@ -713,12 +799,12 @@
         }
       },
       {
-        "value": "43%",
-        "label": "fewer cases reported in January–August 2026 than a year earlier",
-        "note": "Deaths: 58% fewer. Reported figures understate the true burden.",
+        "value": "42%",
+        "label": "fewer cases reported in January–September 2026 than a year earlier",
+        "note": "Deaths: 56% fewer. Reported figures understate the true burden.",
         "source": {
-          "name": "WHO Weekly Epidemiological Record (2 Oct)",
-          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39"
+          "name": "WHO Weekly Epidemiological Record (6 Nov)",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
         }
       }
     ],
@@ -734,7 +820,7 @@
       },
       {
         "year": "2026",
-        "text": "WHO's reports become monthly epidemiological updates in January and move into its Weekly Epidemiological Record in July. By 30 August, 28 countries report 275,284 cases and 2,601 deaths."
+        "text": "WHO's reports become monthly epidemiological updates in January and move into its Weekly Epidemiological Record in July. By 27 September, 28 countries report 308,956 cases and 3,018 deaths."
       }
     ],
     "historySources": [
@@ -753,6 +839,10 @@
       {
         "name": "WHO Weekly Epidemiological Record (2 Oct)",
         "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39"
+      },
+      {
+        "name": "WHO Weekly Epidemiological Record (6 Nov)",
+        "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
       }
     ],
     "factsTitle": "About cholera"
@@ -786,7 +876,7 @@
     },
     {
       "name": "WHO Weekly Epidemiological Record (monthly cholera update)",
-      "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39"
+      "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44/"
     },
     {
       "name": "ECDC: cholera worldwide overview",
@@ -802,8 +892,8 @@
     }
   ],
   "card": {
-    "title": "Cholera 2026: 275,284 cases so far",
-    "sub": "2,601 deaths in 28 countries by 30 Aug, 43% fewer cases than a year earlier. 2025 had the most cholera deaths since 1999.",
+    "title": "Cholera 2026: 308,956 cases so far",
+    "sub": "3,018 deaths in 28 countries by 27 Sep, 42% fewer cases than a year earlier. 2025 had the most cholera deaths since 1999.",
     "stats": [
       "cases",
       "deaths",
@@ -817,7 +907,7 @@
       "deaths2025": "Deaths in 2025"
     },
     "sources": "WHO, ECDC, UNICEF",
-    "foot": "WHO data to 30 Aug · updated monthly"
+    "foot": "WHO data to 27 Sep · updated monthly"
   },
   "postExtra": "Afghanistan, Nigeria and DR Congo report the most cases."
 }

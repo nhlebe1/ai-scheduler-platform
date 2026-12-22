@@ -14,18 +14,18 @@
     ],
     "disclaimer": "This tracker summarises WHO, Africa CDC, ECDC, CDC and national health ministry reports and named news outlets. It is not medical or travel advice. If you have a new rash or sores, or think you were exposed to mpox, contact a doctor or sexual health clinic about testing and vaccination."
   },
-  "updated": "2026-12-13T19:30:00Z",
-  "checked": "2026-12-22T06:43:00Z",
+  "updated": "2026-12-22T18:44:41Z",
+  "checked": "2026-12-22T18:44:41Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "social": {
     "x": "OutbreakLedger"
   },
-  "headline": "WHO counted 1,153 confirmed mpox cases in 11 African countries in the six weeks to 16 August, most in Madagascar. In the US, CDC reports more than 250 clade I cases in at least 31 states plus Puerto Rico and says most new cases have no international travel reported.",
+  "headline": "WHO counted 1,153 confirmed mpox cases in 11 African countries in the six weeks to 16 August, most in Madagascar. In the US, CDC reports more than 360 clade Ib cases in 31 states plus Puerto Rico and says most new ones have no international travel reported.",
   "status": {
     "level": "active",
     "label": "Active · no global emergency",
-    "summary": "WHO ended its global mpox emergency in September 2025, and Africa CDC lifted its continental emergency on 22 January 2026, but cases continue. WHO counted 1,153 confirmed cases and 7 deaths in 11 African countries in the six weeks to 16 August, 785 of them in Madagascar, where a clade Ib outbreak that began in December 2025 has passed 3,000 confirmed cases. Outside Africa, clade Ib is spreading locally in Europe, mostly among men who have sex with men, and in the US CDC reports more than 250 clade I cases in at least 31 states plus Puerto Rico, saying most new cases have no international travel reported, indicating sustained clade Ib transmission."
+    "summary": "WHO ended its global mpox emergency in September 2025, and Africa CDC lifted its continental emergency on 22 January 2026, but cases continue. WHO counted 1,153 confirmed cases and 7 deaths in 11 African countries in the six weeks to 16 August, 785 of them in Madagascar, where a clade Ib outbreak that began in December 2025 has passed 3,000 confirmed cases. Outside Africa, clade Ib is spreading locally in Europe, mostly among men who have sex with men, and in the US CDC reported on 21 December more than 360 laboratory-confirmed clade Ib cases in 31 states plus Puerto Rico since November 2024. CDC says most new clade Ib cases have no international travel reported and that clade Ib appears to be overtaking clade IIb as the predominant clade in the US."
   },
   "stage": {
     "title": "WHO and Africa CDC emergency status",
@@ -415,6 +415,12 @@
       "label": "WHO ends the global emergency",
       "date": "2025-09-05",
       "status": "done"
+    },
+    {
+      "label": "CDC advisory on clade Ib transmission",
+      "date": "2026-12-21",
+      "status": "done",
+      "note": "More than 360 laboratory-confirmed clade Ib cases in 31 states plus Puerto Rico since November 2024 (CDC)"
     }
   ],
   "positions": [
@@ -439,8 +445,8 @@
     {
       "who": "US CDC",
       "kind": "official",
-      "date": "2026-12-13",
-      "text": "More than 250 laboratory-confirmed clade I cases in at least 31 states plus Puerto Rico since November 2024. Most new clade I cases have no international travel reported, indicating a transition to sustained clade Ib transmission. No US deaths from clade I; risk to the general public is low."
+      "date": "2026-12-21",
+      "text": "More than 360 laboratory-confirmed clade Ib cases in 31 states plus Puerto Rico since November 2024. Most new clade Ib cases have no international travel reported. CDC says the risk to the general population from the clade I outbreak remains low."
     },
     {
       "who": "Madagascar Ministry of Public Health",
@@ -450,6 +456,19 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-12-21-cdc-advisory-increasing-clade-ib",
+      "date": "2026-12-21",
+      "kind": "official",
+      "title": "CDC advisory: increasing clade Ib transmission in the US",
+      "body": "CDC's health advisory reports more than 360 laboratory-confirmed clade Ib mpox cases in 31 states plus Puerto Rico since November 2024, more than 300 of them since June 2026. As of November 2026, most new clade Ib cases have no international travel reported. CDC says recent surveillance data suggest clade Ib is overtaking clade IIb as the predominant clade in the United States in recent months.",
+      "sources": [
+        {
+          "name": "CDC Health Alert Network (21 Dec)",
+          "url": "https://www.cdc.gov/han/php/notices/han00535.html"
+        }
+      ]
+    },
     {
       "id": "2024-08-14-who-and-africa-cdc-declare",
       "date": "2024-08-14",
@@ -1036,7 +1055,7 @@
   ],
   "card": {
     "title": "Mpox: Africa and beyond",
-    "sub": "1,153 cases in 11 African countries in six weeks to 16 Aug. CDC: 250+ clade I cases in 31+ US states, most with no travel.",
+    "sub": "1,153 cases in 11 African countries in six weeks to 16 Aug. CDC: 360+ clade Ib cases in 31 US states plus Puerto Rico.",
     "stats": [
       "cases6w",
       "countries",

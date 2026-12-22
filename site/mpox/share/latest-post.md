@@ -1,3 +1,3 @@
-Mpox in the US: CDC reports more than 250 laboratory-confirmed clade I cases in at least 31 states plus Puerto Rico since Nov 2024, and says most new cases have no international travel reported. No US clade I deaths reported. https://nhlebe1.github.io/ai-scheduler-platform/mpox/
+Mpox in the US: CDC reports more than 360 lab-confirmed clade Ib cases in 31 states plus Puerto Rico since Nov 2024. Most new clade Ib cases have no international travel reported. https://nhlebe1.github.io/ai-scheduler-platform/mpox/
 
-Sources: CDC situation summary (https://www.cdc.gov/monkeypox/situation-summary/index.html); CDC clade I outbreaks page (https://www.cdc.gov/monkeypox/outbreaks/2023/index.html).
+Sources: CDC Health Alert Network advisory, 21 Dec (https://www.cdc.gov/han/php/notices/han00535.html).
