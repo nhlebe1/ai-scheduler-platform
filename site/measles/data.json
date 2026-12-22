@@ -731,13 +731,7 @@
     {
       "label": "CDC's detailed elimination action plan",
       "status": "pending",
-      "note": "CDC said on 22 Dec it will release it in February"
-    },
-    {
-      "label": "Next CDC measles data update",
-      "date": "2026-12-29",
-      "status": "pending",
-      "note": "CDC's holiday schedule pauses its weekly case count until then"
+      "note": "CDC said on 22 Dec that a more detailed action plan will follow"
     }
   ],
   "positions": [
@@ -784,7 +778,7 @@
       "date": "2026-12-22",
       "kind": "official",
       "title": "CDC releases a plan to regain measles elimination status",
-      "body": "CDC released a plan to regain US measles elimination status, organised around five pillars: detecting and characterising cases, community engagement and trust, preparedness and outbreak response, rebuilding population immunity, and global prevention and control. CDC says a detailed action plan will follow in February. CDC Director Erica Schwartz said it could take three to seven years to regain the status, ABC News reported.",
+      "body": "CDC released a plan to regain US measles elimination status, organised around five pillars: detecting and characterising cases, community engagement and trust, preparedness and outbreak response, rebuilding population immunity, and global prevention and control. CDC says a more detailed action plan will follow, and estimates it could take three to seven years to regain the status, ABC News and STAT reported.",
       "sources": [
         {
           "name": "CDC (22 Dec)",
