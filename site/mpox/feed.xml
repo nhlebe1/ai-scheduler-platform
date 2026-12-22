@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/mpox/</id>
-  <updated>2026-12-13T19:30:00Z</updated>
+  <updated>2026-12-22T06:42:00Z</updated>
   <author><name>Mpox Tracker: Africa &amp; World</name></author>
+  <entry>
+    <title>ECDC: 184 clade I cases in the EU/EEA in November</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-15-ecdc-184-clade-i-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-15-ecdc-184-clade-i-cases</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>ECDC's monthly update of 15 December counts 184 clade I mpox cases in 15 EU/EEA countries in November, and 2,613 clade I cases in 24 countries over the 12 months from December 2025 to November 2026. ECDC counted 342 clade I cases in September.</summary>
+    <content type="html">&lt;p&gt;ECDC's monthly update of 15 December counts 184 clade I mpox cases in 15 EU/EEA countries in November, and 2,613 clade I cases in 24 countries over the 12 months from December 2025 to November 2026. ECDC counted 342 clade I cases in September.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-12-15"&gt;ECDC: mpox in the EU/EEA, 15 Dec&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>CDC: more than 250 clade I cases in at least 31 states</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-13-cdc-more-than-250-clade"/>

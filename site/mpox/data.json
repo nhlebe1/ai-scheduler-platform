@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, Africa CDC, ECDC, CDC and national health ministry reports and named news outlets. It is not medical or travel advice. If you have a new rash or sores, or think you were exposed to mpox, contact a doctor or sexual health clinic about testing and vaccination."
   },
-  "updated": "2026-12-13T19:30:00Z",
-  "checked": "2026-12-21T18:41:00Z",
+  "updated": "2026-12-22T06:42:00Z",
+  "checked": "2026-12-22T06:42:00Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "social": {
@@ -85,8 +85,8 @@
     {
       "id": "europe",
       "label": "Clade I cases in the EU/EEA, past 12 months",
-      "value": 1939,
-      "note": "23 countries, past 12 months; 342 in September, from 17 countries (ECDC update of 14 Oct)",
+      "value": 2613,
+      "note": "24 countries, December 2025 to November 2026; 184 in November, from 15 countries (ECDC update of 15 Dec). Earlier: 1,939 in the 12 months to September (ECDC update of 14 Oct)",
       "tone": "watch",
       "upIsBad": true
     }
@@ -885,6 +885,19 @@
           "url": "https://www.cdc.gov/monkeypox/outbreaks/2023/index.html"
         }
       ]
+    },
+    {
+      "id": "2026-12-15-ecdc-184-clade-i-cases",
+      "date": "2026-12-15",
+      "kind": "international",
+      "title": "ECDC: 184 clade I cases in the EU/EEA in November",
+      "body": "ECDC's monthly update of 15 December counts 184 clade I mpox cases in 15 EU/EEA countries in November, and 2,613 clade I cases in 24 countries over the 12 months from December 2025 to November 2026. ECDC counted 342 clade I cases in September.",
+      "sources": [
+        {
+          "name": "ECDC: mpox in the EU/EEA, 15 Dec",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-12-15"
+        }
+      ]
     }
   ],
   "context": {
@@ -1050,7 +1063,7 @@
       "europe": "EU clade I, 12 mo"
     },
     "sources": "WHO, Africa CDC, ECDC, CDC",
-    "foot": "WHO data to 16 Aug · ECDC to 30 Sep"
+    "foot": "WHO data to 16 Aug · ECDC to 30 Nov"
   },
-  "postExtra": "ECDC counts 1,939 clade I cases in the EU/EEA over the past 12 months, 342 of them in September (update of 14 Oct)."
+  "postExtra": "ECDC counts 2,613 clade I cases in the EU/EEA over the 12 months to November, 184 of them in November (update of 15 Dec)."
 }

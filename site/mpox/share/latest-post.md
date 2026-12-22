@@ -1,3 +1,3 @@
-Mpox in the US: CDC reports more than 250 laboratory-confirmed clade I cases in at least 31 states plus Puerto Rico since Nov 2024, and says most new cases have no international travel reported. No US clade I deaths reported. https://nhlebe1.github.io/ai-scheduler-platform/mpox/
+Mpox in Europe: ECDC counts 184 clade I cases in 15 EU/EEA countries in November, and 2,613 over the 12 months to November. Its update is dated 15 Dec. https://nhlebe1.github.io/ai-scheduler-platform/mpox/
 
-Sources: CDC situation summary (https://www.cdc.gov/monkeypox/situation-summary/index.html); CDC clade I outbreaks page (https://www.cdc.gov/monkeypox/outbreaks/2023/index.html).
+Sources: ECDC (https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-12-15).

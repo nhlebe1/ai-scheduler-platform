@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-19T18:42:00Z</updated>
+  <updated>2026-12-22T06:42:00Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
+  <entry>
+    <title>CDC: 13,637 confirmed cases and 6,843 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-19-cdc-13-637-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-19-cdc-13-637-confirmed-cases</id>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>CDC's situation summary lists 13,637 confirmed Ebola cases and 6,843 deaths in DR Congo as of 19 December. ECDC's update of 17 December counted 13,392 cases and 6,710 deaths as of 16 December.</summary>
+    <content type="html">&lt;p&gt;CDC's situation summary lists 13,637 confirmed Ebola cases and 6,843 deaths in DR Congo as of 19 December. ECDC's update of 17 December counted 13,392 cases and 6,710 deaths as of 16 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/ebola/situation-summary/index.html"&gt;CDC: current situation&lt;/a&gt;, &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"&gt;ECDC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>ECDC: 13,392 confirmed cases and 6,710 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-17-ecdc-13-392-confirmed-cases"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>A situation report from a DR Congo national health institute counts 10,414 confirmed cases and 5,372 deaths as of 30 October, a case fatality rate of 51.6%. Bloomberg names the National Institute of Public Health and Africanews the National Institute of Biomedical Research. Bloomberg reported that the rate rose above 50% after health authorities "added hundreds of previously unallocated fatalities to the official toll"; Africanews described the increase in deaths as "a retrospective adjustment of data between the local data processing team and the Ituri Province outbreak management team", not a single-day surge. ECDC's latest count, from data up to 28 October, is 10,274 confirmed cases and 4,992 deaths.</summary>
     <content type="html">&lt;p&gt;A situation report from a DR Congo national health institute counts 10,414 confirmed cases and 5,372 deaths as of 30 October, a case fatality rate of 51.6%. Bloomberg names the National Institute of Public Health and Africanews the National Institute of Biomedical Research. Bloomberg reported that the rate rose above 50% after health authorities "added hundreds of previously unallocated fatalities to the official toll"; Africanews described the increase in deaths as "a retrospective adjustment of data between the local data processing team and the Ituri Province outbreak management team", not a single-day surge. ECDC's latest count, from data up to 28 October, is 10,274 confirmed cases and 4,992 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.africanews.com/2026/11/02/ebola-fatality-rate-in-dr-congo-tops-50-as-death-toll-reaches-5372/"&gt;Africanews (2 Nov)&lt;/a&gt;, &lt;a href="https://www.bloomberg.com/news/articles/2026-11-01/dr-congo-ebola-outbreak-death-toll-tops-5-300-pushing-fatality-rate-above-50"&gt;Bloomberg (1 Nov)&lt;/a&gt;, &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Nigeria identifies two suspected cases in the north-east</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-31-nigeria-identifies-two-suspected-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-10-31-nigeria-identifies-two-suspected-cases</id>
-    <updated>2026-10-31T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Nigeria's centre for disease control (NCDC) said on 31 October that it has identified two suspected Ebola cases in the north-east of the country. The two people are in isolation while laboratory tests and contact tracing begin. NCDC said that being classed as suspected does not mean a case is confirmed, and that confirmation depends on laboratory results. Nigeria's one confirmed case remains the imported case reported on 20 October.</summary>
-    <content type="html">&lt;p&gt;Nigeria's centre for disease control (NCDC) said on 31 October that it has identified two suspected Ebola cases in the north-east of the country. The two people are in isolation while laboratory tests and contact tracing begin. NCDC said that being classed as suspected does not mean a case is confirmed, and that confirmation depends on laboratory results. Nigeria's one confirmed case remains the imported case reported on 20 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.channelstv.com/2026/10/31/breaking-ncdc-identifies-two-suspected-cases-of-ebola-identified-in-north-east/"&gt;Channels Television (31 Oct)&lt;/a&gt;, &lt;a href="https://gazettengr.com/just-in-nigeria-records-two-suspected-ebola-cases-in-north-east/"&gt;Gazette NG&lt;/a&gt;, &lt;a href="https://tbsnews.net/world/nigeria-reports-two-suspected-ebola-cases-northeast-region-1588976"&gt;TBS News&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
