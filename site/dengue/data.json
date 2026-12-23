@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises ECDC, Italy's Istituto Superiore di Sanità (ISS), Santé publique France and named news reports. It is not medical or travel advice. If you develop a fever after mosquito bites or after travel, see a doctor and say where you have been."
   },
-  "updated": "2026-12-03T12:00:00Z",
-  "checked": "2026-12-23T06:43:23Z",
+  "updated": "2026-12-23T18:43:28Z",
+  "checked": "2026-12-23T18:43:28Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/dengue/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/dengue/",
   "social": {
@@ -25,14 +25,14 @@
   "status": {
     "level": "active",
     "label": "Active · local cases in Italy and France",
-    "summary": "Italy and France are the only EU/EEA countries with locally acquired dengue this year. Italy's national health institute (ISS) counted 76 local cases by 24 November, unchanged from 3 November. On 20 October the cases were linked to 5 outbreaks plus 2 cases not linked to the others, in places including the provinces of Livorno, Lecce and Milan and a cluster in Cartigliano (Vicenza) that had reached 8 cases by 2 October. Italy's National Blood Centre added Rome to its list of affected areas on 2 October. France counts 8 cases in 5 episodes (data to 16 November). The total is well below the 2024 record of 304. ECDC reports weekly until November."
+    "summary": "Italy and France are the only EU/EEA countries with locally acquired dengue this year. Italy's national health institute (ISS) counted 76 local cases by 1 December, unchanged from 3 November. On 20 October the cases were linked to 5 outbreaks plus 2 cases not linked to the others, in places including the provinces of Livorno, Lecce and Milan and a cluster in Cartigliano (Vicenza) that had reached 8 cases by 2 October. Italy's National Blood Centre added Rome to its list of affected areas on 2 October. France counts 8 cases in 5 episodes (data to 16 November). The total is well below the 2024 record of 304. ECDC reports weekly until November."
   },
   "figures": [
     {
       "id": "cases",
       "label": "Locally acquired cases",
       "value": 84,
-      "note": "Italy 76 (ISS, 24 Nov) + France 8 (Santé publique France, 16 Nov). ECDC's latest EU/EEA total: 42 on 16 Sep, when no other country had local cases.",
+      "note": "Italy 76 (ISS, 1 Dec) + France 8 (Santé publique France, 16 Nov). ECDC's latest EU/EEA total: 42 on 16 Sep, when no other country had local cases.",
       "tone": "watch",
       "upIsBad": true
     },
@@ -40,7 +40,7 @@
       "id": "countries",
       "label": "Countries with local cases",
       "value": 2,
-      "note": "Italy and France (ECDC, 16 Sep; national data to 16 Nov for France, 24 Nov for Italy)",
+      "note": "Italy and France (ECDC, 16 Sep; national data to 16 Nov for France, 1 Dec for Italy)",
       "tone": "watch",
       "upIsBad": true
     },
@@ -152,7 +152,7 @@
   "trend": {
     "title": "Locally acquired dengue cases per year, mainland EU/EEA",
     "unit": "Cases (ECDC)",
-    "note": "2026 is year to date from national reports (Italy 24 Nov, France 16 Nov). Excludes Madeira (Portugal), which had an outbreak in 2012 and 2 cases in 2025. Years with no ECDC entry had no reported local cases. Tap or hover a bar for its value.",
+    "note": "2026 is year to date from national reports (Italy 1 Dec, France 16 Nov). Excludes Madeira (Portugal), which had an outbreak in 2012 and 2 cases in 2025. Years with no ECDC entry had no reported local cases. Tap or hover a bar for its value.",
     "labelHeader": "Year",
     "valueHeader": "Local cases",
     "highlight": "2026",
@@ -291,12 +291,20 @@
       "France": 8
     },
     "notes": {
-      "Italy": "ISS, 3 Nov: 76 local cases, as on 27 Oct. On 20 Oct there were 73, in 5 outbreaks plus 2 unlinked cases, including Livorno, Lecce and Milan provinces and a cluster in Cartigliano (Vicenza) of 8 cases by 2 Oct (local health authority). The National Blood Centre added Rome to its list of affected areas on 2 Oct.",
+      "Italy": "ISS, data to 1 Dec: 76 local cases. On 20 Oct there were 73, in 5 outbreaks plus 2 unlinked cases, including Livorno, Lecce and Milan provinces and a cluster in Cartigliano (Vicenza) of 8 cases by 2 Oct (local health authority). The National Blood Centre added Rome to its list of affected areas on 2 Oct.",
       "France": "Santé publique France, 16 Nov. 8 cases in 5 episodes, in Tarn, Hérault, Bouches-du-Rhône, Var and Dordogne (18 Nov bulletin)."
     },
-    "asOf": "2026-11-03",
-    "note": "Latest national counts: Italy (ISS) to 3 Nov, France (Santé publique France) to 16 Nov. ECDC's last total we could confirm was 42 on 16 Sep (Italy 37, France 5); no other EU/EEA country had reported local dengue. Travel-related cases are not shown.",
+    "asOf": "2026-12-01",
+    "note": "Latest national counts: Italy (ISS) to 1 Dec, France (Santé publique France) to 16 Nov. ECDC's last total we could confirm was 42 on 16 Sep (Italy 37, France 5); no other EU/EEA country had reported local dengue. Travel-related cases are not shown.",
     "sources": [
+      {
+        "name": "ISS EpiCentro: dengue updates",
+        "url": "https://www.epicentro.iss.it/febbre-dengue/aggiornamenti"
+      },
+      {
+        "name": "ARS Toscana",
+        "url": "https://www.ars.toscana.it/news-ns/5628-dengue-in-italia-e-in-toscana-casi-cosa-%C3%A8-e-come-si-trasmette-sintomi-cura-prevenzione-e-aggiornamenti.html"
+      },
       {
         "name": "Quotidiano Sanità (ISS update, data to 27 Oct)",
         "url": "https://www.quotidianosanita.it/studi-e-analisi/arbovirosi-iss-369-casi-confermati-di-dengue-30-di-chikungunya-787-di-west-nile-e-19-di-usutu-virus/"
@@ -480,7 +488,7 @@
     {
       "label": "Next ISS arbovirus bulletin (Italy)",
       "status": "pending",
-      "note": "Weekly; the latest covered data to 3 Nov (76 local cases). Next date not announced"
+      "note": "The latest national update found covers data to 1 Dec (76 local cases). Next date not announced"
     },
     {
       "label": "Next Santé publique France bulletin",
@@ -495,7 +503,7 @@
     {
       "label": "Italy passes its 2023 total of 82 local cases",
       "status": "pending",
-      "note": "76 as of 3 Nov (ISS)"
+      "note": "76 as of 1 Dec (ISS)"
     },
     {
       "label": "Italy reports its first local outbreaks of 2026",
@@ -947,6 +955,23 @@
           "url": "https://www.lappelfrance.fr/2026/12/02/virus-du-nil-occidental-237-cas-autochtones-en-2026-le-chikungunya-en-net-recul/"
         }
       ]
+    },
+    {
+      "id": "2026-12-16-italy-local-dengue-at-76-to-1-dec",
+      "date": "2026-12-16",
+      "kind": "official",
+      "title": "Italy: local dengue cases at 76 to 1 December",
+      "body": "The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported. ARS Toscana, the regional health agency, showed this as the latest national update on 16 December.",
+      "sources": [
+        {
+          "name": "ISS EpiCentro: dengue updates",
+          "url": "https://www.epicentro.iss.it/febbre-dengue/aggiornamenti"
+        },
+        {
+          "name": "ARS Toscana",
+          "url": "https://www.ars.toscana.it/news-ns/5628-dengue-in-italia-e-in-toscana-casi-cosa-%C3%A8-e-come-si-trasmette-sintomi-cura-prevenzione-e-aggiornamenti.html"
+        }
+      ]
     }
   ],
   "context": {
@@ -1120,7 +1145,7 @@
       "record": "2024 record"
     },
     "sources": "ISS, Santé publique France, ECDC",
-    "foot": "National data as of 16 Nov (France dengue), 24 Nov (Italy) · updated weekly"
+    "foot": "National data as of 16 Nov (France dengue), 1 Dec (Italy)"
   },
   "postExtra": "Only Italy and France have reported local cases so far."
 }

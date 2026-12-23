@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-23T06:43:23Z</updated>
+  <updated>2026-12-23T18:43:28Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Ebola · DR Congo: Kenya declares its Ebola outbreak over</title>
@@ -13,8 +13,8 @@
     <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-23-kenya-declares-its-ebola-outbreak</id>
     <updated>2026-12-23T12:00:00Z</updated>
     <category term="official"/>
-    <summary>Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal.</summary>
-    <content type="html">&lt;p&gt;Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.yahoo.com/news/world/articles/kenya-declares-end-ebola-outbreak-055733686.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.the-star.co.ke/news/2026-12-23-kenya-declares-ebola-outbreak-contained-after-42-days-of-vigilance"&gt;The Star (Kenya)&lt;/a&gt;, &lt;a href="https://eastleighvoice.co.ke/health/437659/kenya-officially-declared-ebola-free-after-42-days-without-new-cases"&gt;Eastleigh Voice&lt;/a&gt;&lt;/p&gt;</content>
+    <summary>Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal. WHO's Africa office also reported that Kenya completed 42 days with no new Ebola cases.</summary>
+    <content type="html">&lt;p&gt;Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal. WHO's Africa office also reported that Kenya completed 42 days with no new Ebola cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"&gt;Kenya Ministry of Health&lt;/a&gt;, &lt;a href="https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases"&gt;WHO Africa&lt;/a&gt;, &lt;a href="https://www.yahoo.com/news/world/articles/kenya-declares-end-ebola-outbreak-055733686.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.the-star.co.ke/news/2026-12-23-kenya-declares-ebola-outbreak-contained-after-42-days-of-vigilance"&gt;The Star (Kenya)&lt;/a&gt;, &lt;a href="https://eastleighvoice.co.ke/health/437659/kenya-officially-declared-ebola-free-after-42-days-without-new-cases"&gt;Eastleigh Voice&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: CDC releases a plan to regain measles elimination status</title>
@@ -96,6 +96,15 @@
     <category term="international"/>
     <summary>Zambia had recorded 4,913 cholera cases and 111 deaths as of 16 December, according to a UN statement, Xinhua reported; Zambia Monitor and Diggers reported the same totals. The UN's Central Emergency Response Fund allocated US$2 million to the response.</summary>
     <content type="html">&lt;p&gt;Zambia had recorded 4,913 cholera cases and 111 deaths as of 16 December, according to a UN statement, Xinhua reported; Zambia Monitor and Diggers reported the same totals. The UN's Central Emergency Response Fund allocated US$2 million to the response.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://english.news.cn/africa/20261217/0b72a89857ee4213b66a3c389f27a111/c.html"&gt;Xinhua&lt;/a&gt;, &lt;a href="https://www.zambiamonitor.com/un-rallies-support-for-zambias-cholera-challenge-allocates-2-million-as-death-toll-reaches-111/"&gt;Zambia Monitor&lt;/a&gt;, &lt;a href="https://diggers.news/local/2026/12/18/cholera-claims-111-lives-from-4913-cases/"&gt;Diggers&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Dengue · Europe: Italy: local dengue cases at 76 to 1 December</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/dengue/#2026-12-16-italy-local-dengue-at-76-to-1-dec"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/dengue/#2026-12-16-italy-local-dengue-at-76-to-1-dec</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported. ARS Toscana, the regional health agency, showed this as the latest national update on 16 December.</summary>
+    <content type="html">&lt;p&gt;The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported. ARS Toscana, the regional health agency, showed this as the latest national update on 16 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.epicentro.iss.it/febbre-dengue/aggiornamenti"&gt;ISS EpiCentro: dengue updates&lt;/a&gt;, &lt;a href="https://www.ars.toscana.it/news-ns/5628-dengue-in-italia-e-in-toscana-casi-cosa-%C3%A8-e-come-si-trasmette-sintomi-cura-prevenzione-e-aggiornamenti.html"&gt;ARS Toscana&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: Pennsylvania: 1,930 cases in 46 counties</title>
@@ -357,14 +366,5 @@
     <category term="international"/>
     <summary>ECDC's monitoring update of 13 November reports 219 clade I mpox cases from 15 countries in October, with Germany reporting the most (70). It reports one clade II case, from Germany.</summary>
     <content type="html">&lt;p&gt;ECDC's monitoring update of 13 November reports 219 clade I mpox cases from 15 countries in October, with Germany reporting the most (70). It reports one clade II case, from Germany.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-11-13"&gt;ECDC: mpox periodic monitoring, 13 Nov&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Cholera · Global: WHO: more than 3,000 cholera deaths in the first nine months of 2026</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/cholera/#2026-11-10-who-more-than-3-000-cholera-deaths"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/cholera/#2026-11-10-who-more-than-3-000-cholera-deaths</id>
-    <updated>2026-11-10T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>WHO said on 10 November that more than 3,000 people died of cholera worldwide in the first nine months of 2026, fewer than in the same period of 2025. Deaths from October to December are not yet counted. 2025 was the deadliest year for cholera since 1999, with almost 7,900 deaths.</summary>
-    <content type="html">&lt;p&gt;WHO said on 10 November that more than 3,000 people died of cholera worldwide in the first nine months of 2026, fewer than in the same period of 2025. Deaths from October to December are not yet counted. 2025 was the deadliest year for cholera since 1999, with almost 7,900 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://medicalxpress.com/news/2026-11-cholera-year.html"&gt;AFP via Medical Xpress (10 Nov)&lt;/a&gt;, &lt;a href="https://www.scmp.com/news/world/africa/article/3373991/over-3000-already-dead-cholera-year-says-who"&gt;South China Morning Post&lt;/a&gt;, &lt;a href="https://news.un.org/en/story/2026/11/1168782"&gt;UN News (World News in Brief)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
