@@ -231,14 +231,14 @@
       ],
       "latest": [
         {
-          "date": "2026-12-16",
-          "title": "Italy: local dengue cases at 76 to 1 December",
-          "id": "2026-12-16-italy-local-dengue-at-76-to-1-dec"
-        },
-        {
           "date": "2026-12-02",
           "title": "Italy: local dengue cases stay at 76 to 24 November",
           "id": "2026-12-02-italy-local-dengue-stays-at-76-to-24-nov"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "France: local chikungunya at 218 cases",
+          "id": "2026-12-02-france-chikungunya-at-218"
         }
       ]
     },

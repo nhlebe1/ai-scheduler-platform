@@ -488,7 +488,7 @@
     {
       "label": "Next ISS arbovirus bulletin (Italy)",
       "status": "pending",
-      "note": "The latest national update found covers data to 1 Dec (76 local cases). Next date not announced"
+      "note": "The latest national update covers data to 1 Dec (76 local cases). Next date not announced"
     },
     {
       "label": "Next Santé publique France bulletin",
@@ -957,11 +957,11 @@
       ]
     },
     {
-      "id": "2026-12-16-italy-local-dengue-at-76-to-1-dec",
-      "date": "2026-12-16",
+      "id": "2026-12-01-italy-local-dengue-at-76-to-1-dec",
+      "date": "2026-12-01",
       "kind": "official",
       "title": "Italy: local dengue cases at 76 to 1 December",
-      "body": "The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported. ARS Toscana, the regional health agency, showed this as the latest national update on 16 December.",
+      "body": "The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported.",
       "sources": [
         {
           "name": "ISS EpiCentro: dengue updates",
