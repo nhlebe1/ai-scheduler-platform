@@ -1,3 +1,5 @@
-Ebola in DR Congo: WHO's chief has renewed a call for humanitarian truces of at least six months. WHO reports 13,566 confirmed cases and 6,800 deaths as of 18 Dec; CDC lists 13,637 and 6,843 as of 19 Dec. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
+Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case. In DR Congo, CDC lists 13,637 confirmed cases and 6,843 deaths as of 19 December.
 
-Sources: WHO (https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola); CDC situation summary (https://www.cdc.gov/ebola/situation-summary/index.html).
+https://nhlebe1.github.io/ai-scheduler-platform/ebola/
+
+Sources: Reuters via Yahoo News (https://www.yahoo.com/news/world/articles/kenya-declares-end-ebola-outbreak-055733686.html); The Star (https://www.the-star.co.ke/news/2026-12-23-kenya-declares-ebola-outbreak-contained-after-42-days-of-vigilance); CDC situation summary (https://www.cdc.gov/ebola/situation-summary/index.html).
