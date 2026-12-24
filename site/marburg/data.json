@@ -25,7 +25,7 @@
   "status": {
     "level": "watch",
     "label": "Watching · no new cases reported",
-    "summary": "Uganda notified WHO of a confirmed Marburg case in Kyegegwa district on 30 June 2026: a young child who had died, found through surveillance set up for Ebola. Africa CDC said no contacts had developed symptoms, and no further cases have been reported since. Ethiopia's first outbreak, confirmed in Jinka on 14 November 2025, was declared over on 26 January 2026 after 42 days without a new case. WHO counted 14 confirmed cases, 9 of whom died, plus 5 probable cases who all died. Headlines saying Ethiopia's death toll is climbing date from December 2025."
+    "summary": "Uganda notified WHO of a confirmed Marburg case in Kyegegwa district on 30 June 2026 of a patient who had died, found through surveillance set up for Ebola. Africa CDC said no contacts had developed symptoms, and no further cases have been reported since. Ethiopia's first outbreak, confirmed in Jinka on 14 November 2025, was declared over on 26 January 2026 after 42 days without a new case. WHO counted 14 confirmed cases, 9 of whom died, plus 5 probable cases who all died. Headlines saying Ethiopia's death toll is climbing date from December 2025."
   },
   "counters": [
     {
@@ -254,7 +254,7 @@
     {
       "name": "Kyegegwa district",
       "region": "Western Uganda",
-      "role": "Where Uganda's isolated Marburg case was confirmed at the end of June 2026: a young child who had died. Africa CDC said no contacts developed symptoms.",
+      "role": "Where Uganda's isolated Marburg case was confirmed at the end of June 2026: the patient had died. Africa CDC said no contacts developed symptoms.",
       "q": "Kyegegwa, Uganda",
       "lat": 0.5,
       "lon": 31.05,
@@ -732,7 +732,7 @@
       "date": "2026-06-30",
       "kind": "international",
       "title": "Uganda reports a Marburg case in Kyegegwa",
-      "body": "Uganda notifies WHO of a confirmed Marburg case in Kyegegwa district, found through surveillance set up for Ebola. Africa CDC says the patient, a young child, had died and no contacts had symptoms. In mid-July WHO said it was still seeking updates from Uganda.",
+      "body": "Uganda notifies WHO of a confirmed Marburg case in Kyegegwa district, found through surveillance set up for Ebola. Africa CDC says the patient had died and no contacts had symptoms. In mid-July WHO said it was still seeking updates from Uganda.",
       "sources": [
         {
           "name": "CNBC Africa (Reuters)",

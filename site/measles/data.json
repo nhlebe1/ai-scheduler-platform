@@ -25,7 +25,7 @@
   "status": {
     "level": "growing",
     "label": "Growing · elimination status lost",
-    "summary": "CDC counted 9,210 confirmed cases as of 17 December in its 18 December update, up from 7,828 as of 10 December (Contagion Live; Medical Daily). CDC's 2026 death count is 22, up from 17 on 11 December (Reuters; Contagion Live). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,018 cases in 46 counties and 11 measles-associated deaths by the state's count (23 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 2,896 cases in the state in 2026 (22 December). On 2 November New York State health officials announced a measles-associated death in northern New York, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
+    "summary": "CDC counted 9,210 confirmed cases as of 17 December in its 18 December update, up from 7,828 as of 10 December (Contagion Live; Medical Daily). CDC's 2026 death count is 22, up from 17 on 11 December (Reuters; Contagion Live). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,018 cases in 46 counties and 11 measles-associated deaths by the state's count (23 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 2,896 cases in the state in 2026 (22 December). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
   },
   "stage": {
     "title": "US elimination status",
@@ -1434,7 +1434,7 @@
       "date": "2026-11-02",
       "kind": "official",
       "title": "New York reports its first measles-associated death in more than 30 years",
-      "body": "New York State health officials announced a measles-associated death in a rural county in northern New York, the state's first in more than 30 years. Officials asked that the family's privacy be respected. CDC's count of three deaths nationally, as of 29 October, was published before the announcement.",
+      "body": "New York State health officials announced a measles-associated death, the state's first in more than 30 years. Officials asked that the family's privacy be respected. CDC's count of three deaths nationally, as of 29 October, was published before the announcement.",
       "sources": [
         {
           "name": "CNN",

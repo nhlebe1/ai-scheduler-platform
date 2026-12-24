@@ -21,7 +21,7 @@
   "social": {
     "x": "OutbreakLedger"
   },
-  "headline": "Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. ECDC lists 13,759 confirmed Ebola cases and 6,917 deaths in DR Congo as of 22 December, from data up to 21 December. CDC's situation summary lists 13,637 confirmed cases and 6,843 deaths as of 19 December. The outbreak is in eight provinces of DR Congo.",
+  "headline": "Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. ECDC lists 13,759 confirmed Ebola cases and 6,917 deaths in DR Congo as of 22 December, from data up to 21 December. CDC's situation summary lists 13,637 confirmed cases and 6,843 deaths as of 19 December. ECDC says eight provinces of DR Congo have been affected since the outbreak began.",
   "status": {
     "level": "growing",
     "label": "Growing · global health emergency",
@@ -573,13 +573,6 @@
       }
     ]
   },
-  "watch": {
-    "label": "Kenya contact watch",
-    "lastExposure": "2026-10-05",
-    "incubationDays": 21,
-    "explainer": "Ebola's incubation period is 2 to 21 days. Contacts of Kenya's first case were last exposed by 5 October at the latest. Kenya's health ministry confirmed a second case on 14 October, a third on 16 October, four more on 17 October an eighth on 18 October and a ninth on 20 October, all among people already in quarantine, so the follow-up period for their contacts runs later.",
-    "closedNote": "The 21-day follow-up period has ended."
-  },
   "risk": {
     "title": "WHO risk level",
     "by": "WHO risk assessment",
@@ -766,7 +759,7 @@
     {
       "claim": "Ebola has spread to Kenya",
       "status": "confirmed",
-      "detail": "Kenya has confirmed nine linked cases, two of them fatal. The first patient, who had travelled from DR Congo via Kampala, died on 5 October. The health ministry confirmed further cases from 14 October; on 17 October it reported four more, three of them health workers who cared for the first patient and one a relative, and on 18 October an eighth case, a contact of the first patient who was not a health worker, and on 20 October a ninth, a contact who was already in quarantine. All were already in quarantine, and officials said there was no evidence of community transmission, and on 20 October the ministry said all nine cases belong to one cluster. On 23 October the ministry announced a second death, of a patient who had been in quarantine, and on 26 October it released the first 20 contacts after 21 days of monitoring without symptoms; the other 98 are due out in four waves from 3 November. On 11 November the health minister said the last patient had been discharged and the last contacts released, starting a 42-day countdown to declaring the outbreak over, according to media reports. Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported.",
+      "detail": "Kenya has confirmed nine linked cases, two of them fatal. The first patient died on 5 October. The health ministry confirmed further cases from 14 October; on 17 October it reported four more, all contacts of the first patient, and on 18 October an eighth case, also a contact, and on 20 October a ninth, a contact who was already in quarantine. All were already in quarantine, and officials said there was no evidence of community transmission, and on 20 October the ministry said all nine cases belong to one cluster. On 23 October the ministry announced a second death, of a patient who had been in quarantine, and on 26 October it released the first 20 contacts after 21 days of monitoring without symptoms; the other 98 are due out in four waves from 3 November. On 11 November the health minister said the last patient had been discharged and the last contacts released, starting a 42-day countdown to declaring the outbreak over, according to media reports. Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported.",
       "sources": [
         {
           "name": "WHO Africa",
@@ -1103,7 +1096,7 @@
       "date": "2026-12-21",
       "kind": "official",
       "title": "ECDC: 13,759 confirmed cases and 6,917 deaths",
-      "body": "ECDC's update of 23 December counts 13,759 confirmed Ebola cases, including 6,917 related deaths, in DR Congo as of 22 December, from data up to 21 December. It reports 367 more confirmed cases and 207 more deaths than its previous update, in Ituri, Nord-Kivu and Haut-Uele. ECDC says the data are under continuous review.",
+      "body": "ECDC's update of 23 December counts 13,759 confirmed Ebola cases, including 6,917 related deaths, in DR Congo as of 22 December, from data up to 21 December. It reports 367 more confirmed cases and 207 more deaths than its previous update, in Ituri, Nord-Kivu and Haut-Uele.",
       "sources": [
         {
           "name": "ECDC (23 Dec)",
@@ -1163,7 +1156,7 @@
       "date": "2026-05-15",
       "kind": "official",
       "title": "DR Congo and Uganda declare a Bundibugyo Ebola outbreak",
-      "body": "The national lab confirms Bundibugyo virus. It is DR Congo's 17th Ebola outbreak. Uganda confirms a case in Kampala the same day.",
+      "body": "The national lab confirms Bundibugyo virus. It is DR Congo's 17th Ebola outbreak. Uganda confirms a case the same day.",
       "sources": [
         {
           "name": "WHO DON603",
@@ -2743,7 +2736,8 @@
       "provinces": "Provinces",
       "countries": "Other countries"
     },
-    "sources": "ECDC; CDC; DR Congo health ministry via Reuters"
+    "sources": "ECDC; CDC; DR Congo health ministry via Reuters",
+    "foot": "ECDC data to 21 Dec · Kenya declared its outbreak over on 23 Dec"
   },
   "postExtra": "ECDC lists 13,759 confirmed Ebola cases and 6,917 deaths in DR Congo (data to 21 Dec). Nigeria was declared Ebola-free on 7 Dec; Kenya declared its outbreak over on 23 Dec."
 }
