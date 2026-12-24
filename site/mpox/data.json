@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, Africa CDC, ECDC, CDC and national health ministry reports and named news outlets. It is not medical or travel advice. If you have a new rash or sores, or think you were exposed to mpox, contact a doctor or sexual health clinic about testing and vaccination."
   },
-  "updated": "2026-12-22T18:44:41Z",
-  "checked": "2026-12-23T18:43:28Z",
+  "updated": "2026-12-24T06:44:19Z",
+  "checked": "2026-12-24T06:44:19Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/mpox/",
   "social": {
@@ -466,6 +466,19 @@
         {
           "name": "CDC Health Alert Network (21 Dec)",
           "url": "https://www.cdc.gov/han/php/notices/han00535.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-who-clade-ia-in",
+      "date": "2026-12-18",
+      "kind": "international",
+      "title": "WHO reports on clade Ia mpox in Germany",
+      "body": "WHO's Disease Outbreak News covers five clade Ia mpox cases in Germany, which it describes as the first documented clade Ia outbreak with community transmission outside Africa. As of 16 December no further suspected cases had been identified, and no secondary cases among identified close contacts. WHO rates the risk as moderate for groups with higher exposure and low regionally and globally.",
+      "sources": [
+        {
+          "name": "WHO Disease Outbreak News (DON633)",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
         }
       ]
     },

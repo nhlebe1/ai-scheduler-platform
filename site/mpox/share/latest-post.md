@@ -1,3 +1,3 @@
-Mpox in the US: CDC reports more than 360 lab-confirmed clade Ib cases in 31 states plus Puerto Rico since Nov 2024. Most new clade Ib cases have no international travel reported. https://nhlebe1.github.io/ai-scheduler-platform/mpox/
+WHO reports five clade Ia mpox cases in Germany. As of 16 December no further suspected cases had been identified. WHO rates the risk as low regionally and globally. https://nhlebe1.github.io/ai-scheduler-platform/mpox/
 
-Sources: CDC Health Alert Network advisory, 21 Dec (https://www.cdc.gov/han/php/notices/han00535.html).
+Sources: WHO Disease Outbreak News (https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633).

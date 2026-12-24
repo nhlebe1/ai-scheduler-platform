@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-23T18:43:28Z</updated>
+  <updated>2026-12-24T06:44:19Z</updated>
   <author><name>Outbreak Ledger</name></author>
+  <entry>
+    <title>Measles · US: Pennsylvania: 2,018 cases in 46 counties</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-23-pennsylvania-2-018-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-23-pennsylvania-2-018-cases</id>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The state health department's update of 23 December counts 2,018 confirmed measles cases in 46 counties and 11 measles-associated deaths this year, with 34 newly confirmed cases since 21 December.</summary>
+    <content type="html">&lt;p&gt;The state health department's update of 23 December counts 2,018 confirmed measles cases in 46 counties and 11 measles-associated deaths this year, with 34 newly confirmed cases since 21 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out26"&gt;Pennsylvania Department of Health (23 Dec)&lt;/a&gt;, &lt;a href="https://www.usnews.com/news/us/articles/2026-12-23/pennsylvania-measles-cases-top-2-000-as-outbreak-accelerates"&gt;Reuters via U.S. News&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Ebola · DR Congo: Kenya declares its Ebola outbreak over</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-23-kenya-declares-its-ebola-outbreak"/>
@@ -15,6 +24,24 @@
     <category term="official"/>
     <summary>Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal. WHO's Africa office also reported that Kenya completed 42 days with no new Ebola cases.</summary>
     <content type="html">&lt;p&gt;Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal. WHO's Africa office also reported that Kenya completed 42 days with no new Ebola cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"&gt;Kenya Ministry of Health&lt;/a&gt;, &lt;a href="https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases"&gt;WHO Africa&lt;/a&gt;, &lt;a href="https://www.yahoo.com/news/world/articles/kenya-declares-end-ebola-outbreak-055733686.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.the-star.co.ke/news/2026-12-23-kenya-declares-ebola-outbreak-contained-after-42-days-of-vigilance"&gt;The Star (Kenya)&lt;/a&gt;, &lt;a href="https://eastleighvoice.co.ke/health/437659/kenya-officially-declared-ebola-free-after-42-days-without-new-cases"&gt;Eastleigh Voice&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Measles · US: New York: 501 cases this year</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-22-new-york-501-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-22-new-york-501-cases</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <category term="media"/>
+    <summary>The New York State Department of Health's dashboard showed 501 measles cases and two measles-associated deaths in 2026, Reuters and The Hill reported on 22 December.</summary>
+    <content type="html">&lt;p&gt;The New York State Department of Health's dashboard showed 501 measles cases and two measles-associated deaths in 2026, Reuters and The Hill reported on 22 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.usnews.com/news/us/articles/2026-12-22/new-york-measles-cases-surpass-500-amid-growing-outbreak"&gt;Reuters via U.S. News&lt;/a&gt;, &lt;a href="https://thehill.com/policy/healthcare/6300368-new-york-measles-cases-surpass-500/"&gt;The Hill&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Measles · US: Wisconsin: 2,896 cases in 2026</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-22-wisconsin-2-896-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-22-wisconsin-2-896-cases</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>Wisconsin's Department of Health Services update of 22 December counts 2,896 measles cases in the state in 2026, 2,894 of them identified since August across 34 counties, with 171 newly confirmed cases since 18 December. It reports four deaths.</summary>
+    <content type="html">&lt;p&gt;Wisconsin's Department of Health Services update of 22 December counts 2,896 measles cases in the state in 2026, 2,894 of them identified since August across 34 counties, with 171 newly confirmed cases since 18 December. It reports four deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.dhs.wisconsin.gov/news/releases/122226.htm"&gt;Wisconsin Department of Health Services (22 Dec)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: CDC releases a plan to regain measles elimination status</title>
@@ -33,6 +60,15 @@
     <category term="official"/>
     <summary>The state health department's update of 21 December counts 1,984 confirmed measles cases in 46 counties and 11 measles-associated deaths this year, with 23 newly confirmed cases since 16 December.</summary>
     <content type="html">&lt;p&gt;The state health department's update of 21 December counts 1,984 confirmed measles cases in 46 counties and 11 measles-associated deaths this year, with 23 newly confirmed cases since 16 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out25"&gt;Pennsylvania Department of Health&lt;/a&gt;, &lt;a href="https://www.usnews.com/news/top-news/articles/2026-12-21/pennsylvania-measles-cases-rise-to-1-984-state-health-department-says"&gt;Reuters via U.S. News&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Ebola · DR Congo: ECDC: 13,759 confirmed cases and 6,917 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-21-ecdc-13-759-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-21-ecdc-13-759-confirmed-cases</id>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>ECDC's update of 23 December counts 13,759 confirmed Ebola cases, including 6,917 related deaths, in DR Congo as of 22 December, from data up to 21 December. It reports 367 more confirmed cases and 207 more deaths than its previous update, in Ituri, Nord-Kivu and Haut-Uele. ECDC says the data are under continuous review.</summary>
+    <content type="html">&lt;p&gt;ECDC's update of 23 December counts 13,759 confirmed Ebola cases, including 6,917 related deaths, in DR Congo as of 22 December, from data up to 21 December. It reports 367 more confirmed cases and 207 more deaths than its previous update, in Ituri, Nord-Kivu and Haut-Uele. ECDC says the data are under continuous review.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"&gt;ECDC (23 Dec)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Mpox · Africa &amp; world: CDC advisory: increasing clade Ib transmission in the US</title>
@@ -69,6 +105,15 @@
     <category term="official"/>
     <summary>CDC's update of 18 December counts 9,210 confirmed US measles cases in 2026 as of 17 December, up from 7,828 as of 10 December, Contagion Live and Medical Daily reported. CDC's 2026 death count is 22, up from 17 a week earlier, according to Reuters and Contagion Live.</summary>
     <content type="html">&lt;p&gt;CDC's update of 18 December counts 9,210 confirmed US measles cases in 2026 as of 17 December, up from 7,828 as of 10 December, Contagion Live and Medical Daily reported. CDC's 2026 death count is 22, up from 17 a week earlier, according to Reuters and Contagion Live.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC measles cases and outbreaks&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/measles-update-december-18-2026"&gt;Contagion Live&lt;/a&gt;, &lt;a href="https://www.medicaldaily.com/us-measles-cases-rise-adults-holiday-gatherings-482577"&gt;Medical Daily&lt;/a&gt;, &lt;a href="https://whtc.com/2026/12/18/us-cdc-reports-22-measles-deaths-in-2026/"&gt;Reuters via WHTC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Mpox · Africa &amp; world: WHO reports on clade Ia mpox in Germany</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-18-who-clade-ia-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-12-18-who-clade-ia-in</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="international"/>
+    <summary>WHO's Disease Outbreak News covers five clade Ia mpox cases in Germany, which it describes as the first documented clade Ia outbreak with community transmission outside Africa. As of 16 December no further suspected cases had been identified, and no secondary cases among identified close contacts. WHO rates the risk as moderate for groups with higher exposure and low regionally and globally.</summary>
+    <content type="html">&lt;p&gt;WHO's Disease Outbreak News covers five clade Ia mpox cases in Germany, which it describes as the first documented clade Ia outbreak with community transmission outside Africa. As of 16 December no further suspected cases had been identified, and no secondary cases among identified close contacts. WHO rates the risk as moderate for groups with higher exposure and low regionally and globally.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"&gt;WHO Disease Outbreak News (DON633)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ebola · DR Congo: ECDC: 13,392 confirmed cases and 6,710 deaths</title>
@@ -296,15 +341,6 @@
     <content type="html">&lt;p&gt;The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.epicentro.iss.it/febbre-dengue/aggiornamenti"&gt;ISS EpiCentro: dengue updates&lt;/a&gt;, &lt;a href="https://www.ars.toscana.it/news-ns/5628-dengue-in-italia-e-in-toscana-casi-cosa-%C3%A8-e-come-si-trasmette-sintomi-cura-prevenzione-e-aggiornamenti.html"&gt;ARS Toscana&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Measles · US: Pennsylvania: 1,707 cases in 46 counties</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-30-pennsylvania-1-707-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-30-pennsylvania-1-707-cases-in</id>
-    <updated>2026-11-30T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update of 30 November counts 1,707 confirmed measles cases in 46 counties, 28 more than on 25 November, with 349 hospitalisations and nine measles-associated deaths this year.</summary>
-    <content type="html">&lt;p&gt;The state health department's update of 30 November counts 1,707 confirmed measles cases in 46 counties, 28 more than on 25 November, with 349 hospitalisations and nine measles-associated deaths this year.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out20"&gt;Pennsylvania Department of Health (30 Nov)&lt;/a&gt;, &lt;a href="https://www.wfmz.com/health/measles-cases-reach-1-707-across-46-counties-in-pennsylvania-doh-says/article_46021079-e462-4089-bcfc-67e9a386ad7d.html"&gt;WFMZ&lt;/a&gt;, &lt;a href="https://www.usnews.com/news/top-news/articles/2026-11-30/pennsylvania-reports-1-707-measles-cases-as-outbreak-spreads"&gt;Reuters via U.S. News&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>Ebola · DR Congo: DR Congo data: 12,254 confirmed cases and 6,025 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-29-dr-congo-data-12-254-confirmed"/>
     <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-29-dr-congo-data-12-254-confirmed</id>
@@ -312,33 +348,6 @@
     <category term="media"/>
     <summary>Government data released on 28 November show 12,254 confirmed Ebola cases, including 6,025 deaths, in DR Congo across eight provinces, Reuters and The Globe and Mail reported. The previous government figures reported on 26 November were 12,021 cases and 5,904 deaths.</summary>
     <content type="html">&lt;p&gt;Government data released on 28 November show 12,254 confirmed Ebola cases, including 6,025 deaths, in DR Congo across eight provinces, Reuters and The Globe and Mail reported. The previous government figures reported on 26 November were 12,021 cases and 5,904 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola/"&gt;Reuters via RTÉ: Ebola deaths in DR Congo exceed 6,000, govt data shows&lt;/a&gt;, &lt;a href="https://www.theglobeandmail.com/world/article-ebola-death-toll-in-congo-surpasses-6000-as-outbreak-spreads/"&gt;The Globe and Mail&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: DR Congo data: 12,021 confirmed cases and 5,904 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-26-dr-congo-12-021-confirmed-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-26-dr-congo-12-021-confirmed-cases</id>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <category term="media"/>
-    <summary>Government data show 12,021 confirmed Ebola cases, including 5,904 deaths, in DR Congo, Reuters and CBC News reported on 26 November. CDC's situation summary had listed 11,680 cases and 5,715 deaths as of 18 November.</summary>
-    <content type="html">&lt;p&gt;Government data show 12,021 confirmed Ebola cases, including 5,904 deaths, in DR Congo, Reuters and CBC News reported on 26 November. CDC's situation summary had listed 11,680 cases and 5,715 deaths as of 18 November.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.tradingview.com/news/reuters.com,2026:newsml_S8N45H02T:0-congo-s-ebola-cases-surpass-12-000-government-data-shows/"&gt;Reuters: Congo's Ebola cases surpass 12,000, government data shows&lt;/a&gt;, &lt;a href="https://www.cbc.ca/news/health/ebola-tops-12000-cases-outbreak-9.7436970?cmp=rss"&gt;CBC News&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Measles · US: CDC counts nine measles-related deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-25-cdc-counts-nine-measles-related"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-25-cdc-counts-nine-measles-related</id>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>CDC data showed nine measles-related deaths in the US in 2026 and 671 hospitalisations, Reuters reported on 25 November. An HHS spokesperson said CDC updated its tally after the National Center for Health Statistics received additional reports from states and verified the deaths.</summary>
-    <content type="html">&lt;p&gt;CDC data showed nine measles-related deaths in the US in 2026 and 671 hospitalisations, Reuters reported on 25 November. An HHS spokesperson said CDC updated its tally after the National Center for Health Statistics received additional reports from states and verified the deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wkzo.com/2026/11/25/us-cdc-reports-nine-measles-related-deaths-in-2026/"&gt;Reuters via WKZO&lt;/a&gt;, &lt;a href="https://www.livenowfox.com/news/9-measles-related-deaths-reported-us-though-real-number-may-be-higher"&gt;LiveNOW from FOX&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Measles · US: Pennsylvania: 1,679 cases in 46 counties</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-25-pennsylvania-1-679-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-25-pennsylvania-1-679-cases-in</id>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update of 25 November counts 1,679 confirmed measles cases in 46 counties, with 340 hospitalisations and nine measles-associated deaths this year.</summary>
-    <content type="html">&lt;p&gt;The state health department's update of 25 November counts 1,679 confirmed measles cases in 46 counties, with 340 hospitalisations and nine measles-associated deaths this year.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out19"&gt;Pennsylvania Department of Health (25 Nov)&lt;/a&gt;, &lt;a href="https://northeasttimes.com/2026/11/26/nine-measles-deaths-recorded-in-pennsylvania-as-vaccine-demand-stays/"&gt;Northeast Times&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Cholera · Global: ECDC: 319,272 cases worldwide this year</title>
@@ -357,14 +366,5 @@
     <category term="official"/>
     <summary>Santé publique France's bulletin of 18 November, with data to 16 November, counts 5 local dengue episodes with 8 cases, and 31 local chikungunya episodes with 216 cases, with no new chikungunya episode since the previous week.</summary>
     <content type="html">&lt;p&gt;Santé publique France's bulletin of 18 November, with data to 16 November, counts 5 local dengue episodes with 8 cases, and 31 local chikungunya episodes with 216 cases, with no new chikungunya episode since the previous week.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.santepubliquefrance.fr/maladies-a-transmission-vectorielle/chikungunya/bulletin-national/chikungunya-dengue-zika-et-30"&gt;Santé publique France, bulletin of 18 November&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Mpox · Africa &amp; world: ECDC: 219 clade I cases from 15 EU/EEA countries in October</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-11-13-ecdc-219-clade-i-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/mpox/#2026-11-13-ecdc-219-clade-i-cases</id>
-    <updated>2026-11-13T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>ECDC's monitoring update of 13 November reports 219 clade I mpox cases from 15 countries in October, with Germany reporting the most (70). It reports one clade II case, from Germany.</summary>
-    <content type="html">&lt;p&gt;ECDC's monitoring update of 13 November reports 219 clade I mpox cases from 15 countries in October, with Germany reporting the most (70). It reports one clade II case, from Germany.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2022-sti-00005/2026-11-13"&gt;ECDC: mpox periodic monitoring, 13 Nov&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

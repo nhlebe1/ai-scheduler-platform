@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-23T18:43:28Z</updated>
+  <updated>2026-12-24T06:44:19Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
   <entry>
     <title>Kenya declares its Ebola outbreak over</title>
@@ -15,6 +15,15 @@
     <category term="official"/>
     <summary>Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal. WHO's Africa office also reported that Kenya completed 42 days with no new Ebola cases.</summary>
     <content type="html">&lt;p&gt;Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. Kenya recorded nine confirmed cases, two of them fatal. WHO's Africa office also reported that Kenya completed 42 days with no new Ebola cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"&gt;Kenya Ministry of Health&lt;/a&gt;, &lt;a href="https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases"&gt;WHO Africa&lt;/a&gt;, &lt;a href="https://www.yahoo.com/news/world/articles/kenya-declares-end-ebola-outbreak-055733686.html"&gt;Reuters via Yahoo News&lt;/a&gt;, &lt;a href="https://www.the-star.co.ke/news/2026-12-23-kenya-declares-ebola-outbreak-contained-after-42-days-of-vigilance"&gt;The Star (Kenya)&lt;/a&gt;, &lt;a href="https://eastleighvoice.co.ke/health/437659/kenya-officially-declared-ebola-free-after-42-days-without-new-cases"&gt;Eastleigh Voice&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ECDC: 13,759 confirmed cases and 6,917 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-21-ecdc-13-759-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-21-ecdc-13-759-confirmed-cases</id>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>ECDC's update of 23 December counts 13,759 confirmed Ebola cases, including 6,917 related deaths, in DR Congo as of 22 December, from data up to 21 December. It reports 367 more confirmed cases and 207 more deaths than its previous update, in Ituri, Nord-Kivu and Haut-Uele. ECDC says the data are under continuous review.</summary>
+    <content type="html">&lt;p&gt;ECDC's update of 23 December counts 13,759 confirmed Ebola cases, including 6,917 related deaths, in DR Congo as of 22 December, from data up to 21 December. It reports 367 more confirmed cases and 207 more deaths than its previous update, in Ituri, Nord-Kivu and Haut-Uele. ECDC says the data are under continuous review.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"&gt;ECDC (23 Dec)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>WHO chief renews truce appeal at end of DR Congo visit</title>
@@ -267,14 +276,5 @@
     <category term="international"/>
     <summary>ECDC's latest update counts 10,532 confirmed cases and 5,126 deaths in DR Congo, from data up to 1 November, passing 5,000 deaths in its count. ECDC says the figures are under continuous review and harmonisation.</summary>
     <content type="html">&lt;p&gt;ECDC's latest update counts 10,532 confirmed cases and 5,126 deaths in DR Congo, from data up to 1 November, passing 5,000 deaths in its count. ECDC says the figures are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Kenya releases 46 contacts and discharges five patients</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-03-kenya-releases-46-contacts-and"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-03-kenya-releases-46-contacts-and</id>
-    <updated>2026-11-03T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Kenya's health ministry said 46 contacts completed monitoring without symptoms and were released from quarantine on 3 November, bringing the total released to 66, and that 52 remain, expected out by 11 November. Five patients were discharged after testing negative and two remain under treatment. Kenya's count stays at nine confirmed cases, two of them fatal. The ministry said the outbreak would not be declared over until a 42-day countdown is complete.</summary>
-    <content type="html">&lt;p&gt;Kenya's health ministry said 46 contacts completed monitoring without symptoms and were released from quarantine on 3 November, bringing the total released to 66, and that 52 remain, expected out by 11 November. Five patients were discharged after testing negative and two remain under treatment. Kenya's count stays at nine confirmed cases, two of them fatal. The ministry said the outbreak would not be declared over until a 42-day countdown is complete.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.kenyanews.go.ke/five-ebola-patients-discharged-as-46-contacts-complete-quarantine/"&gt;Kenya News Agency&lt;/a&gt;, &lt;a href="https://www.washingtontimes.com/news/2026/nov/3/kenya-releases-five-ebola-patients-negative-tests-two-remain/"&gt;Washington Times (3 Nov)&lt;/a&gt;, &lt;a href="https://english.news.cn/africa/20261104/5a29b63d60394aa7a8b4695693a1eb83/c.html"&gt;Xinhua (4 Nov)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
