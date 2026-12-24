@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-24T06:44:19Z",
-  "checked": "2026-12-24T06:44:19Z",
+  "updated": "2026-12-24T18:43:29Z",
+  "checked": "2026-12-24T18:43:29Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -403,7 +403,9 @@
       "New York": 501,
       "California": 48,
       "Washington": 45,
-      "North Dakota": 38
+      "North Dakota": 38,
+      "Indiana": 546,
+      "Kentucky": 324
     },
     "notes": {
       "Pennsylvania": "State health dept, 23 Dec (Pennsylvania Department of Health; Reuters). 46 counties, 11 measles-associated deaths. Earlier: 1,984 on 21 Dec.",
@@ -418,7 +420,9 @@
       "New York": "New York State health department dashboard, reported 22 Dec (Reuters; The Hill).",
       "California": "CDC, 23 Jul.",
       "Washington": "CDC, 23 Jul.",
-      "North Dakota": "CDC, 23 Jul."
+      "North Dakota": "CDC, 23 Jul.",
+      "Indiana": "Indiana Department of Health measles page, as of 23 Dec. Its breakdown dated 22 Dec lists three deaths.",
+      "Kentucky": "Kentucky Department for Public Health count, as of 21 Dec (WKYT; WLKY)."
     },
     "note": "Latest sourced count for each state; dates vary (see each state). 45 states have reported cases this year; states not listed aren't tracked here yet.",
     "sources": [
@@ -545,6 +549,18 @@
       {
         "name": "The Hill (22 Dec)",
         "url": "https://thehill.com/policy/healthcare/6300368-new-york-measles-cases-surpass-500/"
+      },
+      {
+        "name": "Indiana Department of Health",
+        "url": "https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles"
+      },
+      {
+        "name": "WKYT (21 Dec)",
+        "url": "https://www.wkyt.com/2026/12/21/kentucky-reaches-324-confirmed-measles-cases-2026/"
+      },
+      {
+        "name": "WLKY",
+        "url": "https://www.wlky.com/article/measles-cases-kentucky-indiana-december-21-numbers/74763728"
       }
     ]
   },
@@ -793,6 +809,36 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-12-23-indiana-546-cases-in",
+      "date": "2026-12-23",
+      "kind": "official",
+      "title": "Indiana: 546 cases in 2026",
+      "body": "Indiana's Department of Health measles page lists 546 known measles cases in the state in 2026 as of 23 December. Its breakdown dated 22 December lists three deaths.",
+      "sources": [
+        {
+          "name": "Indiana Department of Health",
+          "url": "https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-kentucky-324-cases-in",
+      "date": "2026-12-21",
+      "kind": "media",
+      "title": "Kentucky: 324 cases in 2026",
+      "body": "Kentucky's Department for Public Health counts 324 measles cases in the state in 2026 as of 21 December, WKYT and WLKY reported.",
+      "sources": [
+        {
+          "name": "WKYT",
+          "url": "https://www.wkyt.com/2026/12/21/kentucky-reaches-324-confirmed-measles-cases-2026/"
+        },
+        {
+          "name": "WLKY",
+          "url": "https://www.wlky.com/article/measles-cases-kentucky-indiana-december-21-numbers/74763728"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-pennsylvania-2-018-cases",
       "date": "2026-12-23",

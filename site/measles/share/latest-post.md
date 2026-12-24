@@ -1,5 +1,3 @@
-Measles: Wisconsin's health department reports 2,896 cases in 2026 (22 Dec); Pennsylvania's reports 2,018 cases in 46 counties and 11 measles-associated deaths (23 Dec). https://nhlebe1.github.io/ai-scheduler-platform/measles/
+Measles: Indiana's health department lists 546 cases in 2026 (23 Dec). Kentucky's counts 324 (21 Dec), WKYT and WLKY reported. https://nhlebe1.github.io/ai-scheduler-platform/measles/
 
-New York's health department dashboard showed 501 measles cases and two measles-associated deaths in 2026, Reuters and The Hill reported on 22 December. https://nhlebe1.github.io/ai-scheduler-platform/measles/
-
-Sources: Wisconsin DHS (https://www.dhs.wisconsin.gov/news/releases/122226.htm); Pennsylvania Department of Health (https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out26); Reuters via U.S. News (https://www.usnews.com/news/us/articles/2026-12-23/pennsylvania-measles-cases-top-2-000-as-outbreak-accelerates; https://www.usnews.com/news/us/articles/2026-12-22/new-york-measles-cases-surpass-500-amid-growing-outbreak); The Hill (https://thehill.com/policy/healthcare/6300368-new-york-measles-cases-surpass-500/).
+Sources: Indiana Department of Health (https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles); WKYT (https://www.wkyt.com/2026/12/21/kentucky-reaches-324-confirmed-measles-cases-2026/); WLKY (https://www.wlky.com/article/measles-cases-kentucky-indiana-december-21-numbers/74763728).
