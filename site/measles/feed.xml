@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/measles/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/</id>
-  <updated>2026-12-24T18:43:29Z</updated>
+  <updated>2026-12-25T18:42:55Z</updated>
   <author><name>US Measles Tracker</name></author>
+  <entry>
+    <title>Minnesota: 408 cases in 2026</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-24-minnesota-408-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-24-minnesota-408-cases-in</id>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>Minnesota's Department of Health counts 408 measles cases in the state in 2026 as of 24 December. MPR News reported 78 new cases in the week and said the total is the most the state has recorded since 1990.</summary>
+    <content type="html">&lt;p&gt;Minnesota's Department of Health counts 408 measles cases in the state in 2026 as of 24 December. MPR News reported 78 new cases in the week and said the total is the most the state has recorded since 1990.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.health.state.mn.us/diseases/measles/stats.html"&gt;Minnesota Department of Health&lt;/a&gt;, &lt;a href="https://www.mprnews.org/story/2026/12/24/measles-in-minnesota-cases-rise-to-400"&gt;MPR News (24 Dec)&lt;/a&gt;, &lt;a href="https://www.startribune.com/tracking-measles-minnesota-mmr-vaccine-rash-map/601916576"&gt;Star Tribune&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Indiana: 546 cases in 2026</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-23-indiana-546-cases-in"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>The state health department's update of 13 November counts 1,542 confirmed cases in 46 counties, 37 more than on 9 November, with 305 hospitalisations. The department confirmed a seventh measles-associated death this year. Five cases were in vaccinated people. CDC's count of six deaths was as of 12 November.</summary>
     <content type="html">&lt;p&gt;The state health department's update of 13 November counts 1,542 confirmed cases in 46 counties, 37 more than on 9 November, with 305 hospitalisations. The department confirmed a seventh measles-associated death this year. Five cases were in vaccinated people. CDC's count of six deaths was as of 12 November.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-confirms-seventh-measles-associated-deat"&gt;Pennsylvania Department of Health (13 Nov)&lt;/a&gt;, &lt;a href="https://www.wpxi.com/news/local/7th-pennsylvania-resident-dies-measles-state-health-officials-say/UEALOBYJZJG6LODNZYTGTKNMCQ/"&gt;WPXI&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Pennsylvania: 1,505 cases in 45 counties</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-09-pennsylvania-1-505-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-09-pennsylvania-1-505-cases-in</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update of 9 November counts 1,505 confirmed cases in 45 counties, 18 more than in its Friday update, with 290 hospitalisations and six measles-associated deaths. Five cases were in vaccinated people, less than 1% of the total.</summary>
-    <content type="html">&lt;p&gt;The state health department's update of 9 November counts 1,505 confirmed cases in 45 counties, 18 more than in its Friday update, with 290 hospitalisations and six measles-associated deaths. Five cases were in vaccinated people, less than 1% of the total.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.einpresswire.com/article/955663211/pennsylvania-department-of-health-provides-statewide-update-on-measles-outbreak-as-cases-reach-1-505-in-45-counties"&gt;Pennsylvania Department of Health (via EIN Presswire, 9 Nov)&lt;/a&gt;, &lt;a href="https://www.usnews.com/news/us/articles/2026-11-09/pennsylvania-measles-cases-surpass-1-500-state-health-department-says"&gt;Reuters via U.S. News (9 Nov)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

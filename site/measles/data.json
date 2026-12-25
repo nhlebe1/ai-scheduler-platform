@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-24T18:43:29Z",
-  "checked": "2026-12-25T06:44:00Z",
+  "updated": "2026-12-25T18:42:55Z",
+  "checked": "2026-12-25T18:42:55Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -25,7 +25,7 @@
   "status": {
     "level": "growing",
     "label": "Growing · elimination status lost",
-    "summary": "CDC counted 9,210 confirmed cases as of 17 December in its 18 December update, up from 7,828 as of 10 December (Contagion Live; Medical Daily). CDC's 2026 death count is 22, up from 17 on 11 December (Reuters; Contagion Live). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,018 cases in 46 counties and 11 measles-associated deaths by the state's count (23 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 2,896 cases in the state in 2026 (22 December). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
+    "summary": "CDC counted 9,210 confirmed cases as of 17 December in its 18 December update, up from 7,828 as of 10 December (Contagion Live; Medical Daily). CDC's 2026 death count is 22, up from 17 on 11 December (Reuters; Contagion Live). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,018 cases in 46 counties and 11 measles-associated deaths by the state's count (23 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 2,896 cases in the state in 2026 (22 December). Minnesota's Department of Health counts 408 (24 December). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
   },
   "stage": {
     "title": "US elimination status",
@@ -405,7 +405,8 @@
       "Washington": 45,
       "North Dakota": 38,
       "Indiana": 546,
-      "Kentucky": 324
+      "Kentucky": 324,
+      "Minnesota": 408
     },
     "notes": {
       "Pennsylvania": "State health dept, 23 Dec (Pennsylvania Department of Health; Reuters). 46 counties, 11 measles-associated deaths. Earlier: 1,984 on 21 Dec.",
@@ -422,7 +423,8 @@
       "Washington": "CDC, 23 Jul.",
       "North Dakota": "CDC, 23 Jul.",
       "Indiana": "Indiana Department of Health measles page, as of 23 Dec. Its breakdown dated 22 Dec lists three deaths.",
-      "Kentucky": "Kentucky Department for Public Health count, as of 21 Dec (WKYT; WLKY)."
+      "Kentucky": "Kentucky Department for Public Health count, as of 21 Dec (WKYT; WLKY).",
+      "Minnesota": "State health dept, 24 Dec (Minnesota Department of Health; MPR News; Star Tribune)."
     },
     "note": "Latest sourced count for each state; dates vary (see each state). 45 states have reported cases this year; states not listed aren't tracked here yet.",
     "sources": [
@@ -561,6 +563,18 @@
       {
         "name": "WLKY",
         "url": "https://www.wlky.com/article/measles-cases-kentucky-indiana-december-21-numbers/74763728"
+      },
+      {
+        "name": "Minnesota Department of Health",
+        "url": "https://www.health.state.mn.us/diseases/measles/stats.html"
+      },
+      {
+        "name": "MPR News (24 Dec)",
+        "url": "https://www.mprnews.org/story/2026/12/24/measles-in-minnesota-cases-rise-to-400"
+      },
+      {
+        "name": "Star Tribune",
+        "url": "https://www.startribune.com/tracking-measles-minnesota-mmr-vaccine-rash-map/601916576"
       }
     ]
   },
@@ -809,6 +823,27 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-12-24-minnesota-408-cases-in",
+      "date": "2026-12-24",
+      "kind": "official",
+      "title": "Minnesota: 408 cases in 2026",
+      "body": "Minnesota's Department of Health counts 408 measles cases in the state in 2026 as of 24 December. MPR News reported 78 new cases in the week and said the total is the most the state has recorded since 1990.",
+      "sources": [
+        {
+          "name": "Minnesota Department of Health",
+          "url": "https://www.health.state.mn.us/diseases/measles/stats.html"
+        },
+        {
+          "name": "MPR News (24 Dec)",
+          "url": "https://www.mprnews.org/story/2026/12/24/measles-in-minnesota-cases-rise-to-400"
+        },
+        {
+          "name": "Star Tribune",
+          "url": "https://www.startribune.com/tracking-measles-minnesota-mmr-vaccine-rash-map/601916576"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-indiana-546-cases-in",
       "date": "2026-12-23",

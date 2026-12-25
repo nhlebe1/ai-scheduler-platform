@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-24T18:43:29Z</updated>
+  <updated>2026-12-25T18:42:55Z</updated>
   <author><name>Outbreak Ledger</name></author>
+  <entry>
+    <title>Measles · US: Minnesota: 408 cases in 2026</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-24-minnesota-408-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-24-minnesota-408-cases-in</id>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>Minnesota's Department of Health counts 408 measles cases in the state in 2026 as of 24 December. MPR News reported 78 new cases in the week and said the total is the most the state has recorded since 1990.</summary>
+    <content type="html">&lt;p&gt;Minnesota's Department of Health counts 408 measles cases in the state in 2026 as of 24 December. MPR News reported 78 new cases in the week and said the total is the most the state has recorded since 1990.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.health.state.mn.us/diseases/measles/stats.html"&gt;Minnesota Department of Health&lt;/a&gt;, &lt;a href="https://www.mprnews.org/story/2026/12/24/measles-in-minnesota-cases-rise-to-400"&gt;MPR News (24 Dec)&lt;/a&gt;, &lt;a href="https://www.startribune.com/tracking-measles-minnesota-mmr-vaccine-rash-map/601916576"&gt;Star Tribune&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Measles · US: Indiana: 546 cases in 2026</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-23-indiana-546-cases-in"/>
@@ -276,15 +285,6 @@
     <category term="official"/>
     <summary>Governor Kathy Hochul's Executive Order 65.2 extends the state disaster emergency over measles through 2 January 2027.</summary>
     <content type="html">&lt;p&gt;Governor Kathy Hochul's Executive Order 65.2 extends the state disaster emergency over measles through 2 January 2027.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.governor.ny.gov/executive-order/no-652-extending-disaster-emergency-state-new-york-due-ongoing-measles-outbreak"&gt;New York Executive Order 65.2&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Measles · US: CDC: 6,943 cases as of 3 December</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-cdc-6-943-cases-as-of"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-cdc-6-943-cases-as-of</id>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>CDC's update of 4 December counts 6,943 confirmed US measles cases in 2026 as of 3 December, up from 6,039 as of 24 November, and 12 measles-related deaths, Contagion Live and The Washington Post reported. The prior CDC update was shortened by the federal holiday and covered nine days.</summary>
-    <content type="html">&lt;p&gt;CDC's update of 4 December counts 6,943 confirmed US measles cases in 2026 as of 3 December, up from 6,039 as of 24 November, and 12 measles-related deaths, Contagion Live and The Washington Post reported. The prior CDC update was shortened by the federal holiday and covered nine days.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC: Measles Cases and Outbreaks&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/measles-update-december-4-2026"&gt;Contagion Live: Measles Update, December 4&lt;/a&gt;, &lt;a href="https://www.washingtonpost.com/health/2026/12/04/us-measles-cases-near-7000-new-york-reports-second-death/"&gt;The Washington Post&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ebola · DR Congo: CDC: 12,366 confirmed cases and 6,082 deaths</title>

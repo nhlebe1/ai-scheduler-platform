@@ -16,11 +16,11 @@
       "status": {
         "level": "growing",
         "label": "Growing · elimination status lost",
-        "summary": "CDC counted 9,210 confirmed cases as of 17 December in its 18 December update, up from 7,828 as of 10 December (Contagion Live; Medical Daily). CDC's 2026 death count is 22, up from 17 on 11 December (Reuters; Contagion Live). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,018 cases in 46 counties and 11 measles-associated deaths by the state's count (23 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 2,896 cases in the state in 2026 (22 December). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
+        "summary": "CDC counted 9,210 confirmed cases as of 17 December in its 18 December update, up from 7,828 as of 10 December (Contagion Live; Medical Daily). CDC's 2026 death count is 22, up from 17 on 11 December (Reuters; Contagion Live). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,018 cases in 46 counties and 11 measles-associated deaths by the state's count (23 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 2,896 cases in the state in 2026 (22 December). Minnesota's Department of Health counts 408 (24 December). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
       },
       "headline": "PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status. CDC counts 9,210 US cases and 22 measles-associated deaths in 2026 (as of 17 December). Wisconsin's health department reports 2,896 cases (22 December) and Pennsylvania's 2,018 (23 December). On 22 December CDC released a plan to regain elimination status.",
-      "updated": "2026-12-24T18:43:29Z",
-      "checked": "2026-12-25T06:44:00Z",
+      "updated": "2026-12-25T18:42:55Z",
+      "checked": "2026-12-25T18:42:55Z",
       "figures": [
         {
           "label": "Confirmed cases",
@@ -43,14 +43,14 @@
       ],
       "latest": [
         {
-          "date": "2026-12-23",
-          "title": "Indiana: 546 cases in 2026",
-          "id": "2026-12-23-indiana-546-cases-in"
+          "date": "2026-12-24",
+          "title": "Minnesota: 408 cases in 2026",
+          "id": "2026-12-24-minnesota-408-cases-in"
         },
         {
           "date": "2026-12-23",
-          "title": "Pennsylvania: 2,018 cases in 46 counties",
-          "id": "2026-12-23-pennsylvania-2-018-cases"
+          "title": "Indiana: 546 cases in 2026",
+          "id": "2026-12-23-indiana-546-cases-in"
         }
       ]
     },
@@ -67,7 +67,7 @@
       },
       "headline": "Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. ECDC lists 13,759 confirmed Ebola cases and 6,917 deaths in DR Congo as of 22 December, from data up to 21 December. CDC's situation summary lists 13,637 confirmed cases and 6,843 deaths as of 19 December. ECDC says eight provinces of DR Congo have been affected since the outbreak began.",
       "updated": "2026-12-24T06:44:19Z",
-      "checked": "2026-12-25T06:44:00Z",
+      "checked": "2026-12-25T18:42:55Z",
       "figures": [
         {
           "label": "Confirmed cases",
@@ -114,7 +114,7 @@
       },
       "headline": "WHO counted 1,153 confirmed mpox cases in 11 African countries in the six weeks to 16 August, most in Madagascar. In the US, CDC reports more than 360 clade Ib cases in 31 states plus Puerto Rico and says most new ones have no international travel reported.",
       "updated": "2026-12-24T06:44:19Z",
-      "checked": "2026-12-25T06:44:00Z",
+      "checked": "2026-12-25T18:42:55Z",
       "figures": [
         {
           "label": "Cases in Africa, last six weeks",
@@ -161,7 +161,7 @@
       },
       "headline": "WHO counts 308,956 cases and 3,018 deaths in 28 countries from 1 January to 27 September, against 531,412 cases in the same period of 2025. 2025 had the most deaths since 1999.",
       "updated": "2026-12-22T18:44:41Z",
-      "checked": "2026-12-25T06:44:00Z",
+      "checked": "2026-12-25T18:42:55Z",
       "figures": [
         {
           "label": "Cases in 2026 so far",
@@ -208,7 +208,7 @@
       },
       "headline": "Italy has 76 locally acquired dengue cases this year and France 8, well below the 2024 record of 304.",
       "updated": "2026-12-23T18:43:28Z",
-      "checked": "2026-12-25T06:44:00Z",
+      "checked": "2026-12-25T18:42:55Z",
       "figures": [
         {
           "label": "Locally acquired cases",
@@ -302,7 +302,7 @@
       },
       "headline": "No further Marburg cases have been reported since Uganda's isolated case in late June. Ethiopia's first outbreak ended on 26 January with 14 confirmed cases and 9 deaths.",
       "updated": "2026-10-07T01:32:00Z",
-      "checked": "2026-12-25T06:44:00Z",
+      "checked": "2026-12-25T18:42:55Z",
       "figures": [
         {
           "label": "Confirmed cases",
