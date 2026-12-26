@@ -1,3 +1,3 @@
-Measles: Iowa's health department counts 93 cases in the state in 2026 (data updated 23 December), against 9 in 2025. https://nhlebe1.github.io/ai-scheduler-platform/measles/
+Measles: Washington's health department counts 62 confirmed cases in the state in 2026 (24 Dec). https://nhlebe1.github.io/ai-scheduler-platform/measles/
 
-Sources: Iowa HHS (https://hhs.iowa.gov/health-prevention/disease-information/measles); KCCI (https://www.kcci.com/article/measles-cases-iowa-bloomfield-potential-exposure-locations-davis-county/74791236).
+Sources: Washington State Department of Health (https://doh.wa.gov/you-and-your-family/illness-and-disease-z/measles/measles-cases-washington-state); Mercer Island Reporter (https://www.mi-reporter.com/2026/12/24/4th-measles-case-reported-in-king-county-in-less-than-a-week/).

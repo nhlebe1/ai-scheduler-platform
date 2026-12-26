@@ -1,3 +1,3 @@
-Ebola in DR Congo: the health ministry said on 7 December that four of the eight affected provinces had gone more than 42 days without a new case. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
+Ebola in DR Congo: health ministry data released 26 Dec show 7,021 deaths among 13,946 confirmed cases, Al Jazeera, AP and Xinhua reported. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
 
-Sources: Xinhua (https://english.news.cn/20261207/caa1a80bb1bd4768b0851c9af5a77979/c.html); Radio Okapi (https://www.radiookapi.net/2026/12/07/actualite/sante/ebola-en-rdc-quatre-provinces-sans-nouveau-cas-depuis-plus-de-42-jours).
+Sources: Al Jazeera (https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo); AP (https://www.usnews.com/news/world/articles/2026-12-26/death-toll-in-congos-ebola-outbreak-surpasses-7-000-people); Xinhua (https://french.news.cn/20261226/9052333e68d5459593c431562b40f955/c.html).

@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-26T06:43:55Z",
-  "checked": "2026-12-26T06:43:55Z",
+  "updated": "2026-12-26T18:43:36Z",
+  "checked": "2026-12-26T18:43:36Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -402,7 +402,7 @@
       "Arizona": 110,
       "New York": 501,
       "California": 48,
-      "Washington": 45,
+      "Washington": 62,
       "North Dakota": 38,
       "Indiana": 546,
       "Kentucky": 324,
@@ -421,7 +421,7 @@
       "Arizona": "CDC, 10 Sep.",
       "New York": "New York State health department dashboard, reported 22 Dec (Reuters; The Hill).",
       "California": "CDC, 23 Jul.",
-      "Washington": "CDC, 23 Jul.",
+      "Washington": "Washington State Department of Health count, 24 Dec (Washington DOH; Mercer Island Reporter).",
       "North Dakota": "CDC, 23 Jul.",
       "Indiana": "Indiana Department of Health measles page, as of 23 Dec. Its breakdown dated 22 Dec lists three deaths.",
       "Kentucky": "Kentucky Department for Public Health count, as of 21 Dec (WKYT; WLKY).",
@@ -585,6 +585,14 @@
       {
         "name": "KCCI",
         "url": "https://www.kcci.com/article/measles-cases-iowa-bloomfield-potential-exposure-locations-davis-county/74791236"
+      },
+      {
+        "name": "Washington State Department of Health",
+        "url": "https://doh.wa.gov/you-and-your-family/illness-and-disease-z/measles/measles-cases-washington-state"
+      },
+      {
+        "name": "Mercer Island Reporter",
+        "url": "https://www.mi-reporter.com/2026/12/24/4th-measles-case-reported-in-king-county-in-less-than-a-week/"
       }
     ]
   },
@@ -833,6 +841,23 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-12-24-washington-62-cases-in",
+      "date": "2026-12-24",
+      "kind": "official",
+      "title": "Washington: 62 cases in 2026",
+      "body": "Washington's Department of Health counts 62 confirmed measles cases in the state in 2026, a total reached on 24 December (Washington DOH; Mercer Island Reporter).",
+      "sources": [
+        {
+          "name": "Washington State Department of Health",
+          "url": "https://doh.wa.gov/you-and-your-family/illness-and-disease-z/measles/measles-cases-washington-state"
+        },
+        {
+          "name": "Mercer Island Reporter",
+          "url": "https://www.mi-reporter.com/2026/12/24/4th-measles-case-reported-in-king-county-in-less-than-a-week/"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-minnesota-408-cases-in",
       "date": "2026-12-24",
