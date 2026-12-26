@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-25T18:42:55Z</updated>
+  <updated>2026-12-26T06:43:55Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Measles · US: Minnesota: 408 cases in 2026</title>
@@ -15,6 +15,15 @@
     <category term="official"/>
     <summary>Minnesota's Department of Health counts 408 measles cases in the state in 2026 as of 24 December. MPR News reported 78 new cases in the week and said the total is the most the state has recorded since 1990.</summary>
     <content type="html">&lt;p&gt;Minnesota's Department of Health counts 408 measles cases in the state in 2026 as of 24 December. MPR News reported 78 new cases in the week and said the total is the most the state has recorded since 1990.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.health.state.mn.us/diseases/measles/stats.html"&gt;Minnesota Department of Health&lt;/a&gt;, &lt;a href="https://www.mprnews.org/story/2026/12/24/measles-in-minnesota-cases-rise-to-400"&gt;MPR News (24 Dec)&lt;/a&gt;, &lt;a href="https://www.startribune.com/tracking-measles-minnesota-mmr-vaccine-rash-map/601916576"&gt;Star Tribune&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Measles · US: Iowa: 93 cases in 2026</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-23-iowa-93-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-23-iowa-93-cases-in</id>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>Iowa's health department counts 93 measles cases in the state in 2026 as of 23 December, against 9 in 2025 (Iowa HHS; KCCI).</summary>
+    <content type="html">&lt;p&gt;Iowa's health department counts 93 measles cases in the state in 2026 as of 23 December, against 9 in 2025 (Iowa HHS; KCCI).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://hhs.iowa.gov/health-prevention/disease-information/measles"&gt;Iowa Department of Health and Human Services&lt;/a&gt;, &lt;a href="https://www.kcci.com/article/measles-cases-iowa-bloomfield-potential-exposure-locations-davis-county/74791236"&gt;KCCI&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: Indiana: 546 cases in 2026</title>
@@ -269,6 +278,15 @@
     <content type="html">&lt;p&gt;Nigeria's government declared the country Ebola-free on 7 December, after 42 days without a new confirmed case. The country had one imported case, confirmed on 20 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.usnews.com/news/world/articles/2026-12-07/nigeria-declared-ebola-free-after-no-new-cases-found"&gt;Reuters via U.S. News&lt;/a&gt;, &lt;a href="https://allafrica.com/stories/202612070242.html"&gt;allAfrica&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
+    <title>Ebola · DR Congo: Four provinces pass 42 days without a new case</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-07-four-provinces-pass-42-days"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-07-four-provinces-pass-42-days</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>DR Congo's health ministry said on 7 December that four of the eight affected provinces, Sud-Kivu, Sud-Ubangi, Bas-Uélé and Nord-Ubangi, had gone more than 42 days without a new case, Xinhua and Radio Okapi reported. The ministry said transmission continued in Ituri and Nord-Kivu.</summary>
+    <content type="html">&lt;p&gt;DR Congo's health ministry said on 7 December that four of the eight affected provinces, Sud-Kivu, Sud-Ubangi, Bas-Uélé and Nord-Ubangi, had gone more than 42 days without a new case, Xinhua and Radio Okapi reported. The ministry said transmission continued in Ituri and Nord-Kivu.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261207/caa1a80bb1bd4768b0851c9af5a77979/c.html"&gt;Xinhua&lt;/a&gt;, &lt;a href="https://www.radiookapi.net/2026/12/07/actualite/sante/ebola-en-rdc-quatre-provinces-sans-nouveau-cas-depuis-plus-de-42-jours"&gt;Radio Okapi&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>Ebola · DR Congo: WHO: 12,550 confirmed cases and 6,209 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases"/>
     <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases</id>
@@ -276,15 +294,6 @@
     <category term="international"/>
     <summary>WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.</summary>
     <content type="html">&lt;p&gt;WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"&gt;WHO Disease Outbreak News (DON632)&lt;/a&gt;, &lt;a href="https://world-today-journal.com/dr-congo-ebola-outbreak-tops-12550-cases-6209-deaths-as-vaccine-trials-test-bundibugyo-candidate/"&gt;World Today Journal&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Measles · US: New York extends its measles disaster emergency</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-new-york-extends-its-measles"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-new-york-extends-its-measles</id>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Governor Kathy Hochul's Executive Order 65.2 extends the state disaster emergency over measles through 2 January 2027.</summary>
-    <content type="html">&lt;p&gt;Governor Kathy Hochul's Executive Order 65.2 extends the state disaster emergency over measles through 2 January 2027.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.governor.ny.gov/executive-order/no-652-extending-disaster-emergency-state-new-york-due-ongoing-measles-outbreak"&gt;New York Executive Order 65.2&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ebola · DR Congo: CDC: 12,366 confirmed cases and 6,082 deaths</title>
@@ -339,15 +348,6 @@
     <category term="official"/>
     <summary>The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported.</summary>
     <content type="html">&lt;p&gt;The ISS national count, with data to 1 December, lists 397 confirmed dengue cases in Italy since 1 January, of which 76 were locally acquired. No deaths are reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.epicentro.iss.it/febbre-dengue/aggiornamenti"&gt;ISS EpiCentro: dengue updates&lt;/a&gt;, &lt;a href="https://www.ars.toscana.it/news-ns/5628-dengue-in-italia-e-in-toscana-casi-cosa-%C3%A8-e-come-si-trasmette-sintomi-cura-prevenzione-e-aggiornamenti.html"&gt;ARS Toscana&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: DR Congo data: 12,254 confirmed cases and 6,025 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-29-dr-congo-data-12-254-confirmed"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-29-dr-congo-data-12-254-confirmed</id>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <category term="media"/>
-    <summary>Government data released on 28 November show 12,254 confirmed Ebola cases, including 6,025 deaths, in DR Congo across eight provinces, Reuters and The Globe and Mail reported. The previous government figures reported on 26 November were 12,021 cases and 5,904 deaths.</summary>
-    <content type="html">&lt;p&gt;Government data released on 28 November show 12,254 confirmed Ebola cases, including 6,025 deaths, in DR Congo across eight provinces, Reuters and The Globe and Mail reported. The previous government figures reported on 26 November were 12,021 cases and 5,904 deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola/"&gt;Reuters via RTÉ: Ebola deaths in DR Congo exceed 6,000, govt data shows&lt;/a&gt;, &lt;a href="https://www.theglobeandmail.com/world/article-ebola-death-toll-in-congo-surpasses-6000-as-outbreak-spreads/"&gt;The Globe and Mail&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Cholera · Global: ECDC: 319,272 cases worldwide this year</title>

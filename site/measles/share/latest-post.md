@@ -1,3 +1,3 @@
-Measles: Minnesota's health department counts 408 cases in 2026 (24 Dec). MPR News reports the total is the most the state has recorded since 1990. https://nhlebe1.github.io/ai-scheduler-platform/measles/
+Measles: Iowa's health department counts 93 cases in the state in 2026 (data updated 23 December), against 9 in 2025. https://nhlebe1.github.io/ai-scheduler-platform/measles/
 
-Sources: Minnesota Department of Health (https://www.health.state.mn.us/diseases/measles/stats.html); MPR News (https://www.mprnews.org/story/2026/12/24/measles-in-minnesota-cases-rise-to-400).
+Sources: Iowa HHS (https://hhs.iowa.gov/health-prevention/disease-information/measles); KCCI (https://www.kcci.com/article/measles-cases-iowa-bloomfield-potential-exposure-locations-davis-county/74791236).

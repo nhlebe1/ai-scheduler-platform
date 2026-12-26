@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-25T18:42:55Z",
-  "checked": "2026-12-25T18:42:55Z",
+  "updated": "2026-12-26T06:43:55Z",
+  "checked": "2026-12-26T06:43:55Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -406,7 +406,8 @@
       "North Dakota": 38,
       "Indiana": 546,
       "Kentucky": 324,
-      "Minnesota": 408
+      "Minnesota": 408,
+      "Iowa": 93
     },
     "notes": {
       "Pennsylvania": "State health dept, 23 Dec (Pennsylvania Department of Health; Reuters). 46 counties, 11 measles-associated deaths. Earlier: 1,984 on 21 Dec.",
@@ -424,7 +425,8 @@
       "North Dakota": "CDC, 23 Jul.",
       "Indiana": "Indiana Department of Health measles page, as of 23 Dec. Its breakdown dated 22 Dec lists three deaths.",
       "Kentucky": "Kentucky Department for Public Health count, as of 21 Dec (WKYT; WLKY).",
-      "Minnesota": "State health dept, 24 Dec (Minnesota Department of Health; MPR News; Star Tribune)."
+      "Minnesota": "State health dept, 24 Dec (Minnesota Department of Health; MPR News; Star Tribune).",
+      "Iowa": "State health dept, data updated 23 Dec (Iowa HHS; KCCI)."
     },
     "note": "Latest sourced count for each state; dates vary (see each state). 45 states have reported cases this year; states not listed aren't tracked here yet.",
     "sources": [
@@ -575,6 +577,14 @@
       {
         "name": "Star Tribune",
         "url": "https://www.startribune.com/tracking-measles-minnesota-mmr-vaccine-rash-map/601916576"
+      },
+      {
+        "name": "Iowa HHS: measles",
+        "url": "https://hhs.iowa.gov/health-prevention/disease-information/measles"
+      },
+      {
+        "name": "KCCI",
+        "url": "https://www.kcci.com/article/measles-cases-iowa-bloomfield-potential-exposure-locations-davis-county/74791236"
       }
     ]
   },
@@ -841,6 +851,23 @@
         {
           "name": "Star Tribune",
           "url": "https://www.startribune.com/tracking-measles-minnesota-mmr-vaccine-rash-map/601916576"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-iowa-93-cases-in",
+      "date": "2026-12-23",
+      "kind": "official",
+      "title": "Iowa: 93 cases in 2026",
+      "body": "Iowa's health department counts 93 measles cases in the state in 2026 as of 23 December, against 9 in 2025 (Iowa HHS; KCCI).",
+      "sources": [
+        {
+          "name": "Iowa Department of Health and Human Services",
+          "url": "https://hhs.iowa.gov/health-prevention/disease-information/measles"
+        },
+        {
+          "name": "KCCI",
+          "url": "https://www.kcci.com/article/measles-cases-iowa-bloomfield-potential-exposure-locations-davis-county/74791236"
         }
       ]
     },

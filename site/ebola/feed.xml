@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-24T06:44:19Z</updated>
+  <updated>2026-12-26T06:43:55Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
   <entry>
     <title>Kenya declares its Ebola outbreak over</title>
@@ -105,6 +105,15 @@
     <category term="media"/>
     <summary>Nigeria's government declared the country Ebola-free on 7 December, after 42 days without a new confirmed case. The country had one imported case, confirmed on 20 October.</summary>
     <content type="html">&lt;p&gt;Nigeria's government declared the country Ebola-free on 7 December, after 42 days without a new confirmed case. The country had one imported case, confirmed on 20 October.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.usnews.com/news/world/articles/2026-12-07/nigeria-declared-ebola-free-after-no-new-cases-found"&gt;Reuters via U.S. News&lt;/a&gt;, &lt;a href="https://allafrica.com/stories/202612070242.html"&gt;allAfrica&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Four provinces pass 42 days without a new case</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-07-four-provinces-pass-42-days"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-07-four-provinces-pass-42-days</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>DR Congo's health ministry said on 7 December that four of the eight affected provinces, Sud-Kivu, Sud-Ubangi, Bas-Uélé and Nord-Ubangi, had gone more than 42 days without a new case, Xinhua and Radio Okapi reported. The ministry said transmission continued in Ituri and Nord-Kivu.</summary>
+    <content type="html">&lt;p&gt;DR Congo's health ministry said on 7 December that four of the eight affected provinces, Sud-Kivu, Sud-Ubangi, Bas-Uélé and Nord-Ubangi, had gone more than 42 days without a new case, Xinhua and Radio Okapi reported. The ministry said transmission continued in Ituri and Nord-Kivu.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261207/caa1a80bb1bd4768b0851c9af5a77979/c.html"&gt;Xinhua&lt;/a&gt;, &lt;a href="https://www.radiookapi.net/2026/12/07/actualite/sante/ebola-en-rdc-quatre-provinces-sans-nouveau-cas-depuis-plus-de-42-jours"&gt;Radio Okapi&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>WHO: 12,550 confirmed cases and 6,209 deaths</title>
@@ -267,14 +276,5 @@
     <category term="international"/>
     <summary>WHO said its independent vaccine advisory group recommended two candidates, ChAdOx1 BDBV and Moderna's mRNA-1469, for further clinical evaluation. They are expected to join the Tumaini trial in DR Congo once national approvals are in place.</summary>
     <content type="html">&lt;p&gt;WHO said its independent vaccine advisory group recommended two candidates, ChAdOx1 BDBV and Moderna's mRNA-1469, for further clinical evaluation. They are expected to join the Tumaini trial in DR Congo once national approvals are in place.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances"&gt;WHO (4 Nov)&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ECDC: 10,532 confirmed cases and 5,126 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-03-ecdc-10-532-confirmed-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-03-ecdc-10-532-confirmed-cases</id>
-    <updated>2026-11-03T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>ECDC's latest update counts 10,532 confirmed cases and 5,126 deaths in DR Congo, from data up to 1 November, passing 5,000 deaths in its count. ECDC says the figures are under continuous review and harmonisation.</summary>
-    <content type="html">&lt;p&gt;ECDC's latest update counts 10,532 confirmed cases and 5,126 deaths in DR Congo, from data up to 1 November, passing 5,000 deaths in its count. ECDC says the figures are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"&gt;ECDC: Ebola disease, multi-country outbreak 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
