@@ -2797,8 +2797,8 @@
       "provinces": "Provinces",
       "countries": "Other countries"
     },
-    "sources": "DR Congo health ministry via Al Jazeera, AP, Xinhua; ECDC; CDC",
-    "foot": "DR Congo data released 26 Dec · Kenya declared its outbreak over on 23 Dec"
+    "sources": "DR Congo health ministry via Al Jazeera, AP",
+    "foot": "Data released 26 Dec · Kenya outbreak declared over 23 Dec"
   },
   "postExtra": "DR Congo health ministry data released 26 Dec show 13,946 confirmed cases and 7,021 deaths. Nigeria was declared Ebola-free on 7 Dec; Kenya declared its outbreak over on 23 Dec."
 }
