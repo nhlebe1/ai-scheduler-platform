@@ -650,7 +650,7 @@
       "Tshopo": "Since late June or early July.",
       "Bas-Uélé": "Since early August. No new case for more than 42 days (health ministry, 7 Dec).",
       "Sud-Ubangi": "Since 10 Sep. First province in western DR Congo. No new case for more than 42 days (health ministry, 7 Dec).",
-      "Nord-Ubangi": "Confirmed by the health ministry on 18 Oct: two cases, one fatal, in Wapinda health zone (AP). No new case for more than 42 days (health ministry, 7 Dec)."
+      "Nord-Ubangi": "Confirmed by the health ministry on 18 Oct: two cases, one fatal (AP). No new case for more than 42 days (health ministry, 7 Dec)."
     },
     "asOf": "2026-12-07",
     "note": "Per-province case counts aren't published regularly; this map shows which provinces have confirmed cases.",
@@ -1557,7 +1557,7 @@
       "date": "2026-10-15",
       "kind": "media",
       "title": "Media report Ebola in an eighth province, North Ubangi",
-      "body": "Reuters and Bloomberg report, citing health officials, two confirmed Ebola cases in North Ubangi province, which borders the Central African Republic. Reuters says Congolese authorities had not yet officially announced the cases. It also reports that several suspected Ebola deaths had recently occurred at a mining site in Wapinda health zone, with samples sent for laboratory analysis in the province and in Kinshasa.",
+      "body": "Reuters and Bloomberg report, citing health officials, two confirmed Ebola cases in North Ubangi province, which borders the Central African Republic. Reuters says Congolese authorities had not yet officially announced the cases. It also reports several recent suspected Ebola deaths in the province, with samples sent for laboratory analysis in the province and in Kinshasa.",
       "sources": [
         {
           "name": "Reuters via TimesLIVE",
@@ -1667,7 +1667,7 @@
       "date": "2026-10-18",
       "kind": "official",
       "title": "DR Congo confirms Ebola in an eighth province, North Ubangi",
-      "body": "DR Congo's health ministry said on 18 October that the outbreak has reached North Ubangi province, which borders the Central African Republic, with two cases, one of them fatal, in Wapinda health zone. Reuters and Bloomberg had reported the cases on 15 October before the official statement. AP reports the outbreak has recorded at least 9,400 confirmed cases and more than 4,500 deaths, with Ituri province accounting for almost three quarters of cases.",
+      "body": "DR Congo's health ministry said on 18 October that the outbreak has reached North Ubangi province, which borders the Central African Republic, with two cases, one of them fatal. Reuters and Bloomberg had reported the cases on 15 October before the official statement. AP reports the outbreak has recorded at least 9,400 confirmed cases and more than 4,500 deaths, with Ituri province accounting for almost three quarters of cases.",
       "sources": [
         {
           "name": "AP via U.S. News",
