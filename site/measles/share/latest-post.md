@@ -1,3 +1,3 @@
-Measles: Ohio's health department counted 560 cases in the state in 2026, Dayton Daily News and WDTN reported in December. https://nhlebe1.github.io/ai-scheduler-platform/measles/
+Measles: Utah's health department has declared that state's outbreak over, after 42 days without a new case, KSL and UPR reported. https://nhlebe1.github.io/ai-scheduler-platform/measles/
 
-Sources: Dayton Daily News (https://www.daytondailynews.com/local/ohio-measles-case-count-climbs-to-560-no-local-cases-reported/article_cd1d52d7-3436-5aeb-977e-5a4815c2f049.html); WDTN (https://www.wdtn.com/news/warren-county-residents-urged-to-check-vaccination-status/).
+Sources: KSL (https://www.ksl.com/article/51653654/utah-declares-measles-outbreak-over-after-18-months); UPR (https://www.upr.org/health/2026-12-21/measles-outbreak-over-vaccination-elimination-status).
