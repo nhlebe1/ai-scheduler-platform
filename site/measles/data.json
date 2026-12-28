@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-27T18:42:59Z",
-  "checked": "2026-12-28T06:44:42Z",
+  "updated": "2026-12-28T18:43:41Z",
+  "checked": "2026-12-28T18:43:41Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -398,14 +398,14 @@
       "Texas": 192,
       "Virginia": 177,
       "Florida": 141,
-      "Ohio": 122,
+      "Ohio": 631,
       "Arizona": 110,
       "New York": 501,
       "California": 48,
       "Washington": 62,
       "North Dakota": 38,
       "Indiana": 546,
-      "Kentucky": 324,
+      "Kentucky": 331,
       "Minnesota": 408,
       "Iowa": 93
     },
@@ -417,14 +417,14 @@
       "Texas": "State health dept, 16 Sep.",
       "Virginia": "State health dept, 9 Jul. Outbreak declared over 18 Aug.",
       "Florida": "Confirmed cases, July.",
-      "Ohio": "State health dept, about 9 Sep.",
+      "Ohio": "Ohio Department of Health, 24 Dec (WHIO; Medical Daily).",
       "Arizona": "CDC, 10 Sep.",
       "New York": "New York State health department dashboard, reported 22 Dec (Reuters; The Hill).",
       "California": "CDC, 23 Jul.",
       "Washington": "Washington State Department of Health count, 24 Dec (Washington DOH; Mercer Island Reporter).",
       "North Dakota": "CDC, 23 Jul.",
       "Indiana": "Indiana Department of Health measles page, as of 23 Dec. Its breakdown dated 22 Dec lists three deaths.",
-      "Kentucky": "Kentucky Department for Public Health count, as of 21 Dec (WKYT; WLKY).",
+      "Kentucky": "Kentucky Department for Public Health count, 28 Dec (WKYT; FOX 56).",
       "Minnesota": "State health dept, 24 Dec (Minnesota Department of Health; MPR News; Star Tribune).",
       "Iowa": "State health dept, data updated 23 Dec (Iowa HHS; KCCI)."
     },
@@ -505,10 +505,6 @@
       {
         "name": "WMBF News",
         "url": "https://www.wmbfnews.com/2026/10/06/670-measles-cases-reported-south-carolina-this-year-second-highest-us/"
-      },
-      {
-        "name": "WYSU (Ohio)",
-        "url": "https://wysu.org/ohio-news/2026-09-09/measles-outbreak-grows-in-northeast-ohio"
       },
       {
         "name": "New York Governor's office",
@@ -601,6 +597,22 @@
       {
         "name": "UPR (Utah)",
         "url": "https://www.upr.org/health/2026-12-21/measles-outbreak-over-vaccination-elimination-status"
+      },
+      {
+        "name": "WHIO",
+        "url": "https://www.whio.com/news/local/confirmed-case-measles-reported-adams-co/4ZY46L3PJNA3NNJYW7AAXNUJOQ/"
+      },
+      {
+        "name": "Medical Daily",
+        "url": "https://www.medicaldaily.com/adams-county-ohio-first-measles-case-exposure-sites-482872"
+      },
+      {
+        "name": "WKYT (28 Dec)",
+        "url": "https://www.wkyt.com/2026/12/28/kentucky-reaches-331-confirmed-measles-cases-2026/"
+      },
+      {
+        "name": "FOX 56",
+        "url": "https://fox56news.com/news/kentucky/kentucky-measles-cases-hospitalizations-climb-as-2027-nears/"
       }
     ]
   },
@@ -849,6 +861,40 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-12-28-kentucky-331-cases-in-2026",
+      "date": "2026-12-28",
+      "kind": "official",
+      "title": "Kentucky: 331 cases in 2026",
+      "body": "Kentucky's Department for Public Health counts 331 confirmed measles cases in the state in 2026 as of 28 December, WKYT and FOX 56 reported.",
+      "sources": [
+        {
+          "name": "WKYT (28 Dec)",
+          "url": "https://www.wkyt.com/2026/12/28/kentucky-reaches-331-confirmed-measles-cases-2026/"
+        },
+        {
+          "name": "FOX 56",
+          "url": "https://fox56news.com/news/kentucky/kentucky-measles-cases-hospitalizations-climb-as-2027-nears/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-ohio-631-cases-in-2026",
+      "date": "2026-12-24",
+      "kind": "official",
+      "title": "Ohio: 631 cases in 2026",
+      "body": "Ohio's Department of Health counts 631 confirmed measles cases in the state in 2026 as of 24 December (WHIO; Medical Daily).",
+      "sources": [
+        {
+          "name": "WHIO",
+          "url": "https://www.whio.com/news/local/confirmed-case-measles-reported-adams-co/4ZY46L3PJNA3NNJYW7AAXNUJOQ/"
+        },
+        {
+          "name": "Medical Daily",
+          "url": "https://www.medicaldaily.com/adams-county-ohio-first-measles-case-exposure-sites-482872"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-washington-62-cases-in",
       "date": "2026-12-24",
