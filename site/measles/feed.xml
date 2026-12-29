@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/measles/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/</id>
-  <updated>2026-12-28T18:43:41Z</updated>
+  <updated>2026-12-29T06:43:25Z</updated>
   <author><name>US Measles Tracker</name></author>
   <entry>
     <title>Kentucky: 331 cases in 2026</title>
@@ -15,6 +15,15 @@
     <category term="official"/>
     <summary>Kentucky's Department for Public Health counts 331 confirmed measles cases in the state in 2026 as of 28 December, WKYT and FOX 56 reported.</summary>
     <content type="html">&lt;p&gt;Kentucky's Department for Public Health counts 331 confirmed measles cases in the state in 2026 as of 28 December, WKYT and FOX 56 reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.wkyt.com/2026/12/28/kentucky-reaches-331-confirmed-measles-cases-2026/"&gt;WKYT (28 Dec)&lt;/a&gt;, &lt;a href="https://fox56news.com/news/kentucky/kentucky-measles-cases-hospitalizations-climb-as-2027-nears/"&gt;FOX 56&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Pennsylvania: 2,040 cases in 47 counties</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-pennsylvania-2-040-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-pennsylvania-2-040-cases-in</id>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The state health department's update of 28 December counts 2,040 confirmed measles cases in 47 counties and 11 measles-associated deaths this year, with 22 newly confirmed cases since 23 December.</summary>
+    <content type="html">&lt;p&gt;The state health department's update of 28 December counts 2,040 confirmed measles cases in 47 counties and 11 measles-associated deaths this year, with 22 newly confirmed cases since 23 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out27"&gt;Pennsylvania Department of Health (28 Dec)&lt;/a&gt;, &lt;a href="https://kfgo.com/2026/12/28/pennsylvania-measles-cases-rise-to-2040-this-year-state-health-department-says/"&gt;Reuters via KFGO&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ohio: 631 cases in 2026</title>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>CDC's weekly update, with data as of 19 November, counts 5,838 confirmed US measles cases in 2026, 426 more than in its previous update, CIDRAP reported. CDC's hospitalisation and death tables still showed the 12 November figures: 591 hospitalisations and six deaths.</summary>
     <content type="html">&lt;p&gt;CDC's weekly update, with data as of 19 November, counts 5,838 confirmed US measles cases in 2026, 426 more than in its previous update, CIDRAP reported. CDC's hospitalisation and death tables still showed the 12 November figures: 591 hospitalisations and six deaths.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC measles cases and outbreaks (data as of 19 Nov)&lt;/a&gt;, &lt;a href="https://cidrap.umn.edu/measles/wisconsin-sees-triple-digit-measles-increase-us-nears-6000-cases"&gt;CIDRAP&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/measles-update-november-20-2026"&gt;Contagion Live (CDC data, 19 Nov)&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Pennsylvania: 1,589 cases in 46 counties, eight deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-18-pennsylvania-1-589-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-18-pennsylvania-1-589-cases-in</id>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's update of 18 November counts 1,589 confirmed cases in 46 counties, with 315 hospitalisations. The department confirmed an eighth measles-associated death this year and reported 28 newly confirmed cases since 16 November.</summary>
-    <content type="html">&lt;p&gt;The state health department's update of 18 November counts 1,589 confirmed cases in 46 counties, with 315 hospitalisations. The department confirmed an eighth measles-associated death this year and reported 28 newly confirmed cases since 16 November.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-confirms-eighth-measles-associated-death"&gt;Pennsylvania Department of Health (18 Nov)&lt;/a&gt;, &lt;a href="https://www.wfmz.com/news/area/pennsylvania/doh-confirms-8th-measles-associated-death-as-cases-reach-1-589-across-46-counties-in/article_84e545e0-e75b-48a1-a796-4a66b7314892.html"&gt;WFMZ&lt;/a&gt;, &lt;a href="https://www.abc27.com/pennsylvania/eighth-measles-associated-death-reported-in-pennsylvania/"&gt;abc27&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

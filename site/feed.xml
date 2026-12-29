@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2026-12-28T18:43:41Z</updated>
+  <updated>2026-12-29T06:43:25Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Measles · US: Kentucky: 331 cases in 2026</title>
@@ -15,6 +15,15 @@
     <category term="official"/>
     <summary>Kentucky's Department for Public Health counts 331 confirmed measles cases in the state in 2026 as of 28 December, WKYT and FOX 56 reported.</summary>
     <content type="html">&lt;p&gt;Kentucky's Department for Public Health counts 331 confirmed measles cases in the state in 2026 as of 28 December, WKYT and FOX 56 reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.wkyt.com/2026/12/28/kentucky-reaches-331-confirmed-measles-cases-2026/"&gt;WKYT (28 Dec)&lt;/a&gt;, &lt;a href="https://fox56news.com/news/kentucky/kentucky-measles-cases-hospitalizations-climb-as-2027-nears/"&gt;FOX 56&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Measles · US: Pennsylvania: 2,040 cases in 47 counties</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-pennsylvania-2-040-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-pennsylvania-2-040-cases-in</id>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The state health department's update of 28 December counts 2,040 confirmed measles cases in 47 counties and 11 measles-associated deaths this year, with 22 newly confirmed cases since 23 December.</summary>
+    <content type="html">&lt;p&gt;The state health department's update of 28 December counts 2,040 confirmed measles cases in 47 counties and 11 measles-associated deaths this year, with 22 newly confirmed cases since 23 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out27"&gt;Pennsylvania Department of Health (28 Dec)&lt;/a&gt;, &lt;a href="https://kfgo.com/2026/12/28/pennsylvania-measles-cases-rise-to-2040-this-year-state-health-department-says/"&gt;Reuters via KFGO&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ebola · DR Congo: DR Congo: 14,001 confirmed cases and 7,066 deaths</title>
@@ -33,6 +42,15 @@
     <category term="official"/>
     <summary>DR Congo health ministry data released on 26 December show 7,021 deaths among 13,946 confirmed Ebola cases, Al Jazeera, AP and Xinhua reported. ECDC's update of 23 December had counted 13,759 cases and 6,917 deaths as of 22 December.</summary>
     <content type="html">&lt;p&gt;DR Congo health ministry data released on 26 December show 7,021 deaths among 13,946 confirmed Ebola cases, Al Jazeera, AP and Xinhua reported. ECDC's update of 23 December had counted 13,759 cases and 6,917 deaths as of 22 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"&gt;Al Jazeera&lt;/a&gt;, &lt;a href="https://www.usnews.com/news/world/articles/2026-12-26/death-toll-in-congos-ebola-outbreak-surpasses-7-000-people"&gt;AP via US News&lt;/a&gt;, &lt;a href="https://french.news.cn/20261226/9052333e68d5459593c431562b40f955/c.html"&gt;Xinhua (French)&lt;/a&gt;, &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"&gt;ECDC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Ebola · DR Congo: Ebola confirmed on an island in Tshopo province</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-26-ebola-confirmed-on-an-island"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-26-ebola-confirmed-on-an-island</id>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <category term="media"/>
+    <summary>Tshopo's provincial health minister said on 26 December that Ebola had been confirmed on an island in the province, with samples from sick people and from some of those who had died testing positive, actualite.cd reported. It put community deaths there at more than 30 since late November, without attributing all of them to Ebola. Africanews reported on 28 December that Ebola had resurfaced on the island.</summary>
+    <content type="html">&lt;p&gt;Tshopo's provincial health minister said on 26 December that Ebola had been confirmed on an island in the province, with samples from sick people and from some of those who had died testing positive, actualite.cd reported. It put community deaths there at more than 30 since late November, without attributing all of them to Ebola. Africanews reported on 28 December that Ebola had resurfaced on the island.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://actualite.cd/2026/12/26/kisangani-les-autorites-confirment-des-cas-debola-sur-lile-kisanga-apres-plus-de-30"&gt;actualite.cd (26 Dec)&lt;/a&gt;, &lt;a href="https://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/"&gt;Africanews (28 Dec)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: Ohio: 631 cases in 2026</title>
@@ -224,15 +242,6 @@
     <content type="html">&lt;p&gt;Zambia had recorded 4,913 cholera cases and 111 deaths as of 16 December, according to a UN statement, Xinhua reported; Zambia Monitor and Diggers reported the same totals. The UN's Central Emergency Response Fund allocated US$2 million to the response.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://english.news.cn/africa/20261217/0b72a89857ee4213b66a3c389f27a111/c.html"&gt;Xinhua&lt;/a&gt;, &lt;a href="https://www.zambiamonitor.com/un-rallies-support-for-zambias-cholera-challenge-allocates-2-million-as-death-toll-reaches-111/"&gt;Zambia Monitor&lt;/a&gt;, &lt;a href="https://diggers.news/local/2026/12/18/cholera-claims-111-lives-from-4913-cases/"&gt;Diggers&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Measles · US: Pennsylvania: 1,930 cases in 46 counties</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-14-pennsylvania-1-930-cases-in"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-14-pennsylvania-1-930-cases-in</id>
-    <updated>2026-12-14T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>The state health department's statewide update counts 1,930 confirmed measles cases in 46 counties and nine measles-associated deaths this year, with 66 newly confirmed cases since 9 December. It counts 412 hospitalisations.</summary>
-    <content type="html">&lt;p&gt;The state health department's statewide update counts 1,930 confirmed measles cases in 46 counties and nine measles-associated deaths this year, with 66 newly confirmed cases since 9 December. It counts 412 hospitalisations.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out24"&gt;Pennsylvania Department of Health&lt;/a&gt;, &lt;a href="https://fox56.com/news/local/pennsylvania-measles-cases-reach-1930-across-46-counties-21-counties-report-no-cases"&gt;Fox 56&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>Ebola · DR Congo: DR Congo: 13,278 confirmed cases and 6,635 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-13-dr-congo-13-278-confirmed-cases"/>
     <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-13-dr-congo-13-278-confirmed-cases</id>
@@ -303,15 +312,6 @@
     <category term="official"/>
     <summary>DR Congo's health ministry said on 7 December that four of the eight affected provinces, Sud-Kivu, Sud-Ubangi, Bas-Uélé and Nord-Ubangi, had gone more than 42 days without a new case, Xinhua and Radio Okapi reported. The ministry said transmission continued in Ituri and Nord-Kivu.</summary>
     <content type="html">&lt;p&gt;DR Congo's health ministry said on 7 December that four of the eight affected provinces, Sud-Kivu, Sud-Ubangi, Bas-Uélé and Nord-Ubangi, had gone more than 42 days without a new case, Xinhua and Radio Okapi reported. The ministry said transmission continued in Ituri and Nord-Kivu.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261207/caa1a80bb1bd4768b0851c9af5a77979/c.html"&gt;Xinhua&lt;/a&gt;, &lt;a href="https://www.radiookapi.net/2026/12/07/actualite/sante/ebola-en-rdc-quatre-provinces-sans-nouveau-cas-depuis-plus-de-42-jours"&gt;Radio Okapi&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: WHO: 12,550 confirmed cases and 6,209 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-05-who-12-550-confirmed-cases</id>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.</summary>
-    <content type="html">&lt;p&gt;WHO's Disease Outbreak News counts 12,550 confirmed Ebola cases, including 6,209 deaths, in DR Congo as of 2 December. Ituri accounts for 8,341 of the cases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"&gt;WHO Disease Outbreak News (DON632)&lt;/a&gt;, &lt;a href="https://world-today-journal.com/dr-congo-ebola-outbreak-tops-12550-cases-6209-deaths-as-vaccine-trials-test-bundibugyo-candidate/"&gt;World Today Journal&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Dengue · Europe: Italy: local dengue cases stay at 76 to 24 November</title>
