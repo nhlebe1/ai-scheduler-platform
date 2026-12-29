@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, ECDC, UNICEF and national health authority reports and named news outlets. Reported figures include suspected cases and understate the true burden. It is not medical or travel advice. If someone has sudden, severe watery diarrhoea, seek medical care straight away."
   },
-  "updated": "2026-12-22T18:44:41Z",
-  "checked": "2026-12-29T06:43:25Z",
+  "updated": "2026-12-29T18:44:38Z",
+  "checked": "2026-12-29T18:44:38Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/cholera/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/cholera/",
   "social": {
@@ -25,7 +25,7 @@
   "status": {
     "level": "slowing",
     "label": "Slowing · below 2025's pace",
-    "summary": "WHO counted 308,956 cholera and acute watery diarrhoea cases and 3,018 deaths in 28 countries from 1 January to 27 September, against 531,412 cases and 6,881 deaths in 32 countries in the same period of 2025. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 319,272 cases and 2,953 deaths by 24 November. In Zambia, 4,913 cases and 111 deaths had been recorded as of 16 December, according to a UN statement reported by Xinhua; Zambia Monitor and Diggers reported the same totals."
+    "summary": "WHO counted 308,956 cholera and acute watery diarrhoea cases and 3,018 deaths in 28 countries from 1 January to 27 September, against 531,412 cases and 6,881 deaths in 32 countries in the same period of 2025. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 319,272 cases and 2,953 deaths by 24 November. In Zambia, 4,913 cases and 111 deaths had been recorded as of 16 December, according to a UN statement reported by Xinhua; Zambia Monitor and Diggers reported the same totals. In Nigeria, Nasarawa State's director of public health said on 27 December that a cholera outbreak there had killed seven people, with 201 hospitalised (Vanguard; Voice of Nigeria)."
   },
   "figures": [
     {
@@ -764,6 +764,23 @@
         {
           "name": "ECDC: cholera worldwide overview (24 Nov)",
           "url": "https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-nigeria-cholera-outbreak-in-nasarawa",
+      "date": "2026-12-27",
+      "kind": "official",
+      "title": "Nigeria: cholera outbreak in Nasarawa State",
+      "body": "Nasarawa State's director of public health said on 27 December that a cholera outbreak in three communities had killed seven people and that 201 had been hospitalised, Vanguard and Voice of Nigeria reported.",
+      "sources": [
+        {
+          "name": "Vanguard",
+          "url": "https://www.vanguardngr.com/2026/12/cholera-outbreak-kills-seven-hospitalises-201-in-nasarawa/"
+        },
+        {
+          "name": "Voice of Nigeria",
+          "url": "https://von.gov.ng/nasarawa-cholera-outbreak-kills-seven-hospitalises-201/"
         }
       ]
     }
