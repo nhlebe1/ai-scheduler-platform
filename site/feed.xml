@@ -35,15 +35,6 @@
     <content type="html">&lt;p&gt;Indiana's Department of Health counts 591 measles cases in the state in 2026 as of 28 December (Indiana Department of Health; Journal Gazette).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/"&gt;Indiana Department of Health&lt;/a&gt;, &lt;a href="https://www.journalgazette.net/news/health-science/allen-county-reports-more-than-100-measles-cases-have-been-confirmed-2nd-highest-in-state/article_c4c5fb0c-4ccd-4541-8230-401dabf77473.html"&gt;Journal Gazette&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Measles · US: Michigan: 108 cases in 2026</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-michigan-108-cases-in-2026"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-michigan-108-cases-in-2026</id>
-    <updated>2026-12-28T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Michigan's Department of Health and Human Services counts 108 confirmed measles cases in the state in 2026 as of 28 December, WXYZ and WILX reported.</summary>
-    <content type="html">&lt;p&gt;Michigan's Department of Health and Human Services counts 108 confirmed measles cases in the state in 2026 as of 28 December, WXYZ and WILX reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.wxyz.com/news/measles-cases-in-michigan-double-in-recent-weeks-more-than-100-cases-confirmed-statewide-in-2026"&gt;WXYZ&lt;/a&gt;, &lt;a href="https://www.wilx.com/2026/12/28/eaton-county-confirms-first-measles-case-michigan-has-more-than-100-this-year/"&gt;WILX (28 Dec)&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>Ebola · DR Congo: DR Congo: 14,001 confirmed cases and 7,066 deaths</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-27-dr-congo-14-001-confirmed-cases"/>
     <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-27-dr-congo-14-001-confirmed-cases</id>
@@ -231,6 +222,15 @@
     <category term="official"/>
     <summary>CDC's situation summary lists 13,637 confirmed Ebola cases and 6,843 deaths in DR Congo as of 19 December. ECDC's update of 17 December counted 13,392 cases and 6,710 deaths as of 16 December.</summary>
     <content type="html">&lt;p&gt;CDC's situation summary lists 13,637 confirmed Ebola cases and 6,843 deaths in DR Congo as of 19 December. ECDC's update of 17 December counted 13,392 cases and 6,710 deaths as of 16 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/ebola/situation-summary/index.html"&gt;CDC: current situation&lt;/a&gt;, &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"&gt;ECDC&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Measles · US: CDC: 9,210 cases and 22 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-18-cdc-9-210-cases-and"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-18-cdc-9-210-cases-and</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>CDC's update of 18 December counts 9,210 confirmed US measles cases in 2026 as of 17 December, up from 7,828 as of 10 December, Contagion Live and Medical Daily reported. CDC's 2026 death count is 22, up from 17 a week earlier, according to Reuters and Contagion Live.</summary>
+    <content type="html">&lt;p&gt;CDC's update of 18 December counts 9,210 confirmed US measles cases in 2026 as of 17 December, up from 7,828 as of 10 December, Contagion Live and Medical Daily reported. CDC's 2026 death count is 22, up from 17 a week earlier, according to Reuters and Contagion Live.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC measles cases and outbreaks&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/measles-update-december-18-2026"&gt;Contagion Live&lt;/a&gt;, &lt;a href="https://www.medicaldaily.com/us-measles-cases-rise-adults-holiday-gatherings-482577"&gt;Medical Daily&lt;/a&gt;, &lt;a href="https://whtc.com/2026/12/18/us-cdc-reports-22-measles-deaths-in-2026/"&gt;Reuters via WHTC&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Mpox · Africa &amp; world: WHO reports on clade Ia mpox in Germany</title>

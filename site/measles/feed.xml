@@ -35,15 +35,6 @@
     <content type="html">&lt;p&gt;Indiana's Department of Health counts 591 measles cases in the state in 2026 as of 28 December (Indiana Department of Health; Journal Gazette).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/"&gt;Indiana Department of Health&lt;/a&gt;, &lt;a href="https://www.journalgazette.net/news/health-science/allen-county-reports-more-than-100-measles-cases-have-been-confirmed-2nd-highest-in-state/article_c4c5fb0c-4ccd-4541-8230-401dabf77473.html"&gt;Journal Gazette&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>Michigan: 108 cases in 2026</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-michigan-108-cases-in-2026"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-28-michigan-108-cases-in-2026</id>
-    <updated>2026-12-28T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Michigan's Department of Health and Human Services counts 108 confirmed measles cases in the state in 2026 as of 28 December, WXYZ and WILX reported.</summary>
-    <content type="html">&lt;p&gt;Michigan's Department of Health and Human Services counts 108 confirmed measles cases in the state in 2026 as of 28 December, WXYZ and WILX reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.wxyz.com/news/measles-cases-in-michigan-double-in-recent-weeks-more-than-100-cases-confirmed-statewide-in-2026"&gt;WXYZ&lt;/a&gt;, &lt;a href="https://www.wilx.com/2026/12/28/eaton-county-confirms-first-measles-case-michigan-has-more-than-100-this-year/"&gt;WILX (28 Dec)&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <title>Ohio: 631 cases in 2026</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-24-ohio-631-cases-in-2026"/>
     <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-24-ohio-631-cases-in-2026</id>
@@ -276,5 +267,14 @@
     <category term="official"/>
     <summary>CDC's measles page counts 6,039 confirmed US cases in 2026 as of 24 November, including 26 among international visitors, and says 97% of confirmed cases are outbreak-associated. The page was updated on 25 November because of a federal holiday, and CDC says data updates resume on Friday 4 December.</summary>
     <content type="html">&lt;p&gt;CDC's measles page counts 6,039 confirmed US cases in 2026 as of 24 November, including 26 among international visitors, and says 97% of confirmed cases are outbreak-associated. The page was updated on 25 November because of a federal holiday, and CDC says data updates resume on Friday 4 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC measles cases and outbreaks (data as of 24 Nov)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Pennsylvania: 1,638 cases in 46 counties, nine deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-23-pennsylvania-1-638-cases-in"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-11-23-pennsylvania-1-638-cases-in</id>
+    <updated>2026-11-23T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>The state health department's update of 23 November counts 1,638 confirmed cases in 46 counties, with 330 hospitalisations. The department confirmed a ninth measles-associated death this year.</summary>
+    <content type="html">&lt;p&gt;The state health department's update of 23 November counts 1,638 confirmed cases in 46 counties, with 330 hospitalisations. The department confirmed a ninth measles-associated death this year.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pa.gov/agencies/health/newsroom/pennsylvania-department-of-health-confirms-ninth-measles-associa"&gt;Pennsylvania Department of Health (23 Nov)&lt;/a&gt;, &lt;a href="https://fox56.com/news/local/pennsylvania-reports-ninth-measles-related-death-1638-cases-this-year"&gt;Fox 56&lt;/a&gt;, &lt;a href="https://www.aljazeera.com/news/2026/11/24/pennsylvania-reports-ninth-measles-death-in-ongoing-state-outbreak"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
