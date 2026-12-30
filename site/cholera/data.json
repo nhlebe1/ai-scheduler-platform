@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises WHO, ECDC, UNICEF and national health authority reports and named news outlets. Reported figures include suspected cases and understate the true burden. It is not medical or travel advice. If someone has sudden, severe watery diarrhoea, seek medical care straight away."
   },
-  "updated": "2026-12-29T18:44:38Z",
-  "checked": "2026-12-29T18:44:38Z",
+  "updated": "2026-12-30T06:46:01Z",
+  "checked": "2026-12-30T06:46:01Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/cholera/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/cholera/",
   "social": {
@@ -25,7 +25,7 @@
   "status": {
     "level": "slowing",
     "label": "Slowing · below 2025's pace",
-    "summary": "WHO counted 308,956 cholera and acute watery diarrhoea cases and 3,018 deaths in 28 countries from 1 January to 27 September, against 531,412 cases and 6,881 deaths in 32 countries in the same period of 2025. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 319,272 cases and 2,953 deaths by 24 November. In Zambia, 4,913 cases and 111 deaths had been recorded as of 16 December, according to a UN statement reported by Xinhua; Zambia Monitor and Diggers reported the same totals. In Nigeria, Nasarawa State's director of public health said on 27 December that a cholera outbreak there had killed seven people, with 201 hospitalised (Vanguard; Voice of Nigeria)."
+    "summary": "WHO counted 308,956 cholera and acute watery diarrhoea cases and 3,018 deaths in 28 countries from 1 January to 27 September, against 531,412 cases and 6,881 deaths in 32 countries in the same period of 2025. Afghanistan, Nigeria and DR Congo report the most cases. WHO rated the global risk very high in June, and 2025 brought the most cholera deaths reported to WHO since 1999. ECDC's separate count reached 319,272 cases and 2,953 deaths by 24 November. In Zambia, 4,913 cases and 111 deaths had been recorded as of 16 December, according to a UN statement reported by Xinhua; Zambia Monitor and Diggers reported the same totals. In Nigeria, Nasarawa State's director of public health said on 27 December that a cholera outbreak there had killed seven people, with 201 hospitalised (Vanguard; Voice of Nigeria). In Nigeria's Federal Capital Territory, officials reported 21 suspected cholera cases and three deaths in one Abuja cluster, with laboratory results pending (The Guardian Nigeria; Leadership)."
   },
   "figures": [
     {
@@ -781,6 +781,23 @@
         {
           "name": "Voice of Nigeria",
           "url": "https://von.gov.ng/nasarawa-cholera-outbreak-kills-seven-hospitalises-201/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-nigeria-suspected-cholera-cases-in",
+      "date": "2026-12-28",
+      "kind": "official",
+      "title": "Nigeria: suspected cholera cases in Abuja",
+      "body": "The Federal Capital Territory Administration reported 21 suspected cholera cases and three deaths in one cluster in Abuja, with laboratory results pending. It counts 148 suspected cases, 18 deaths and four laboratory-confirmed cases in the territory since October, including that cluster (The Guardian Nigeria; Leadership).",
+      "sources": [
+        {
+          "name": "The Guardian Nigeria",
+          "url": "https://guardian.ng/news/cholera-death-toll-hits-18-in-fct-as-wuse-records-three-fatalities-21-cases/"
+        },
+        {
+          "name": "Leadership",
+          "url": "https://leadership.ng/cholera-fct-records-21-suspected-cases-three-deaths/"
         }
       ]
     }

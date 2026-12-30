@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2026-12-29T18:44:38Z</updated>
+  <updated>2026-12-30T06:46:01Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
   <entry>
     <title>DR Congo: 14,001 confirmed cases and 7,066 deaths</title>
@@ -15,6 +15,15 @@
     <category term="official"/>
     <summary>DR Congo health ministry data released on 27 December show 14,001 confirmed Ebola cases and 7,066 deaths, Reuters, AP and Xinhua reported. The cases are in eight of the country's 26 provinces.</summary>
     <content type="html">&lt;p&gt;DR Congo health ministry data released on 27 December show 14,001 confirmed Ebola cases and 7,066 deaths, Reuters, AP and Xinhua reported. The cases are in eight of the country's 26 provinces.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.usnews.com/news/world/articles/2026-12-27/congo-ebola-cases-top-14-000-government-data-show"&gt;Reuters via U.S. News&lt;/a&gt;, &lt;a href="https://www.wsls.com/health/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/"&gt;AP via WSLS&lt;/a&gt;, &lt;a href="https://english.news.cn/africa/20261227/f049bb55edfd4b05918ba8b8ae0e61ab/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>CDC: 14,141 confirmed cases and 7,139 deaths</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-27-cdc-14-141-confirmed-cases"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-27-cdc-14-141-confirmed-cases</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <category term="official"/>
+    <summary>CDC figures show 14,141 confirmed Ebola cases and 7,139 deaths in DR Congo as of 27 December, Contagion Live reported. Xinhua reported the same national totals on 29 December.</summary>
+    <content type="html">&lt;p&gt;CDC figures show 14,141 confirmed Ebola cases and 7,139 deaths in DR Congo as of 27 December, Contagion Live reported. Xinhua reported the same national totals on 29 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100"&gt;Contagion Live (CDC data, 27 Dec)&lt;/a&gt;, &lt;a href="https://english.news.cn/africa/20261230/338ba6bc7fbf48b78b18615581386ee0/c.html"&gt;Xinhua (29 Dec)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>DR Congo: 13,946 confirmed cases and 7,021 deaths</title>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>CDC's situation summary, with data as of 8 November, counts 10,990 confirmed cases and 5,354 confirmed deaths in DR Congo. CDC's counts differ from the DR Congo national health institute's 30 October figures because the agencies use different reporting dates and methods. CDC calls it the second-largest Ebola outbreak on record.</summary>
     <content type="html">&lt;p&gt;CDC's situation summary, with data as of 8 November, counts 10,990 confirmed cases and 5,354 confirmed deaths in DR Congo. CDC's counts differ from the DR Congo national health institute's 30 October figures because the agencies use different reporting dates and methods. CDC calls it the second-largest Ebola outbreak on record.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/ebola/situation-summary/index.html"&gt;CDC Ebola situation summary&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ECDC: 10,990 confirmed cases and 5,354 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-10-ecdc-10-990-confirmed-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-10-ecdc-10-990-confirmed-cases</id>
-    <updated>2026-11-10T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>ECDC's update of 10 November, with data up to 8 November, counts 10,990 confirmed cases and 5,354 deaths in DR Congo. ECDC notes that the data DR Congo reports are under continuous review and harmonisation.</summary>
-    <content type="html">&lt;p&gt;ECDC's update of 10 November, with data up to 8 November, counts 10,990 confirmed cases and 5,354 deaths in DR Congo. ECDC notes that the data DR Congo reports are under continuous review and harmonisation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-10"&gt;ECDC: Ebola disease outbreak caused by Bundibugyo virus, 10 Nov&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

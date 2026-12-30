@@ -1,3 +1,3 @@
-Indiana's health department counts 591 measles cases in the state in 2026 (28 Dec). https://nhlebe1.github.io/ai-scheduler-platform/measles/
+CDC counts 9,934 US measles cases and 23 measles-associated deaths in 2026 (as of 28 Dec). Wisconsin's health department reports 3,001 cases (29 Dec). https://nhlebe1.github.io/ai-scheduler-platform/measles/
 
-Sources: Indiana Department of Health (https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/); Journal Gazette (https://www.journalgazette.net/news/health-science/allen-county-reports-more-than-100-measles-cases-have-been-confirmed-2nd-highest-in-state/article_c4c5fb0c-4ccd-4541-8230-401dabf77473.html).
+Sources: AP via ABC News (https://abcnews.com/Technology/wireStory/measles-surges-10000-us-cases-139244925); Reuters via U.S. News (https://www.usnews.com/news/top-news/articles/2026-12-29/us-cdc-reports-23rd-measles-related-death-in-2026); Wisconsin Department of Health Services (https://www.dhs.wisconsin.gov/news/releases/122926.htm).

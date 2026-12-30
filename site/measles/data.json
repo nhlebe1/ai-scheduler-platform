@@ -14,18 +14,18 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-29T18:44:38Z",
-  "checked": "2026-12-29T18:44:38Z",
+  "updated": "2026-12-30T06:46:01Z",
+  "checked": "2026-12-30T06:46:01Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
     "x": "OutbreakLedger"
   },
-  "headline": "PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status. CDC counts 9,210 US cases and 22 measles-associated deaths in 2026 (as of 17 December). Wisconsin's health department reports 2,896 cases (22 December) and Pennsylvania's 2,040 (28 December). On 22 December CDC released a plan to regain elimination status.",
+  "headline": "CDC counts 9,934 US measles cases and 23 measles-associated deaths in 2026 (as of 28 December). Wisconsin's health department reports 3,001 cases (29 December) and Pennsylvania's 2,040 (28 December). PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status.",
   "status": {
     "level": "growing",
     "label": "Growing · elimination status lost",
-    "summary": "CDC counted 9,210 confirmed cases as of 17 December in its 18 December update, up from 7,828 as of 10 December (Contagion Live; Medical Daily). CDC's 2026 death count is 22, up from 17 on 11 December (Reuters; Contagion Live). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,040 cases in 47 counties and 11 measles-associated deaths by the state's count (28 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 2,896 cases in the state in 2026 (22 December). Indiana's Department of Health counts 591 (28 December). Minnesota's Department of Health counts 408 (24 December). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
+    "summary": "CDC counts 9,934 confirmed cases as of 28 December, up from 9,210 as of 17 December, and 23 measles-associated deaths in 2026, up from 22 on 18 December (AP; Reuters; CIDRAP). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,040 cases in 47 counties and 11 measles-associated deaths by the state's count (28 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 3,001 cases in the state in 2026 (29 December). Indiana's Department of Health counts 609 (29 December) and Michigan's health department 108 (28 December). Minnesota's Department of Health counts 408 (24 December). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
   },
   "stage": {
     "title": "US elimination status",
@@ -65,8 +65,8 @@
     {
       "id": "cases",
       "label": "Confirmed cases",
-      "value": 9210,
-      "note": "CDC, as of 17 Dec (CDC update of 18 Dec; Contagion Live; Medical Daily). Earlier: 7,828 as of 10 Dec; 6,943 as of 3 Dec; 6,039 as of 24 Nov; 5,838 as of 19 Nov; 5,412 as of 12 Nov; 5,182 as of 5 Nov",
+      "value": 9934,
+      "note": "CDC, as of 28 Dec (AP; Reuters; CIDRAP). Earlier: 9,210 as of 17 Dec; 7,828 as of 10 Dec; 6,943 as of 3 Dec; 6,039 as of 24 Nov; 5,838 as of 19 Nov; 5,412 as of 12 Nov; 5,182 as of 5 Nov",
       "tone": "critical",
       "upIsBad": true
     },
@@ -89,8 +89,8 @@
     {
       "id": "deaths",
       "label": "Deaths (CDC count)",
-      "value": 22,
-      "note": "CDC count of 22 from its 18 Dec update (Reuters; Contagion Live). Earlier: 17 in its 11 Dec update after applying the national standard case definition (Contagion Live; Medical Daily); 12 listed 1 Dec (Reuters; Medical Daily); CDC counted 9 as of 24 Nov (Reuters; LiveNOW), 6 as of 12 Nov and 4 as of 5 Nov. Pennsylvania's health department reports 11 under its own count (28 Dec)",
+      "value": 23,
+      "note": "CDC count of 23 as of 28 Dec (AP; Reuters; CIDRAP). Earlier: 22 in its 18 Dec update (Reuters; Contagion Live); 17 in its 11 Dec update after applying the national standard case definition (Contagion Live; Medical Daily); 12 listed 1 Dec (Reuters; Medical Daily); CDC counted 9 as of 24 Nov (Reuters; LiveNOW), 6 as of 12 Nov and 4 as of 5 Nov. Pennsylvania's health department reports 11 under its own count (28 Dec)",
       "tone": "critical",
       "upIsBad": true
     }
@@ -220,12 +220,19 @@
         "outbreaks": 44,
         "deaths": 22
       }
+    },
+    {
+      "date": "2026-12-28",
+      "values": {
+        "cases": 9934,
+        "deaths": 23
+      }
     }
   ],
   "trend": {
     "title": "US measles cases per year",
     "unit": "Confirmed cases",
-    "note": "2026 is year to date (17 Dec). Tap or hover a bar for its value.",
+    "note": "2026 is year to date (28 Dec). Tap or hover a bar for its value.",
     "labelHeader": "Year",
     "valueHeader": "Cases",
     "highlight": "2026",
@@ -296,11 +303,19 @@
       },
       {
         "label": "2026",
-        "value": 9210,
+        "value": 9934,
         "note": "year to date"
       }
     ],
     "sources": [
+      {
+        "name": "AP via ABC News (CDC data, 28 Dec)",
+        "url": "https://abcnews.com/Technology/wireStory/measles-surges-10000-us-cases-139244925"
+      },
+      {
+        "name": "CIDRAP (CDC data, 28 Dec)",
+        "url": "https://www.cidrap.umn.edu/measles/us-measles-total-nears-10000-cases"
+      },
       {
         "name": "Contagion Live (CDC data, 17 Dec)",
         "url": "https://www.contagionlive.com/view/measles-update-december-18-2026"
@@ -394,7 +409,7 @@
       "Pennsylvania": 2040,
       "South Carolina": 670,
       "Utah": 535,
-      "Wisconsin": 2896,
+      "Wisconsin": 3001,
       "Texas": 192,
       "Virginia": 177,
       "Florida": 141,
@@ -404,16 +419,17 @@
       "California": 48,
       "Washington": 62,
       "North Dakota": 38,
-      "Indiana": 591,
+      "Indiana": 609,
       "Kentucky": 331,
       "Minnesota": 408,
-      "Iowa": 93
+      "Iowa": 93,
+      "Michigan": 108
     },
     "notes": {
       "Pennsylvania": "State health dept, 28 Dec (Pennsylvania Department of Health; Reuters). 47 counties, 11 measles-associated deaths. Earlier: 2,018 on 23 Dec.",
       "South Carolina": "2026 cases, 6 Oct. Outbreak declared over in April.",
       "Utah": "CDC map, 1 Oct. Utah's health department has since declared the state's outbreak over (KSL; UPR).",
-      "Wisconsin": "State health dept, 22 Dec (Wisconsin DHS). 2,894 of the cases identified since August, across 34 counties.",
+      "Wisconsin": "State health dept, 29 Dec (Wisconsin DHS). 2,999 of the cases identified since August, across 34 counties.",
       "Texas": "State health dept, 16 Sep.",
       "Virginia": "State health dept, 9 Jul. Outbreak declared over 18 Aug.",
       "Florida": "Confirmed cases, July.",
@@ -423,10 +439,11 @@
       "California": "CDC, 23 Jul.",
       "Washington": "Washington State Department of Health count, 24 Dec (Washington DOH; Mercer Island Reporter).",
       "North Dakota": "CDC, 23 Jul.",
-      "Indiana": "Indiana Department of Health, 28 Dec (Indiana Department of Health; Journal Gazette). Its breakdown dated 22 Dec lists three deaths. Earlier: 546 as of 23 Dec.",
+      "Indiana": "Indiana Department of Health, 29 Dec (WIBC; WLFI). Three deaths. Earlier: 591 as of 28 Dec.",
       "Kentucky": "Kentucky Department for Public Health count, 28 Dec (WKYT; FOX 56).",
       "Minnesota": "State health dept, 24 Dec (Minnesota Department of Health; MPR News; Star Tribune).",
-      "Iowa": "State health dept, data updated 23 Dec (Iowa HHS; KCCI)."
+      "Iowa": "State health dept, data updated 23 Dec (Iowa HHS; KCCI).",
+      "Michigan": "Michigan health department, 28 Dec (The Detroit News; Detroit Free Press)."
     },
     "note": "Latest sourced count for each state; dates vary (see each state). 45 states have reported cases this year; states not listed aren't tracked here yet.",
     "sources": [
@@ -621,6 +638,30 @@
       {
         "name": "Journal Gazette",
         "url": "https://www.journalgazette.net/news/health-science/allen-county-reports-more-than-100-measles-cases-have-been-confirmed-2nd-highest-in-state/article_c4c5fb0c-4ccd-4541-8230-401dabf77473.html"
+      },
+      {
+        "name": "Wisconsin Department of Health Services (29 Dec)",
+        "url": "https://www.dhs.wisconsin.gov/news/releases/122926.htm"
+      },
+      {
+        "name": "Wisconsin Examiner",
+        "url": "https://wisconsinexaminer.com/2026/12/29/measles-has-infected-more-than-3000-people-in-wisconsin-health-department-reports/"
+      },
+      {
+        "name": "WIBC (29 Dec)",
+        "url": "https://wibc.com/906459/state-health-department-reports-600-measles-cases-in-indiana/"
+      },
+      {
+        "name": "WLFI (29 Dec)",
+        "url": "https://www.wlfi.com/2026/12/29/indiana-measles-cases-rise-609-health-officials-say/"
+      },
+      {
+        "name": "The Detroit News via Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/michigan-reports-108-measles-cases-212616313.html"
+      },
+      {
+        "name": "Detroit Free Press via Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/michigan-measles-cases-double-2-224345117.html"
       }
     ]
   },
@@ -687,17 +728,13 @@
       ]
     },
     {
-      "claim": "2026 is the worst US measles year since 1991",
+      "claim": "2026 is the worst US measles year in three and a half decades",
       "status": "confirmed",
-      "detail": "2026 passed 2025's total of 2,289 in July. The 5,838 cases counted by 19 November are the most since 1991's 9,643.",
+      "detail": "Reuters on 29 December described this as the country's worst outbreak in three and a half decades. The 9,934 cases CDC counted by 28 December are more than the 9,643 of 1991.",
       "sources": [
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Health/us-measles-cases-hit-2318-2026-surpassing-years/story?id=134813573"
-        },
-        {
-          "name": "Bloomberg Law",
-          "url": "https://news.bloomberglaw.com/business-and-practice/us-measles-infections-surpass-2025-total-to-reach-35-year-high"
+          "name": "Reuters via U.S. News",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/us-cdc-reports-23rd-measles-related-death-in-2026"
         },
         {
           "name": "PubMed (MMWR 1991 data)",
@@ -828,6 +865,12 @@
       "label": "CDC's detailed elimination action plan",
       "status": "pending",
       "note": "CDC said on 22 Dec that a more detailed action plan will follow"
+    },
+    {
+      "label": "Next CDC measles data update",
+      "date": "2026-12-29",
+      "status": "done",
+      "note": "CDC counted 9,934 cases as of 28 Dec and 23 deaths (AP; Reuters; CIDRAP)"
     }
   ],
   "positions": [
@@ -864,8 +907,8 @@
     {
       "who": "CDC",
       "kind": "official",
-      "date": "2026-11-13",
-      "text": "5,412 confirmed cases and 6 deaths so far in 2026, as of 12 November (CDC)."
+      "date": "2026-12-28",
+      "text": "9,934 confirmed cases and 23 measles-associated deaths so far in 2026, as of 28 December (AP; Reuters; CIDRAP)."
     }
   ],
   "timeline": [
@@ -2156,6 +2199,78 @@
           "url": "https://www.journalgazette.net/news/health-science/allen-county-reports-more-than-100-measles-cases-have-been-confirmed-2nd-highest-in-state/article_c4c5fb0c-4ccd-4541-8230-401dabf77473.html"
         }
       ]
+    },
+    {
+      "id": "2026-12-28-cdc-9-934-cases-and",
+      "date": "2026-12-28",
+      "kind": "official",
+      "title": "CDC: 9,934 cases and 23 deaths",
+      "body": "CDC counts 9,934 confirmed US measles cases in 2026 as of 28 December, up from 9,210 as of 17 December. Its 2026 count of measles-associated deaths is 23, up from 22 on 18 December (AP; Reuters; CIDRAP).",
+      "sources": [
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/measles-surges-10000-us-cases-139244925"
+        },
+        {
+          "name": "Reuters via U.S. News",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/us-cdc-reports-23rd-measles-related-death-in-2026"
+        },
+        {
+          "name": "CIDRAP",
+          "url": "https://www.cidrap.umn.edu/measles/us-measles-total-nears-10000-cases"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-wisconsin-3-001-cases",
+      "date": "2026-12-29",
+      "kind": "official",
+      "title": "Wisconsin: 3,001 cases in 2026",
+      "body": "Wisconsin's Department of Health Services counts 3,001 measles cases in the state in 2026 as of 29 December, 2,999 of them identified since August across 34 counties, with 105 newly confirmed cases since 22 December. It reports four deaths.",
+      "sources": [
+        {
+          "name": "Wisconsin Department of Health Services (29 Dec)",
+          "url": "https://www.dhs.wisconsin.gov/news/releases/122926.htm"
+        },
+        {
+          "name": "Wisconsin Examiner",
+          "url": "https://wisconsinexaminer.com/2026/12/29/measles-has-infected-more-than-3000-people-in-wisconsin-health-department-reports/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-indiana-609-cases-in",
+      "date": "2026-12-29",
+      "kind": "media",
+      "title": "Indiana: 609 cases in 2026",
+      "body": "Indiana's Department of Health counts 609 measles cases in the state in 2026 as of 29 December, WIBC and WLFI reported.",
+      "sources": [
+        {
+          "name": "WIBC (29 Dec)",
+          "url": "https://wibc.com/906459/state-health-department-reports-600-measles-cases-in-indiana/"
+        },
+        {
+          "name": "WLFI (29 Dec)",
+          "url": "https://www.wlfi.com/2026/12/29/indiana-measles-cases-rise-609-health-officials-say/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-michigan-108-cases-in",
+      "date": "2026-12-28",
+      "kind": "media",
+      "title": "Michigan: 108 cases in 2026",
+      "body": "Michigan's health department reports 108 confirmed measles cases in the state in 2026 as of 28 December, the most since 1990, The Detroit News and Detroit Free Press reported.",
+      "sources": [
+        {
+          "name": "The Detroit News via Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/michigan-reports-108-measles-cases-212616313.html"
+        },
+        {
+          "name": "Detroit Free Press via Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/michigan-measles-cases-double-2-224345117.html"
+        }
+      ]
     }
   ],
   "context": {
@@ -2202,7 +2317,7 @@
     "history": [
       {
         "year": "1991",
-        "text": "9,643 cases, the last year with more than this year's total."
+        "text": "9,643 cases, fewer than this year's total."
       },
       {
         "year": "2000",
@@ -2218,7 +2333,7 @@
       },
       {
         "year": "2026",
-        "text": "9,210 cases by 17 December. PAHO announced on 17 November that the US had lost its elimination status."
+        "text": "9,934 cases by 28 December. PAHO announced on 17 November that the US had lost its elimination status."
       }
     ],
     "historySources": [
@@ -2286,8 +2401,8 @@
     }
   ],
   "card": {
-    "title": "US measles: 9,210 cases, highest in 35 years",
-    "sub": "CDC: 9,210 cases (17 Dec), 22 deaths. State counts: Wisconsin 2,896 (22 Dec), Pennsylvania 2,040 (28 Dec). CDC has a plan to regain elimination.",
+    "title": "US measles: 9,934 cases in 2026",
+    "sub": "CDC: 9,934 cases, 23 deaths (28 Dec). Wisconsin 3,001 (29 Dec), Pennsylvania 2,040 (28 Dec). CDC has a plan to regain elimination.",
     "stats": [
       "cases",
       "jurisdictions",
@@ -2300,8 +2415,8 @@
       "outbreaks": "New outbreaks",
       "deaths": "Deaths (CDC)"
     },
-    "sources": "CDC, Wisconsin DHS, Pennsylvania DOH, Reuters, PAHO",
-    "foot": "CDC data as of 17 Dec · updated weekly"
+    "sources": "CDC, AP, Reuters, Wisconsin DHS, Pennsylvania DOH, PAHO",
+    "foot": "CDC data as of 28 Dec · updated weekly"
   },
-  "postExtra": "CDC counts 9,210 US cases (17 Dec) and 22 measles-associated deaths; Wisconsin's health department reports 2,896 cases (22 Dec) and Pennsylvania's 2,040 (28 Dec)."
+  "postExtra": "CDC counts 9,934 US cases and 23 measles-associated deaths (28 Dec); Wisconsin's health department reports 3,001 cases (29 Dec) and Pennsylvania's 2,040 (28 Dec)."
 }

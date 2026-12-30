@@ -1,3 +1,3 @@
-Nigeria: Nasarawa State's director of public health said on 27 Dec that a cholera outbreak in three communities had killed seven people, with 201 hospitalised. https://nhlebe1.github.io/ai-scheduler-platform/cholera/
+Nigeria: Abuja officials report 21 suspected cholera cases and three deaths in one cluster; laboratory results are pending. https://nhlebe1.github.io/ai-scheduler-platform/cholera/
 
-Sources: Vanguard (https://www.vanguardngr.com/2026/12/cholera-outbreak-kills-seven-hospitalises-201-in-nasarawa/); Voice of Nigeria (https://von.gov.ng/nasarawa-cholera-outbreak-kills-seven-hospitalises-201/).
+Sources: The Guardian Nigeria (https://guardian.ng/news/cholera-death-toll-hits-18-in-fct-as-wuse-records-three-fatalities-21-cases/); Leadership (https://leadership.ng/cholera-fct-records-21-suspected-cases-three-deaths/).
