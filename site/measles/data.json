@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-31T06:43:48Z",
-  "checked": "2026-12-31T06:43:48Z",
+  "updated": "2026-12-31T18:43:40Z",
+  "checked": "2026-12-31T18:43:40Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -25,7 +25,7 @@
   "status": {
     "level": "growing",
     "label": "Growing · elimination status lost",
-    "summary": "CDC counts 9,934 confirmed cases as of 28 December, up from 9,210 as of 17 December, and 23 measles-associated deaths in 2026, up from 22 on 18 December (AP; Reuters; CIDRAP). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,068 cases in 47 counties and 11 measles-associated deaths by the state's count (30 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 3,001 cases in the state in 2026 (29 December). Indiana's Department of Health counts 609 (29 December) and Michigan's health department 108 (28 December). Minnesota's Department of Health counts 408 (24 December). On 30 December 14 News and NewsNation reported a fourth measles-associated death in Indiana this year. New York State's health department dashboard showed 511 cases as of 29 December (Reuters; CIDRAP). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
+    "summary": "CDC counts 9,934 confirmed cases as of 28 December, up from 9,210 as of 17 December, and 23 measles-associated deaths in 2026, up from 22 on 18 December (AP; Reuters; CIDRAP). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,068 cases in 47 counties and 11 measles-associated deaths by the state's count (30 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 3,001 cases in the state in 2026 (29 December). Indiana's Department of Health counts 632 (30 December) and Michigan's health department 108 (28 December). Minnesota's Department of Health counts 408 (24 December). On 30 December 14 News and NewsNation reported a fourth measles-associated death in Indiana this year. New York State's health department dashboard showed 511 cases as of 29 December (Reuters; CIDRAP). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
   },
   "stage": {
     "title": "US elimination status",
@@ -419,7 +419,7 @@
       "California": 48,
       "Washington": 62,
       "North Dakota": 38,
-      "Indiana": 609,
+      "Indiana": 632,
       "Kentucky": 331,
       "Minnesota": 408,
       "Iowa": 93,
@@ -439,7 +439,7 @@
       "California": "CDC, 23 Jul.",
       "Washington": "Washington State Department of Health count, 24 Dec (Washington DOH; Mercer Island Reporter).",
       "North Dakota": "CDC, 23 Jul.",
-      "Indiana": "Indiana Department of Health, 29 Dec (WIBC; WLFI). A fourth measles-associated death was reported on 30 Dec (14 News; NewsNation). Earlier: 591 as of 28 Dec.",
+      "Indiana": "Indiana Department of Health, 30 Dec (CIDRAP; WFYI). A fourth measles-associated death was reported on 30 Dec (14 News; NewsNation). Earlier: 609 as of 29 Dec.",
       "Kentucky": "Kentucky Department for Public Health count, 28 Dec (WKYT; FOX 56).",
       "Minnesota": "State health dept, 24 Dec (Minnesota Department of Health; MPR News; Star Tribune).",
       "Iowa": "State health dept, data updated 23 Dec (Iowa HHS; KCCI).",
@@ -670,6 +670,14 @@
       {
         "name": "Reuters via U.S. News (30 Dec)",
         "url": "https://www.usnews.com/news/us/articles/2026-12-30/pennsylvania-measles-cases-rise-to-2-068-this-year-health-department-says"
+      },
+      {
+        "name": "CIDRAP (30 Dec)",
+        "url": "https://www.cidrap.umn.edu/measles/indiana-reports-another-congenital-measles-death-its-third-such-death-year"
+      },
+      {
+        "name": "WFYI (30 Dec)",
+        "url": "https://www.wfyi.org/health/2026-12-30/third-infant-dies-of-measles-in-indiana-outbreak-deaths-now-four"
       }
     ]
   },
@@ -920,6 +928,23 @@
     }
   ],
   "timeline": [
+    {
+      "id": "2026-12-30-indiana-632-cases-in-2026",
+      "date": "2026-12-30",
+      "kind": "media",
+      "title": "Indiana: 632 cases in 2026",
+      "body": "Indiana's Department of Health counts 632 measles cases in the state in 2026 as of 30 December, CIDRAP and WFYI reported.",
+      "sources": [
+        {
+          "name": "CIDRAP (30 Dec)",
+          "url": "https://www.cidrap.umn.edu/measles/indiana-reports-another-congenital-measles-death-its-third-such-death-year"
+        },
+        {
+          "name": "WFYI (30 Dec)",
+          "url": "https://www.wfyi.org/health/2026-12-30/third-infant-dies-of-measles-in-indiana-outbreak-deaths-now-four"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-pennsylvania-2-068-cases",
       "date": "2026-12-30",

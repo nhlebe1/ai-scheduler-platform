@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/measles/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/</id>
-  <updated>2026-12-31T06:43:48Z</updated>
+  <updated>2026-12-31T18:43:40Z</updated>
   <author><name>US Measles Tracker</name></author>
+  <entry>
+    <title>Indiana: 632 cases in 2026</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-30-indiana-632-cases-in-2026"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-30-indiana-632-cases-in-2026</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <category term="media"/>
+    <summary>Indiana's Department of Health counts 632 measles cases in the state in 2026 as of 30 December, CIDRAP and WFYI reported.</summary>
+    <content type="html">&lt;p&gt;Indiana's Department of Health counts 632 measles cases in the state in 2026 as of 30 December, CIDRAP and WFYI reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cidrap.umn.edu/measles/indiana-reports-another-congenital-measles-death-its-third-such-death-year"&gt;CIDRAP (30 Dec)&lt;/a&gt;, &lt;a href="https://www.wfyi.org/health/2026-12-30/third-infant-dies-of-measles-in-indiana-outbreak-deaths-now-four"&gt;WFYI (30 Dec)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Pennsylvania: 2,068 cases in 47 counties</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-30-pennsylvania-2-068-cases"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>Governor Kathy Hochul's Executive Order 65.2 extends the state disaster emergency over measles through 2 January 2027.</summary>
     <content type="html">&lt;p&gt;Governor Kathy Hochul's Executive Order 65.2 extends the state disaster emergency over measles through 2 January 2027.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.governor.ny.gov/executive-order/no-652-extending-disaster-emergency-state-new-york-due-ongoing-measles-outbreak"&gt;New York Executive Order 65.2&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>CDC: 6,943 cases as of 3 December</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-cdc-6-943-cases-as-of"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/measles/#2026-12-04-cdc-6-943-cases-as-of</id>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>CDC's update of 4 December counts 6,943 confirmed US measles cases in 2026 as of 3 December, up from 6,039 as of 24 November, and 12 measles-related deaths, Contagion Live and The Washington Post reported. The prior CDC update was shortened by the federal holiday and covered nine days.</summary>
-    <content type="html">&lt;p&gt;CDC's update of 4 December counts 6,943 confirmed US measles cases in 2026 as of 3 December, up from 6,039 as of 24 November, and 12 measles-related deaths, Contagion Live and The Washington Post reported. The prior CDC update was shortened by the federal holiday and covered nine days.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cdc.gov/measles/data-research/index.html"&gt;CDC: Measles Cases and Outbreaks&lt;/a&gt;, &lt;a href="https://www.contagionlive.com/view/measles-update-december-4-2026"&gt;Contagion Live: Measles Update, December 4&lt;/a&gt;, &lt;a href="https://www.washingtonpost.com/health/2026/12/04/us-measles-cases-near-7000-new-york-reports-second-death/"&gt;The Washington Post&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
