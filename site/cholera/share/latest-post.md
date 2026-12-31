@@ -1,3 +1,3 @@
-Nigeria: Abuja officials report 21 suspected cholera cases and three deaths in one cluster; laboratory results are pending. https://nhlebe1.github.io/ai-scheduler-platform/cholera/
+Mozambique: a cholera outbreak in Nampula Province killed nine people and infected more than 700 between 20 Nov and 28 Dec, AIM and AP reported. https://nhlebe1.github.io/ai-scheduler-platform/cholera/
 
-Sources: The Guardian Nigeria (https://guardian.ng/news/cholera-death-toll-hits-18-in-fct-as-wuse-records-three-fatalities-21-cases/); Leadership (https://leadership.ng/cholera-fct-records-21-suspected-cases-three-deaths/).
+Sources: AIM (https://aimnews.org/2026/12/29/surto-de-colera-em-nampula-ja-provocou-nove-mortes/); AP via ABC News (https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654).

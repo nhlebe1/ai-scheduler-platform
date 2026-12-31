@@ -1,3 +1,3 @@
-Measles, state updates: New York's health department dashboard showed 511 cases in 2026 as of 29 Dec. A fourth measles-associated death in Indiana was reported on 30 Dec. https://nhlebe1.github.io/ai-scheduler-platform/measles/
+Measles in Pennsylvania: the state health department counts 2,068 cases in 47 counties and 11 measles-associated deaths in 2026, as of 30 Dec. https://nhlebe1.github.io/ai-scheduler-platform/measles/
 
-Sources: CIDRAP (https://www.cidrap.umn.edu/measles/us-measles-total-nears-10000-cases); Reuters via Insurance Journal (https://www.insurancejournal.com/news/east/2026/12/30/897525.htm); 14 News (https://www.14news.com/2026/12/30/third-infant-dies-measles-indiana-bringing-states-death-toll-four/); NewsNation (https://www.newsnationnow.com/health/indiana-third-congenital-measles-death/).
+Sources: Pennsylvania Department of Health (https://www.pa.gov/agencies/health/newsroom/doh-provides-statewide-update-on-measles-outbreak--12-30-26); Reuters via U.S. News (https://www.usnews.com/news/us/articles/2026-12-30/pennsylvania-measles-cases-rise-to-2-068-this-year-health-department-says).
