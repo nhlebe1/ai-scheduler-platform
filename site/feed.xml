@@ -5,7 +5,7 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/</id>
-  <updated>2027-01-01T06:44:06Z</updated>
+  <updated>2027-01-01T18:43:19Z</updated>
   <author><name>Outbreak Ledger</name></author>
   <entry>
     <title>Measles · US: Minnesota: 457 cases in 2026</title>
@@ -33,6 +33,15 @@
     <category term="media"/>
     <summary>Kentucky's Department for Public Health counts 334 confirmed measles cases in the state in 2026 as of 31 December, Kentucky Today and WKYT reported.</summary>
     <content type="html">&lt;p&gt;Kentucky's Department for Public Health counts 334 confirmed measles cases in the state in 2026 as of 31 December, Kentucky Today and WKYT reported.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.kentuckytoday.com/news/kentucky-ending-2026-with-334-cases-of-measles/article_d1eaaf5b-a87d-4456-a9d0-901e210878ea.html"&gt;Kentucky Today (31 Dec)&lt;/a&gt;, &lt;a href="https://www.wkyt.com/2026/12/31/kentucky-reaches-334-confirmed-measles-cases-2026/"&gt;WKYT (31 Dec)&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Ebola · DR Congo: Government and rebel alliance agree a one-month humanitarian pause</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-31-government-and-rebel-alliance-agree"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-31-government-and-rebel-alliance-agree</id>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <category term="media"/>
+    <summary>The Congolese government and the Front for the Refoundation of the Nation, a rebel alliance that includes M23, agreed on 31 December to a one-month humanitarian pause in fighting, renewable if both sides agree, Al Jazeera and AP reported. It covers areas of North Kivu and South Kivu, where fighting has hampered the Ebola response. Ituri province, which accounts for the most Ebola cases and deaths, is not covered.</summary>
+    <content type="html">&lt;p&gt;The Congolese government and the Front for the Refoundation of the Nation, a rebel alliance that includes M23, agreed on 31 December to a one-month humanitarian pause in fighting, renewable if both sides agree, Al Jazeera and AP reported. It covers areas of North Kivu and South Kivu, where fighting has hampered the Ebola response. Ituri province, which accounts for the most Ebola cases and deaths, is not covered.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"&gt;Al Jazeera (31 Dec)&lt;/a&gt;, &lt;a href="https://www.usnews.com/news/world/articles/2026-12-31/congo-and-rebel-groups-agree-to-one-month-ceasefire-for-delivery-of-humanitarian-aid"&gt;AP via U.S. News (31 Dec)&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Measles · US: Indiana: 632 cases in 2026</title>
@@ -330,15 +339,6 @@
     <category term="official"/>
     <summary>CDC extended its suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 10 December, Fragomen and VisasUpdate reported. US citizens and nationals are exempt from the order.</summary>
     <content type="html">&lt;p&gt;CDC extended its suspension of entry for certain travellers who were in DR Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 10 December, Fragomen and VisasUpdate reported. US citizens and nationals are exempt from the order.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.fragomen.com/insights/united-states-cdc-extends-entry-ban-for-foreign-nationals-recently-in-dr-congo-uganda-or-south-sudan-for-additional-30-days-us-citizen-travel-restrictions-remain.html"&gt;Fragomen&lt;/a&gt;, &lt;a href="https://www.visasupdate.com/post/cdc-extends-ebola-entry-ban-drc-uganda-south-sudan-december-2026"&gt;VisasUpdate&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola · DR Congo: ECDC: 12,956 confirmed cases and 6,445 deaths</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-ecdc-12-956-confirmed-cases"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-10-ecdc-12-956-confirmed-cases</id>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <category term="international"/>
-    <summary>ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December.</summary>
-    <content type="html">&lt;p&gt;ECDC's update of 10 December counts 12,956 confirmed Ebola cases, including 6,445 deaths, in DR Congo, from data up to 8 December.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"&gt;ECDC&lt;/a&gt;, &lt;a href="https://www.medindia.net/news/congo-ebola-cases-top-13000-as-insecurity-blocks-response-226199-1.htm"&gt;Medindia&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Dengue · Europe: Italy: local dengue cases stay at 76 to 24 November</title>
