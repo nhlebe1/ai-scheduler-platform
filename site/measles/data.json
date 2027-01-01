@@ -14,8 +14,8 @@
     ],
     "disclaimer": "This tracker summarises CDC data, state health departments and news reports. It is not medical advice. Ask a doctor or pharmacist about MMR vaccination, and call ahead before visiting a clinic if you think you have measles."
   },
-  "updated": "2026-12-31T18:43:40Z",
-  "checked": "2026-12-31T18:43:40Z",
+  "updated": "2027-01-01T06:44:06Z",
+  "checked": "2027-01-01T06:44:06Z",
   "siteUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "shareUrl": "https://nhlebe1.github.io/ai-scheduler-platform/measles/",
   "social": {
@@ -25,7 +25,7 @@
   "status": {
     "level": "growing",
     "label": "Growing · elimination status lost",
-    "summary": "CDC counts 9,934 confirmed cases as of 28 December, up from 9,210 as of 17 December, and 23 measles-associated deaths in 2026, up from 22 on 18 December (AP; Reuters; CIDRAP). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,068 cases in 47 counties and 11 measles-associated deaths by the state's count (30 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 3,001 cases in the state in 2026 (29 December). Indiana's Department of Health counts 632 (30 December) and Michigan's health department 108 (28 December). Minnesota's Department of Health counts 408 (24 December). On 30 December 14 News and NewsNation reported a fourth measles-associated death in Indiana this year. New York State's health department dashboard showed 511 cases as of 29 December (Reuters; CIDRAP). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
+    "summary": "CDC counts 9,934 confirmed cases as of 28 December, up from 9,210 as of 17 December, and 23 measles-associated deaths in 2026, up from 22 on 18 December (AP; Reuters; CIDRAP). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,068 cases in 47 counties and 11 measles-associated deaths by the state's count (30 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 3,001 cases in the state in 2026 (29 December). Indiana's Department of Health counts 632 (30 December) and Michigan's health department 108 (28 December). Minnesota's Department of Health counts 457 (31 December; MPR News; FOX 9), Kentucky's health department 334 (31 December; Kentucky Today; WKYT) and Virginia's Department of Health reports 271 (31 December). On 30 December 14 News and NewsNation reported a fourth measles-associated death in Indiana this year. New York State's health department dashboard showed 511 cases as of 29 December (Reuters; CIDRAP). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
   },
   "stage": {
     "title": "US elimination status",
@@ -411,7 +411,7 @@
       "Utah": 535,
       "Wisconsin": 3001,
       "Texas": 192,
-      "Virginia": 177,
+      "Virginia": 271,
       "Florida": 141,
       "Ohio": 631,
       "Arizona": 110,
@@ -420,8 +420,8 @@
       "Washington": 62,
       "North Dakota": 38,
       "Indiana": 632,
-      "Kentucky": 331,
-      "Minnesota": 408,
+      "Kentucky": 334,
+      "Minnesota": 457,
       "Iowa": 93,
       "Michigan": 108
     },
@@ -431,7 +431,7 @@
       "Utah": "CDC map, 1 Oct. Utah's health department has since declared the state's outbreak over (KSL; UPR).",
       "Wisconsin": "State health dept, 29 Dec (Wisconsin DHS). 2,999 of the cases identified since August, across 34 counties.",
       "Texas": "State health dept, 16 Sep.",
-      "Virginia": "State health dept, 9 Jul. Outbreak declared over 18 Aug.",
+      "Virginia": "Virginia Department of Health, 31 Dec.",
       "Florida": "Confirmed cases, July.",
       "Ohio": "Ohio Department of Health, 24 Dec (WHIO; Medical Daily).",
       "Arizona": "CDC, 10 Sep.",
@@ -440,8 +440,8 @@
       "Washington": "Washington State Department of Health count, 24 Dec (Washington DOH; Mercer Island Reporter).",
       "North Dakota": "CDC, 23 Jul.",
       "Indiana": "Indiana Department of Health, 30 Dec (CIDRAP; WFYI). A fourth measles-associated death was reported on 30 Dec (14 News; NewsNation). Earlier: 609 as of 29 Dec.",
-      "Kentucky": "Kentucky Department for Public Health count, 28 Dec (WKYT; FOX 56).",
-      "Minnesota": "State health dept, 24 Dec (Minnesota Department of Health; MPR News; Star Tribune).",
+      "Kentucky": "Kentucky Department for Public Health count, 31 Dec (Kentucky Today; WKYT). Earlier: 331 on 28 Dec.",
+      "Minnesota": "State health department count, 31 Dec (MPR News; FOX 9). Earlier: 408 on 24 Dec.",
       "Iowa": "State health dept, data updated 23 Dec (Iowa HHS; KCCI).",
       "Michigan": "Michigan health department, 28 Dec (The Detroit News; Detroit Free Press)."
     },
@@ -678,6 +678,30 @@
       {
         "name": "WFYI (30 Dec)",
         "url": "https://www.wfyi.org/health/2026-12-30/third-infant-dies-of-measles-in-indiana-outbreak-deaths-now-four"
+      },
+      {
+        "name": "MPR News (31 Dec)",
+        "url": "https://www.mprnews.org/story/2026/12/31/measles-numbers-in-minnesota-grow-to-457"
+      },
+      {
+        "name": "FOX 9 (31 Dec)",
+        "url": "https://www.fox9.com/news/minnesota-measles-cases-continue-rise-49-new-cases-reported-dec-31-2026"
+      },
+      {
+        "name": "Virginia Department of Health (31 Dec)",
+        "url": "https://www.vdh.virginia.gov/news/public-relations-contacts/2026-news-releases/vdh-increased-measles-activity-nw-e-regions/"
+      },
+      {
+        "name": "CBS19 News",
+        "url": "https://www.cbs19news.com/news/vdh-reporting-increased-measles-activity-expands-outbreak-area/article_7a9f4ea6-8fe0-4d3a-ae8b-c32ada28b2ca.html"
+      },
+      {
+        "name": "Kentucky Today (31 Dec)",
+        "url": "https://www.kentuckytoday.com/news/kentucky-ending-2026-with-334-cases-of-measles/article_d1eaaf5b-a87d-4456-a9d0-901e210878ea.html"
+      },
+      {
+        "name": "WKYT (31 Dec)",
+        "url": "https://www.wkyt.com/2026/12/31/kentucky-reaches-334-confirmed-measles-cases-2026/"
       }
     ]
   },
@@ -2353,6 +2377,57 @@
         {
           "name": "NewsNation",
           "url": "https://www.newsnationnow.com/health/indiana-third-congenital-measles-death/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-minnesota-457-cases-in",
+      "date": "2026-12-31",
+      "kind": "media",
+      "title": "Minnesota: 457 cases in 2026",
+      "body": "Minnesota's Department of Health counts 457 measles cases in the state in 2026 as of 31 December, 49 more than a week earlier, MPR News and FOX 9 reported.",
+      "sources": [
+        {
+          "name": "MPR News (31 Dec)",
+          "url": "https://www.mprnews.org/story/2026/12/31/measles-numbers-in-minnesota-grow-to-457"
+        },
+        {
+          "name": "FOX 9 (31 Dec)",
+          "url": "https://www.fox9.com/news/minnesota-measles-cases-continue-rise-49-new-cases-reported-dec-31-2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-virginia-271-reported-cases",
+      "date": "2026-12-31",
+      "kind": "official",
+      "title": "Virginia: 271 reported cases in 2026",
+      "body": "The Virginia Department of Health said on 31 December that the state has 271 reported measles cases in 2026, and reported an increase in measles activity in its Northwest and Eastern regions.",
+      "sources": [
+        {
+          "name": "Virginia Department of Health (31 Dec)",
+          "url": "https://www.vdh.virginia.gov/news/public-relations-contacts/2026-news-releases/vdh-increased-measles-activity-nw-e-regions/"
+        },
+        {
+          "name": "CBS19 News",
+          "url": "https://www.cbs19news.com/news/vdh-reporting-increased-measles-activity-expands-outbreak-area/article_7a9f4ea6-8fe0-4d3a-ae8b-c32ada28b2ca.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-kentucky-334-cases-in",
+      "date": "2026-12-31",
+      "kind": "media",
+      "title": "Kentucky: 334 cases in 2026",
+      "body": "Kentucky's Department for Public Health counts 334 confirmed measles cases in the state in 2026 as of 31 December, Kentucky Today and WKYT reported.",
+      "sources": [
+        {
+          "name": "Kentucky Today (31 Dec)",
+          "url": "https://www.kentuckytoday.com/news/kentucky-ending-2026-with-334-cases-of-measles/article_d1eaaf5b-a87d-4456-a9d0-901e210878ea.html"
+        },
+        {
+          "name": "WKYT (31 Dec)",
+          "url": "https://www.wkyt.com/2026/12/31/kentucky-reaches-334-confirmed-measles-cases-2026/"
         }
       ]
     }

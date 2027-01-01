@@ -16,11 +16,11 @@
       "status": {
         "level": "growing",
         "label": "Growing · elimination status lost",
-        "summary": "CDC counts 9,934 confirmed cases as of 28 December, up from 9,210 as of 17 December, and 23 measles-associated deaths in 2026, up from 22 on 18 December (AP; Reuters; CIDRAP). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,068 cases in 47 counties and 11 measles-associated deaths by the state's count (30 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 3,001 cases in the state in 2026 (29 December). Indiana's Department of Health counts 632 (30 December) and Michigan's health department 108 (28 December). Minnesota's Department of Health counts 408 (24 December). On 30 December 14 News and NewsNation reported a fourth measles-associated death in Indiana this year. New York State's health department dashboard showed 511 cases as of 29 December (Reuters; CIDRAP). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
+        "summary": "CDC counts 9,934 confirmed cases as of 28 December, up from 9,210 as of 17 December, and 23 measles-associated deaths in 2026, up from 22 on 18 December (AP; Reuters; CIDRAP). Pennsylvania's outbreak, centred on Lancaster County, has reached 2,068 cases in 47 counties and 11 measles-associated deaths by the state's count (30 December; Pennsylvania Department of Health; Reuters). Wisconsin's Department of Health Services counts 3,001 cases in the state in 2026 (29 December). Indiana's Department of Health counts 632 (30 December) and Michigan's health department 108 (28 December). Minnesota's Department of Health counts 457 (31 December; MPR News; FOX 9), Kentucky's health department 334 (31 December; Kentucky Today; WKYT) and Virginia's Department of Health reports 271 (31 December). On 30 December 14 News and NewsNation reported a fourth measles-associated death in Indiana this year. New York State's health department dashboard showed 511 cases as of 29 December (Reuters; CIDRAP). On 2 November New York State health officials announced a measles-associated death, the state's first in more than 30 years (CNN, STAT). Utah's health department has declared that state's measles outbreak over, after 42 days without a new case (KSL; UPR). On 17 November the Pan American Health Organization (PAHO) announced that endemic measles transmission has been re-established in Bolivia, Mexico and the United States, and that all three have lost their measles elimination status; the US had held it since 2000. On 22 December CDC released a plan to regain elimination status; its director said this could take three to seven years (CDC; ABC News)."
       },
       "headline": "CDC counts 9,934 US measles cases and 23 measles-associated deaths in 2026 (as of 28 December). Wisconsin's health department reports 3,001 cases (29 December) and Pennsylvania's 2,068 (30 December). PAHO announced on 17 November that the US, Mexico and Bolivia have lost their measles elimination status.",
-      "updated": "2026-12-31T18:43:40Z",
-      "checked": "2026-12-31T18:43:40Z",
+      "updated": "2027-01-01T06:44:06Z",
+      "checked": "2027-01-01T06:44:06Z",
       "figures": [
         {
           "label": "Confirmed cases",
@@ -43,14 +43,14 @@
       ],
       "latest": [
         {
-          "date": "2026-12-30",
-          "title": "Indiana: 632 cases in 2026",
-          "id": "2026-12-30-indiana-632-cases-in-2026"
+          "date": "2026-12-31",
+          "title": "Minnesota: 457 cases in 2026",
+          "id": "2026-12-31-minnesota-457-cases-in"
         },
         {
-          "date": "2026-12-30",
-          "title": "Pennsylvania: 2,068 cases in 47 counties",
-          "id": "2026-12-30-pennsylvania-2-068-cases"
+          "date": "2026-12-31",
+          "title": "Virginia: 271 reported cases in 2026",
+          "id": "2026-12-31-virginia-271-reported-cases"
         }
       ]
     },
@@ -67,7 +67,7 @@
       },
       "headline": "CDC figures show 14,141 confirmed Ebola cases and 7,139 deaths in DR Congo as of 27 December, Contagion Live reported; Xinhua reported the same totals on 29 December. Kenya's health ministry declared its Ebola outbreak over on 23 December, after 42 days without a new confirmed case, Reuters, The Star and Eastleigh Voice reported. ECDC lists 13,759 confirmed Ebola cases and 6,917 deaths in DR Congo as of 22 December, from data up to 21 December. DR Congo's health ministry said on 7 December that four of the eight affected provinces had gone more than 42 days without a new case.",
       "updated": "2026-12-30T06:46:01Z",
-      "checked": "2026-12-31T18:43:40Z",
+      "checked": "2027-01-01T06:44:06Z",
       "figures": [
         {
           "label": "Confirmed cases",
@@ -114,7 +114,7 @@
       },
       "headline": "WHO counted 1,153 confirmed mpox cases in 11 African countries in the six weeks to 16 August, most in Madagascar. In the US, CDC reports more than 360 clade Ib cases in 31 states plus Puerto Rico and says most new ones have no international travel reported.",
       "updated": "2026-12-24T06:44:19Z",
-      "checked": "2026-12-31T18:43:40Z",
+      "checked": "2027-01-01T06:44:06Z",
       "figures": [
         {
           "label": "Cases in Africa, last six weeks",
@@ -161,7 +161,7 @@
       },
       "headline": "WHO counts 308,956 cases and 3,018 deaths in 28 countries from 1 January to 27 September, against 531,412 cases in the same period of 2025. 2025 had the most deaths since 1999.",
       "updated": "2026-12-31T06:43:48Z",
-      "checked": "2026-12-31T18:43:40Z",
+      "checked": "2027-01-01T06:44:06Z",
       "figures": [
         {
           "label": "Cases in 2026 so far",
@@ -208,7 +208,7 @@
       },
       "headline": "Italy has 76 locally acquired dengue cases this year and France 8, well below the 2024 record of 304.",
       "updated": "2026-12-23T18:43:28Z",
-      "checked": "2026-12-31T18:43:40Z",
+      "checked": "2027-01-01T06:44:06Z",
       "figures": [
         {
           "label": "Locally acquired cases",
@@ -302,7 +302,7 @@
       },
       "headline": "No further Marburg cases have been reported since Uganda's isolated case in late June. Ethiopia's first outbreak ended on 26 January with 14 confirmed cases and 9 deaths.",
       "updated": "2026-10-07T01:32:00Z",
-      "checked": "2026-12-31T18:43:40Z",
+      "checked": "2027-01-01T06:44:06Z",
       "figures": [
         {
           "label": "Confirmed cases",
