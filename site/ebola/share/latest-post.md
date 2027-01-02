@@ -1,3 +1,3 @@
-DR Congo Ebola: the government and a rebel alliance that includes M23 agreed on 31 Dec to a one-month humanitarian pause in parts of North and South Kivu. Ituri is not covered. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
+DR Congo Ebola: WHO's chief asked on 1 Jan for the one-month humanitarian pause to be extended to at least six months and to include Ituri, the centre of the outbreak. https://nhlebe1.github.io/ai-scheduler-platform/ebola/
 
-Sources: Al Jazeera (https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting); AP via U.S. News (https://www.usnews.com/news/world/articles/2026-12-31/congo-and-rebel-groups-agree-to-one-month-ceasefire-for-delivery-of-humanitarian-aid).
+Sources: Times of Oman (https://timesofoman.com/article/181111-dr-congo-humanitarian-pause-faces-test-despite-international-backing); Actualité.cd (https://actualite.cd/2027/01/02/rdc-face-ebola-le-dg-de-loms-appelle-prolonger-la-pause-humanitaire-et-letendre-la).
