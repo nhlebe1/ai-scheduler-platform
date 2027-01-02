@@ -5,8 +5,17 @@
   <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/"/>
   <link rel="self" href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/feed.xml"/>
   <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/</id>
-  <updated>2027-01-01T18:43:19Z</updated>
+  <updated>2027-01-02T06:44:55Z</updated>
   <author><name>Ebola Tracker: DR Congo</name></author>
+  <entry>
+    <title>Rebel alliance alleges attacks after the pause began</title>
+    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2027-01-01-rebel-alliance-alleges-attacks-after"/>
+    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2027-01-01-rebel-alliance-alleges-attacks-after</id>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <category term="media"/>
+    <summary>The Front for the Refoundation of the Nation accused government-aligned forces of attacks in the Bunyakiri area of South Kivu on 1 January, hours after the humanitarian pause took effect, Africanews and The New Times reported. The allegation has not been independently verified. Africanews also reported that local sources in Uvira said fighting there had stopped since the pause began.</summary>
+    <content type="html">&lt;p&gt;The Front for the Refoundation of the Nation accused government-aligned forces of attacks in the Bunyakiri area of South Kivu on 1 January, hours after the humanitarian pause took effect, Africanews and The New Times reported. The allegation has not been independently verified. Africanews also reported that local sources in Uvira said fighting there had stopped since the pause began.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/"&gt;Africanews (1 Jan)&lt;/a&gt;, &lt;a href="https://www.newtimes.co.rw/article/41622/news/africa/fresh-attacks-reported-in-south-kivu-hours-after-truce-begins"&gt;The New Times&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Government and rebel alliance agree a one-month humanitarian pause</title>
     <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-12-31-government-and-rebel-alliance-agree"/>
@@ -267,14 +276,5 @@
     <category term="official"/>
     <summary>DR Congo health ministry data released on 10 November show 11,042 confirmed cases and 5,387 deaths, Al Jazeera and AP reported. Eight of the country's 26 provinces are affected. Agencies use different reporting dates and methods, so CDC, ECDC and WHO counts differ.</summary>
     <content type="html">&lt;p&gt;DR Congo health ministry data released on 10 November show 11,042 confirmed cases and 5,387 deaths, Al Jazeera and AP reported. Eight of the country's 26 provinces are affected. Agencies use different reporting dates and methods, so CDC, ECDC and WHO counts differ.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aljazeera.com/news/2026/11/11/ebola-cases-in-dr-congo-pass-11000-with-5387-deaths"&gt;Al Jazeera&lt;/a&gt;, &lt;a href="https://www.news4jax.com/news/world/2026/11/11/congos-ebola-outbreak-tops-11000-cases-as-disease-keeps-spreading/"&gt;AP via News4Jax&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Kenya discharges its last Ebola patient and starts a 42-day countdown</title>
-    <link href="https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-11-kenya-discharges-last-ebola-patient"/>
-    <id>https://nhlebe1.github.io/ai-scheduler-platform/ebola/#2026-11-11-kenya-discharges-last-ebola-patient</id>
-    <updated>2026-11-11T12:00:00Z</updated>
-    <category term="official"/>
-    <summary>Kenya's health minister said on 11 November that the last Ebola patient has been discharged and the last 11 contacts released from quarantine. Under WHO guidance an outbreak can be declared over once 42 days pass without a new case. Media reports say Kenya's countdown runs to 23 December if no new case appears. Kenya has confirmed nine cases, two of them fatal.</summary>
-    <content type="html">&lt;p&gt;Kenya's health minister said on 11 November that the last Ebola patient has been discharged and the last 11 contacts released from quarantine. Under WHO guidance an outbreak can be declared over once 42 days pass without a new case. Media reports say Kenya's countdown runs to 23 December if no new case appears. Kenya has confirmed nine cases, two of them fatal.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.africanews.com/2026/11/11/kenya-discharges-last-ebola-patient-begins-42-day-countdown-to-being-declared-ebola-free/"&gt;Africanews&lt;/a&gt;, &lt;a href="https://abcnews.com/International/wireStory/kenya-discharges-ebola-patient-beginning-countdown-ebola-free-138038701"&gt;ABC News (AP)&lt;/a&gt;, &lt;a href="https://www.nbcnews.com/world/africa/kenya-countdown-ebola-free-declaration-last-patient-discharged-rcna608712"&gt;NBC News&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
